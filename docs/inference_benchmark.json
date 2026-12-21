@@ -1,0 +1,14 @@
+{
+  "individual_predictions": 100,
+  "individual_total_ms": 3970.146,
+  "individual_mean_ms": 39.701,
+  "individual_median_ms": 39.373,
+  "individual_p95_ms": 44.562,
+  "batch_predictions": 4000,
+  "batch_total_seconds": 0.173,
+  "batch_ms_per_order": 0.043,
+  "batch_orders_per_second": 23148.39,
+  "per_order_speedup": 919.02,
+  "consistency_matches": 100,
+  "consistency_tests": 100
+}
