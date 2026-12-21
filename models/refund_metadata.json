@@ -1,0 +1,140 @@
+{
+    "model_name": "Random Forest",
+    "random_seed": 2604,
+    "training_rows": 3200,
+    "testing_rows": 800,
+    "feature_columns": [
+        "order_hour",
+        "city",
+        "city_tier",
+        "cuisine_category",
+        "membership_level",
+        "payment_mode",
+        "weather",
+        "items_count",
+        "order_value_inr",
+        "delivery_distance_km",
+        "promised_eta_min",
+        "actual_delivery_min",
+        "restaurant_rating",
+        "customer_age",
+        "customer_tenure_days",
+        "orders_last_90d",
+        "avg_order_value_inr",
+        "delay_minutes",
+        "is_late",
+        "value_per_item",
+        "order_year",
+        "order_month",
+        "order_day",
+        "order_weekday"
+    ],
+    "numerical_features": [
+        "order_hour",
+        "items_count",
+        "order_value_inr",
+        "delivery_distance_km",
+        "promised_eta_min",
+        "actual_delivery_min",
+        "restaurant_rating",
+        "customer_age",
+        "customer_tenure_days",
+        "orders_last_90d",
+        "avg_order_value_inr",
+        "delay_minutes",
+        "is_late",
+        "value_per_item",
+        "order_year",
+        "order_month",
+        "order_day",
+        "order_weekday"
+    ],
+    "categorical_features": [
+        "city",
+        "city_tier",
+        "cuisine_category",
+        "membership_level",
+        "payment_mode",
+        "weather"
+    ],
+    "decision_threshold": 0.25,
+    "selection_metric": "average_precision",
+    "cross_validation_results": [
+        {
+            "model": "Random Forest",
+            "accuracy": 0.8868750000000001,
+            "precision": 0.2788095238095238,
+            "recall": 0.026385336743393006,
+            "f1": 0.0480817111271329,
+            "roc_auc": 0.6584842298469511,
+            "average_precision": 0.20602868278880324,
+            "ap_std": 0.03735576848462765
+        },
+        {
+            "model": "Logistic Regression",
+            "accuracy": 0.6375000000000001,
+            "precision": 0.1660506596340314,
+            "recall": 0.5965473145780051,
+            "f1": 0.2596106766302845,
+            "roc_auc": 0.6568385281428537,
+            "average_precision": 0.1939463995152526,
+            "ap_std": 0.018354844235599087
+        },
+        {
+            "model": "Dummy Baseline",
+            "accuracy": 0.8931250000000001,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "roc_auc": 0.5,
+            "average_precision": 0.10687499999999998,
+            "ap_std": 0.0007654655446197473
+        }
+    ],
+    "test_results": {
+        "accuracy": 0.89,
+        "precision": 0.4,
+        "recall": 0.07058823529411765,
+        "f1": 0.12,
+        "roc_auc": 0.660979020979021,
+        "average_precision": 0.20739093857937124,
+        "confusion_matrix": [
+            [
+                706,
+                9
+            ],
+            [
+                79,
+                6
+            ]
+        ],
+        "classification_report": "              precision    recall  f1-score   support\n\n           0       0.90      0.99      0.94       715\n           1       0.40      0.07      0.12        85\n\n    accuracy                           0.89       800\n   macro avg       0.65      0.53      0.53       800\nweighted avg       0.85      0.89      0.85       800\n"
+    },
+    "threshold_selection": {
+        "method": "5-fold out-of-fold predictions",
+        "selection_metric": "f1",
+        "precision": 0.18076923076923077,
+        "recall": 0.5497076023391813,
+        "f1": 0.27206946454413894
+    },
+    "optimised_test_results": {
+        "threshold": 0.25,
+        "accuracy": 0.69625,
+        "precision": 0.19615384615384615,
+        "recall": 0.6,
+        "f1": 0.2956521739130435,
+        "roc_auc": 0.660979020979021,
+        "average_precision": 0.20739093857937124,
+        "confusion_matrix": [
+            [
+                506,
+                209
+            ],
+            [
+                34,
+                51
+            ]
+        ],
+        "classification_report": "              precision    recall  f1-score   support\n\n           0       0.94      0.71      0.81       715\n           1       0.20      0.60      0.30        85\n\n    accuracy                           0.70       800\n   macro avg       0.57      0.65      0.55       800\nweighted avg       0.86      0.70      0.75       800\n"
+    }
+}
