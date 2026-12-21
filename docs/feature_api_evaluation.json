@@ -1,0 +1,360 @@
+{
+  "total_tests": 6,
+  "passed": 6,
+  "failed": 0,
+  "results": [
+    {
+      "endpoint": "/predict-risk",
+      "method": "POST",
+      "request": {
+        "customer_id": "CUST0852",
+        "features": {
+          "order_hour": 8,
+          "city": "Delhi",
+          "city_tier": "Metro",
+          "cuisine_category": "Desserts",
+          "membership_level": "Regular",
+          "payment_mode": "UPI",
+          "weather": "Clear",
+          "items_count": 5,
+          "order_value_inr": 212.82,
+          "delivery_distance_km": 2.47,
+          "promised_eta_min": 58,
+          "actual_delivery_min": 61,
+          "restaurant_rating": 3.6,
+          "customer_age": 61.0,
+          "customer_tenure_days": 1012,
+          "orders_last_90d": 7,
+          "avg_order_value_inr": 776.45,
+          "customer_segment": "0",
+          "delay_minutes": 3,
+          "is_late": 1,
+          "value_per_item": 42.564,
+          "order_year": 2025,
+          "order_month": 11,
+          "order_day": 10,
+          "order_weekday": 0
+        }
+      },
+      "status_code": 200,
+      "response": {
+        "status": "success",
+        "prediction_mode": "features",
+        "customer_id": "CUST0852",
+        "risk_probability": 0.5108,
+        "RISK_THRESHOLD": 0.4,
+        "flag": true,
+        "model_version": "v2",
+        "latency_ms": 167.174
+      },
+      "round_trip_latency_ms": 193.39,
+      "test": "Valid features 1",
+      "passed": true
+    },
+    {
+      "endpoint": "/predict-risk",
+      "method": "POST",
+      "request": {
+        "customer_id": "CUST0649",
+        "features": {
+          "order_hour": 20,
+          "city": "Bengaluru",
+          "city_tier": "Metro",
+          "cuisine_category": "Desserts",
+          "membership_level": "Silver",
+          "payment_mode": "Debit Card",
+          "weather": "Clear",
+          "items_count": 2,
+          "order_value_inr": 180.32,
+          "delivery_distance_km": 8.04,
+          "promised_eta_min": 32,
+          "actual_delivery_min": 56,
+          "restaurant_rating": 4.3,
+          "customer_age": 37.0,
+          "customer_tenure_days": 587,
+          "orders_last_90d": 21,
+          "avg_order_value_inr": 892.8,
+          "customer_segment": "3",
+          "delay_minutes": 24,
+          "is_late": 1,
+          "value_per_item": 90.16,
+          "order_year": 2025,
+          "order_month": 3,
+          "order_day": 26,
+          "order_weekday": 2
+        }
+      },
+      "status_code": 200,
+      "response": {
+        "status": "success",
+        "prediction_mode": "features",
+        "customer_id": "CUST0649",
+        "risk_probability": 0.519243,
+        "RISK_THRESHOLD": 0.4,
+        "flag": true,
+        "model_version": "v2",
+        "latency_ms": 42.736
+      },
+      "round_trip_latency_ms": 45.927,
+      "test": "Valid features 2",
+      "passed": true
+    },
+    {
+      "endpoint": "/predict-risk",
+      "method": "POST",
+      "request": {
+        "customer_id": "CUST0785",
+        "features": {
+          "order_hour": 18,
+          "city": "Jaipur",
+          "city_tier": "Tier-2",
+          "cuisine_category": "Italian",
+          "membership_level": "Regular",
+          "payment_mode": "Cash",
+          "weather": "Clear",
+          "items_count": 2,
+          "order_value_inr": 316.06,
+          "delivery_distance_km": 6.42,
+          "promised_eta_min": 28,
+          "actual_delivery_min": 32,
+          "restaurant_rating": 2.8,
+          "customer_age": 44.0,
+          "customer_tenure_days": 178,
+          "orders_last_90d": 8,
+          "avg_order_value_inr": 715.99,
+          "customer_segment": "2",
+          "delay_minutes": 4,
+          "is_late": 1,
+          "value_per_item": 158.03,
+          "order_year": 2025,
+          "order_month": 12,
+          "order_day": 30,
+          "order_weekday": 1
+        }
+      },
+      "status_code": 200,
+      "response": {
+        "status": "success",
+        "prediction_mode": "features",
+        "customer_id": "CUST0785",
+        "risk_probability": 0.476735,
+        "RISK_THRESHOLD": 0.4,
+        "flag": true,
+        "model_version": "v2",
+        "latency_ms": 40.625
+      },
+      "round_trip_latency_ms": 43.65,
+      "test": "Valid features 3",
+      "passed": true
+    },
+    {
+      "endpoint": "/predict-risk",
+      "method": "POST",
+      "request": {
+        "customer_id": "CUST0852",
+        "features": {}
+      },
+      "status_code": 422,
+      "response": {
+        "detail": "Missing features: ['order_hour', 'city', 'city_tier', 'cuisine_category', 'membership_level', 'payment_mode', 'weather', 'items_count', 'order_value_inr', 'delivery_distance_km', 'promised_eta_min', 'actual_delivery_min', 'restaurant_rating', 'customer_age', 'customer_tenure_days', 'orders_last_90d', 'avg_order_value_inr', 'customer_segment', 'delay_minutes', 'is_late', 'value_per_item', 'order_year', 'order_month', 'order_day', 'order_weekday']"
+      },
+      "round_trip_latency_ms": 2.547,
+      "test": "Missing features",
+      "passed": true
+    },
+    {
+      "endpoint": "/predict-risk",
+      "method": "POST",
+      "request": {
+        "customer_id": "CUST0785",
+        "features": {
+          "order_hour": 18,
+          "city": "Jaipur",
+          "city_tier": "Tier-2",
+          "cuisine_category": "Italian",
+          "membership_level": "Regular",
+          "payment_mode": "Cash",
+          "weather": "Clear",
+          "items_count": 2,
+          "order_value_inr": "invalid",
+          "delivery_distance_km": 6.42,
+          "promised_eta_min": 28,
+          "actual_delivery_min": 32,
+          "restaurant_rating": 2.8,
+          "customer_age": 44.0,
+          "customer_tenure_days": 178,
+          "orders_last_90d": 8,
+          "avg_order_value_inr": 715.99,
+          "customer_segment": "2",
+          "delay_minutes": 4,
+          "is_late": 1,
+          "value_per_item": 158.03,
+          "order_year": 2025,
+          "order_month": 12,
+          "order_day": 30,
+          "order_weekday": 1
+        }
+      },
+      "status_code": 422,
+      "response": {
+        "detail": "order_value_inr must be numerical."
+      },
+      "round_trip_latency_ms": 2.012,
+      "test": "Invalid numerical value",
+      "passed": true
+    },
+    {
+      "endpoint": "/predict-risk",
+      "method": "POST",
+      "request": {
+        "features": {
+          "order_hour": 18,
+          "city": "Jaipur",
+          "city_tier": "Tier-2",
+          "cuisine_category": "Italian",
+          "membership_level": "Regular",
+          "payment_mode": "Cash",
+          "weather": "Clear",
+          "items_count": 2,
+          "order_value_inr": 316.06,
+          "delivery_distance_km": 6.42,
+          "promised_eta_min": 28,
+          "actual_delivery_min": 32,
+          "restaurant_rating": 2.8,
+          "customer_age": 44.0,
+          "customer_tenure_days": 178,
+          "orders_last_90d": 8,
+          "avg_order_value_inr": 715.99,
+          "customer_segment": "2",
+          "delay_minutes": 4,
+          "is_late": 1,
+          "value_per_item": 158.03,
+          "order_year": 2025,
+          "order_month": 12,
+          "order_day": 30,
+          "order_weekday": 1
+        }
+      },
+      "status_code": 422,
+      "response": {
+        "detail": [
+          {
+            "type": "missing",
+            "loc": [
+              "body",
+              "RiskRequest",
+              "order_id"
+            ],
+            "msg": "Field required",
+            "input": {
+              "features": {
+                "order_hour": 18,
+                "city": "Jaipur",
+                "city_tier": "Tier-2",
+                "cuisine_category": "Italian",
+                "membership_level": "Regular",
+                "payment_mode": "Cash",
+                "weather": "Clear",
+                "items_count": 2,
+                "order_value_inr": 316.06,
+                "delivery_distance_km": 6.42,
+                "promised_eta_min": 28,
+                "actual_delivery_min": 32,
+                "restaurant_rating": 2.8,
+                "customer_age": 44.0,
+                "customer_tenure_days": 178,
+                "orders_last_90d": 8,
+                "avg_order_value_inr": 715.99,
+                "customer_segment": "2",
+                "delay_minutes": 4,
+                "is_late": 1,
+                "value_per_item": 158.03,
+                "order_year": 2025,
+                "order_month": 12,
+                "order_day": 30,
+                "order_weekday": 1
+              }
+            }
+          },
+          {
+            "type": "extra_forbidden",
+            "loc": [
+              "body",
+              "RiskRequest",
+              "features"
+            ],
+            "msg": "Extra inputs are not permitted",
+            "input": {
+              "order_hour": 18,
+              "city": "Jaipur",
+              "city_tier": "Tier-2",
+              "cuisine_category": "Italian",
+              "membership_level": "Regular",
+              "payment_mode": "Cash",
+              "weather": "Clear",
+              "items_count": 2,
+              "order_value_inr": 316.06,
+              "delivery_distance_km": 6.42,
+              "promised_eta_min": 28,
+              "actual_delivery_min": 32,
+              "restaurant_rating": 2.8,
+              "customer_age": 44.0,
+              "customer_tenure_days": 178,
+              "orders_last_90d": 8,
+              "avg_order_value_inr": 715.99,
+              "customer_segment": "2",
+              "delay_minutes": 4,
+              "is_late": 1,
+              "value_per_item": 158.03,
+              "order_year": 2025,
+              "order_month": 12,
+              "order_day": 30,
+              "order_weekday": 1
+            }
+          },
+          {
+            "type": "missing",
+            "loc": [
+              "body",
+              "FeatureRiskRequest",
+              "customer_id"
+            ],
+            "msg": "Field required",
+            "input": {
+              "features": {
+                "order_hour": 18,
+                "city": "Jaipur",
+                "city_tier": "Tier-2",
+                "cuisine_category": "Italian",
+                "membership_level": "Regular",
+                "payment_mode": "Cash",
+                "weather": "Clear",
+                "items_count": 2,
+                "order_value_inr": 316.06,
+                "delivery_distance_km": 6.42,
+                "promised_eta_min": 28,
+                "actual_delivery_min": 32,
+                "restaurant_rating": 2.8,
+                "customer_age": 44.0,
+                "customer_tenure_days": 178,
+                "orders_last_90d": 8,
+                "avg_order_value_inr": 715.99,
+                "customer_segment": "2",
+                "delay_minutes": 4,
+                "is_late": 1,
+                "value_per_item": 158.03,
+                "order_year": 2025,
+                "order_month": 12,
+                "order_day": 30,
+                "order_weekday": 1
+              }
+            }
+          }
+        ]
+      },
+      "round_trip_latency_ms": 2.434,
+      "test": "Missing customer ID",
+      "passed": true
+    }
+  ]
+}
