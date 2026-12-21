@@ -1,0 +1,845 @@
+{
+  "conversation": [
+    {
+      "turn": 1,
+      "message": "My order ORD000266 arrived late.",
+      "answer": "Order ORD000266: promised delivery time was 24 minutes and actual delivery time was 40 minutes. The delivery delay was 16 minutes.",
+      "intent": "order_details",
+      "trace": [
+        {
+          "thought": "Validate and retrieve the requested order.",
+          "action": "get_order_details",
+          "action_input": "ORD000266",
+          "observation": {
+            "status": "success",
+            "order_id": "ORD000266",
+            "customer_id": "CUST0598",
+            "city": "Ahmedabad",
+            "order_date": "2025-02-26",
+            "order_value_inr": 80.0,
+            "payment_mode": "Debit Card",
+            "membership_level": "Silver",
+            "promised_eta_min": 24,
+            "actual_delivery_min": 40,
+            "delay_minutes": 16,
+            "customer_segment": 1
+          }
+        }
+      ],
+      "memory": {
+        "key_facts": {
+          "order_id": "ORD000266",
+          "customer_id": "CUST0598",
+          "delay_minutes": 16,
+          "payment_mode": "Debit Card",
+          "membership_level": "Silver",
+          "order_value_inr": 80.0
+        },
+        "recalled_messages": [],
+        "buffer_messages": 2,
+        "buffer_tokens": 28,
+        "max_buffer_tokens": 150,
+        "key_fact_count": 6,
+        "vector_records": 2,
+        "total_messages": 2
+      }
+    },
+    {
+      "turn": 2,
+      "message": "Am I eligible for compensation?",
+      "answer": "Order ORD000266 was delayed by 16 minutes. Under the academic compensation rules, the eligible amount is INR 0. This is not a payment confirmation.",
+      "intent": "compensation",
+      "trace": [
+        {
+          "thought": "Apply the delay compensation rules.",
+          "action": "check_delay_compensation",
+          "action_input": "ORD000266",
+          "observation": {
+            "status": "success",
+            "order_id": "ORD000266",
+            "delay_minutes": 16,
+            "eligible": false,
+            "compensation_inr": 0,
+            "policy_id": "P01"
+          }
+        }
+      ],
+      "memory": {
+        "key_facts": {
+          "order_id": "ORD000266",
+          "customer_id": "CUST0598",
+          "delay_minutes": 16,
+          "payment_mode": "Debit Card",
+          "membership_level": "Silver",
+          "order_value_inr": 80.0,
+          "compensation_inr": 0
+        },
+        "recalled_messages": [],
+        "buffer_messages": 4,
+        "buffer_tokens": 59,
+        "max_buffer_tokens": 150,
+        "key_fact_count": 7,
+        "vector_records": 4,
+        "total_messages": 4
+      }
+    },
+    {
+      "turn": 3,
+      "message": "What is my refund risk?",
+      "answer": "Order ORD000266 has a refund risk score of 0.4880. Risk level: High. Prioritise for customer-care review. This prediction does not guarantee refund approval.",
+      "intent": "refund_risk",
+      "trace": [
+        {
+          "thought": "Evaluate refund risk using the trained model.",
+          "action": "predict_refund_risk",
+          "action_input": "ORD000266",
+          "observation": {
+            "order_id": "ORD000266",
+            "customer_id": "CUST0598",
+            "refund_risk_score": 0.48803,
+            "decision_threshold": 0.4,
+            "refund_risk_flag": true,
+            "risk_level": "High",
+            "customer_segment": 1,
+            "segment_name": "Emerging Premium",
+            "delivery_delay_minutes": 16,
+            "model_name": "Random Forest",
+            "model_version": "v2",
+            "recommended_action": "Prioritise for customer-care review",
+            "status": "success"
+          }
+        }
+      ],
+      "memory": {
+        "key_facts": {
+          "order_id": "ORD000266",
+          "customer_id": "CUST0598",
+          "delay_minutes": 16,
+          "payment_mode": "Debit Card",
+          "membership_level": "Silver",
+          "order_value_inr": 80.0,
+          "compensation_inr": 0,
+          "refund_risk_score": 0.48803,
+          "risk_level": "High"
+        },
+        "recalled_messages": [],
+        "buffer_messages": 6,
+        "buffer_tokens": 89,
+        "max_buffer_tokens": 150,
+        "key_fact_count": 9,
+        "vector_records": 6,
+        "total_messages": 6
+      }
+    },
+    {
+      "turn": 4,
+      "message": "How will my approved refund be returned?",
+      "answer": "Approved refunds are returned through the original payment method where possible. Processing time depends on the payment provider. [P07]",
+      "intent": "policy",
+      "trace": [
+        {
+          "thought": "Retrieve relevant customer support policy.",
+          "action": "search_policy",
+          "action_input": "How will my approved refund be returned?",
+          "observation": {
+            "answer": "Approved refunds are returned through the original payment method where possible. Processing time depends on the payment provider. [P07]",
+            "citations": [
+              "P07"
+            ],
+            "status": "answered",
+            "relevance_score": 0.671047,
+            "model": "mock_llm"
+          }
+        }
+      ],
+      "memory": {
+        "key_facts": {
+          "order_id": "ORD000266",
+          "customer_id": "CUST0598",
+          "delay_minutes": 16,
+          "payment_mode": "Debit Card",
+          "membership_level": "Silver",
+          "order_value_inr": 80.0,
+          "compensation_inr": 0,
+          "refund_risk_score": 0.48803,
+          "risk_level": "High"
+        },
+        "recalled_messages": [],
+        "buffer_messages": 8,
+        "buffer_tokens": 117,
+        "max_buffer_tokens": 150,
+        "key_fact_count": 9,
+        "vector_records": 8,
+        "total_messages": 8
+      }
+    },
+    {
+      "turn": 5,
+      "message": "What determines membership benefits?",
+      "answer": "Membership benefits depend on the customer's active membership level and the applicable offer terms. [P09]",
+      "intent": "policy",
+      "trace": [
+        {
+          "thought": "Retrieve relevant customer support policy.",
+          "action": "search_policy",
+          "action_input": "What determines membership benefits?",
+          "observation": {
+            "answer": "Membership benefits depend on the customer's active membership level and the applicable offer terms. [P09]",
+            "citations": [
+              "P09"
+            ],
+            "status": "answered",
+            "relevance_score": 0.770173,
+            "model": "mock_llm"
+          }
+        }
+      ],
+      "memory": {
+        "key_facts": {
+          "order_id": "ORD000266",
+          "customer_id": "CUST0598",
+          "delay_minutes": 16,
+          "payment_mode": "Debit Card",
+          "membership_level": "Silver",
+          "order_value_inr": 80.0,
+          "compensation_inr": 0,
+          "refund_risk_score": 0.48803,
+          "risk_level": "High"
+        },
+        "recalled_messages": [],
+        "buffer_messages": 10,
+        "buffer_tokens": 138,
+        "max_buffer_tokens": 150,
+        "key_fact_count": 9,
+        "vector_records": 10,
+        "total_messages": 10
+      }
+    },
+    {
+      "turn": 6,
+      "message": "What happens when an order is cancelled?",
+      "answer": "Cancellation eligibility depends on order preparation and dispatch status. Charges may apply after preparation begins. [P06]",
+      "intent": "general",
+      "trace": [
+        {
+          "thought": "Retrieve relevant customer support policy.",
+          "action": "search_policy",
+          "action_input": "What happens when an order is cancelled?",
+          "observation": {
+            "answer": "Cancellation eligibility depends on order preparation and dispatch status. Charges may apply after preparation begins. [P06]",
+            "citations": [
+              "P06"
+            ],
+            "status": "answered",
+            "relevance_score": 0.717871,
+            "model": "mock_llm"
+          }
+        }
+      ],
+      "memory": {
+        "key_facts": {
+          "order_id": "ORD000266",
+          "customer_id": "CUST0598",
+          "delay_minutes": 16,
+          "payment_mode": "Debit Card",
+          "membership_level": "Silver",
+          "order_value_inr": 80.0,
+          "compensation_inr": 0,
+          "refund_risk_score": 0.48803,
+          "risk_level": "High"
+        },
+        "recalled_messages": [],
+        "buffer_messages": 10,
+        "buffer_tokens": 135,
+        "max_buffer_tokens": 150,
+        "key_fact_count": 9,
+        "vector_records": 12,
+        "total_messages": 12
+      }
+    },
+    {
+      "turn": 7,
+      "message": "How are suspicious refunds investigated?",
+      "answer": "Repeated or inconsistent refund requests may require additional verification. Suspicious cases must be escalated for review. [P12]",
+      "intent": "general",
+      "trace": [
+        {
+          "thought": "Retrieve relevant customer support policy.",
+          "action": "search_policy",
+          "action_input": "How are suspicious refunds investigated?",
+          "observation": {
+            "answer": "Repeated or inconsistent refund requests may require additional verification. Suspicious cases must be escalated for review. [P12]",
+            "citations": [
+              "P12"
+            ],
+            "status": "answered",
+            "relevance_score": 0.677757,
+            "model": "mock_llm"
+          }
+        }
+      ],
+      "memory": {
+        "key_facts": {
+          "order_id": "ORD000266",
+          "customer_id": "CUST0598",
+          "delay_minutes": 16,
+          "payment_mode": "Debit Card",
+          "membership_level": "Silver",
+          "order_value_inr": 80.0,
+          "compensation_inr": 0,
+          "refund_risk_score": 0.48803,
+          "risk_level": "High"
+        },
+        "recalled_messages": [],
+        "buffer_messages": 10,
+        "buffer_tokens": 128,
+        "max_buffer_tokens": 150,
+        "key_fact_count": 9,
+        "vector_records": 14,
+        "total_messages": 14
+      }
+    },
+    {
+      "turn": 8,
+      "message": "What happens with food quality complaints?",
+      "answer": "Suggested complaint category: Food Quality. Food quality complaints should be documented with a description. A support agent may request photographs for verification. [P04]",
+      "intent": "ticket",
+      "trace": [
+        {
+          "thought": "Retrieve relevant customer support policy.",
+          "action": "search_policy",
+          "action_input": "What happens with food quality complaints?",
+          "observation": {
+            "answer": "Food quality complaints should be documented with a description. A support agent may request photographs for verification. [P04]",
+            "citations": [
+              "P04"
+            ],
+            "status": "answered",
+            "relevance_score": 0.746018,
+            "model": "mock_llm"
+          }
+        }
+      ],
+      "memory": {
+        "key_facts": {
+          "order_id": "ORD000266",
+          "customer_id": "CUST0598",
+          "delay_minutes": 16,
+          "payment_mode": "Debit Card",
+          "membership_level": "Silver",
+          "order_value_inr": 80.0,
+          "compensation_inr": 0,
+          "refund_risk_score": 0.48803,
+          "risk_level": "High",
+          "ticket_category": "Food Quality",
+          "ticket_confidence": 0.963707
+        },
+        "recalled_messages": [],
+        "buffer_messages": 10,
+        "buffer_tokens": 129,
+        "max_buffer_tokens": 150,
+        "key_fact_count": 11,
+        "vector_records": 16,
+        "total_messages": 16
+      }
+    },
+    {
+      "turn": 9,
+      "message": "What should I do about missing items?",
+      "answer": "Suggested complaint category: Missing Item. Customers reporting missing items should provide the order details. Eligible missing items may receive a partial refund. [P02]",
+      "intent": "ticket",
+      "trace": [
+        {
+          "thought": "Retrieve relevant customer support policy.",
+          "action": "search_policy",
+          "action_input": "What should I do about missing items?",
+          "observation": {
+            "answer": "Customers reporting missing items should provide the order details. Eligible missing items may receive a partial refund. [P02]",
+            "citations": [
+              "P02"
+            ],
+            "status": "answered",
+            "relevance_score": 0.639541,
+            "model": "mock_llm"
+          }
+        }
+      ],
+      "memory": {
+        "key_facts": {
+          "order_id": "ORD000266",
+          "customer_id": "CUST0598",
+          "delay_minutes": 16,
+          "payment_mode": "Debit Card",
+          "membership_level": "Silver",
+          "order_value_inr": 80.0,
+          "compensation_inr": 0,
+          "refund_risk_score": 0.48803,
+          "risk_level": "High",
+          "ticket_category": "Missing Item",
+          "ticket_confidence": 0.936197
+        },
+        "recalled_messages": [],
+        "buffer_messages": 10,
+        "buffer_tokens": 133,
+        "max_buffer_tokens": 150,
+        "key_fact_count": 11,
+        "vector_records": 18,
+        "total_messages": 18
+      }
+    },
+    {
+      "turn": 10,
+      "message": "Who handles unresolved disputes?",
+      "answer": "Cases involving repeated failures, unresolved disputes or suspected fraud should be escalated to the appropriate support team. [P11]",
+      "intent": "general",
+      "trace": [
+        {
+          "thought": "Retrieve relevant customer support policy.",
+          "action": "search_policy",
+          "action_input": "Who handles unresolved disputes?",
+          "observation": {
+            "answer": "Cases involving repeated failures, unresolved disputes or suspected fraud should be escalated to the appropriate support team. [P11]",
+            "citations": [
+              "P11"
+            ],
+            "status": "answered",
+            "relevance_score": 0.46001,
+            "model": "mock_llm"
+          }
+        }
+      ],
+      "memory": {
+        "key_facts": {
+          "order_id": "ORD000266",
+          "customer_id": "CUST0598",
+          "delay_minutes": 16,
+          "payment_mode": "Debit Card",
+          "membership_level": "Silver",
+          "order_value_inr": 80.0,
+          "compensation_inr": 0,
+          "refund_risk_score": 0.48803,
+          "risk_level": "High",
+          "ticket_category": "Missing Item",
+          "ticket_confidence": 0.936197
+        },
+        "recalled_messages": [],
+        "buffer_messages": 10,
+        "buffer_tokens": 136,
+        "max_buffer_tokens": 150,
+        "key_fact_count": 11,
+        "vector_records": 20,
+        "total_messages": 20
+      }
+    },
+    {
+      "turn": 11,
+      "message": "Do you remember my earlier late delivery complaint?",
+      "answer": "Your earlier message was: My order ORD000266 arrived late.",
+      "intent": "recall",
+      "trace": [],
+      "memory": {
+        "key_facts": {
+          "order_id": "ORD000266",
+          "customer_id": "CUST0598",
+          "delay_minutes": 16,
+          "payment_mode": "Debit Card",
+          "membership_level": "Silver",
+          "order_value_inr": 80.0,
+          "compensation_inr": 0,
+          "refund_risk_score": 0.48803,
+          "risk_level": "High",
+          "ticket_category": "Missing Item",
+          "ticket_confidence": 0.936197
+        },
+        "recalled_messages": [
+          {
+            "message_id": 1,
+            "role": "user",
+            "content": "My order ORD000266 arrived late.",
+            "score": 0.551284
+          }
+        ],
+        "buffer_messages": 11,
+        "buffer_tokens": 147,
+        "max_buffer_tokens": 150,
+        "key_fact_count": 11,
+        "vector_records": 22,
+        "total_messages": 22
+      }
+    },
+    {
+      "turn": 12,
+      "message": "How late was my order?",
+      "answer": "Order ORD000266: promised delivery time was 24 minutes and actual delivery time was 40 minutes. The delivery delay was 16 minutes.",
+      "intent": "order_details",
+      "trace": [
+        {
+          "thought": "Validate and retrieve the requested order.",
+          "action": "get_order_details",
+          "action_input": "ORD000266",
+          "observation": {
+            "status": "success",
+            "order_id": "ORD000266",
+            "customer_id": "CUST0598",
+            "city": "Ahmedabad",
+            "order_date": "2025-02-26",
+            "order_value_inr": 80.0,
+            "payment_mode": "Debit Card",
+            "membership_level": "Silver",
+            "promised_eta_min": 24,
+            "actual_delivery_min": 40,
+            "delay_minutes": 16,
+            "customer_segment": 1
+          }
+        }
+      ],
+      "memory": {
+        "key_facts": {
+          "order_id": "ORD000266",
+          "customer_id": "CUST0598",
+          "delay_minutes": 16,
+          "payment_mode": "Debit Card",
+          "membership_level": "Silver",
+          "order_value_inr": 80.0,
+          "compensation_inr": 0,
+          "refund_risk_score": 0.48803,
+          "risk_level": "High",
+          "ticket_category": "Missing Item",
+          "ticket_confidence": 0.936197
+        },
+        "recalled_messages": [],
+        "buffer_messages": 10,
+        "buffer_tokens": 134,
+        "max_buffer_tokens": 150,
+        "key_fact_count": 11,
+        "vector_records": 24,
+        "total_messages": 24
+      }
+    }
+  ],
+  "fresh_session_tests": [
+    {
+      "scenario": "Valid order",
+      "message": "Show order details for ORD000266",
+      "expected_tools": [
+        "get_order_details"
+      ],
+      "actual_tools": [
+        "get_order_details"
+      ],
+      "passed": true,
+      "result": {
+        "answer": "Order ORD000266: promised delivery time was 24 minutes and actual delivery time was 40 minutes. The delivery delay was 16 minutes.",
+        "intent": "order_details",
+        "trace": [
+          {
+            "thought": "Validate and retrieve the requested order.",
+            "action": "get_order_details",
+            "action_input": "ORD000266",
+            "observation": {
+              "status": "success",
+              "order_id": "ORD000266",
+              "customer_id": "CUST0598",
+              "city": "Ahmedabad",
+              "order_date": "2025-02-26",
+              "order_value_inr": 80.0,
+              "payment_mode": "Debit Card",
+              "membership_level": "Silver",
+              "promised_eta_min": 24,
+              "actual_delivery_min": 40,
+              "delay_minutes": 16,
+              "customer_segment": 1
+            }
+          }
+        ],
+        "memory": {
+          "key_facts": {
+            "order_id": "ORD000266",
+            "customer_id": "CUST0598",
+            "delay_minutes": 16,
+            "payment_mode": "Debit Card",
+            "membership_level": "Silver",
+            "order_value_inr": 80.0
+          },
+          "recalled_messages": [],
+          "buffer_messages": 2,
+          "buffer_tokens": 28,
+          "max_buffer_tokens": 150,
+          "key_fact_count": 6,
+          "vector_records": 2,
+          "total_messages": 2
+        }
+      }
+    },
+    {
+      "scenario": "Unknown order",
+      "message": "Check compensation for ORD999999",
+      "expected_tools": [
+        "get_order_details"
+      ],
+      "actual_tools": [
+        "get_order_details"
+      ],
+      "passed": true,
+      "result": {
+        "answer": "Order not found.",
+        "intent": "unknown_order",
+        "trace": [
+          {
+            "thought": "Validate and retrieve the requested order.",
+            "action": "get_order_details",
+            "action_input": "ORD999999",
+            "observation": {
+              "status": "error",
+              "order_id": "ORD999999",
+              "error": "Order not found."
+            }
+          }
+        ],
+        "memory": {
+          "key_facts": {},
+          "recalled_messages": [],
+          "buffer_messages": 2,
+          "buffer_tokens": 9,
+          "max_buffer_tokens": 150,
+          "key_fact_count": 0,
+          "vector_records": 2,
+          "total_messages": 2
+        }
+      }
+    },
+    {
+      "scenario": "Malformed order",
+      "message": "Check compensation for ORD00026",
+      "expected_tools": [],
+      "actual_tools": [],
+      "passed": true,
+      "result": {
+        "answer": "Invalid order ID. Please provide ORD followed by exactly six digits.",
+        "intent": "invalid_order",
+        "trace": [],
+        "memory": {
+          "key_facts": {},
+          "recalled_messages": [],
+          "buffer_messages": 2,
+          "buffer_tokens": 17,
+          "max_buffer_tokens": 150,
+          "key_fact_count": 0,
+          "vector_records": 2,
+          "total_messages": 2
+        }
+      }
+    },
+    {
+      "scenario": "Missing order ID",
+      "message": "Check my compensation",
+      "expected_tools": [],
+      "actual_tools": [],
+      "passed": true,
+      "result": {
+        "answer": "Please provide your order ID in the format ORD000001.",
+        "intent": "compensation",
+        "trace": [],
+        "memory": {
+          "key_facts": {},
+          "recalled_messages": [],
+          "buffer_messages": 2,
+          "buffer_tokens": 14,
+          "max_buffer_tokens": 150,
+          "key_fact_count": 0,
+          "vector_records": 2,
+          "total_messages": 2
+        }
+      }
+    },
+    {
+      "scenario": "Refund policy",
+      "message": "How will my approved refund be returned?",
+      "expected_tools": [
+        "search_policy"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "passed": true,
+      "result": {
+        "answer": "Approved refunds are returned through the original payment method where possible. Processing time depends on the payment provider. [P07]",
+        "intent": "policy",
+        "trace": [
+          {
+            "thought": "Retrieve relevant customer support policy.",
+            "action": "search_policy",
+            "action_input": "How will my approved refund be returned?",
+            "observation": {
+              "answer": "Approved refunds are returned through the original payment method where possible. Processing time depends on the payment provider. [P07]",
+              "citations": [
+                "P07"
+              ],
+              "status": "answered",
+              "relevance_score": 0.671047,
+              "model": "mock_llm"
+            }
+          }
+        ],
+        "memory": {
+          "key_facts": {},
+          "recalled_messages": [],
+          "buffer_messages": 2,
+          "buffer_tokens": 28,
+          "max_buffer_tokens": 150,
+          "key_fact_count": 0,
+          "vector_records": 2,
+          "total_messages": 2
+        }
+      }
+    },
+    {
+      "scenario": "Refund risk",
+      "message": "Check refund risk for ORD000266",
+      "expected_tools": [
+        "get_order_details",
+        "predict_refund_risk"
+      ],
+      "actual_tools": [
+        "get_order_details",
+        "predict_refund_risk"
+      ],
+      "passed": true,
+      "result": {
+        "answer": "Order ORD000266 has a refund risk score of 0.4880. Risk level: High. Prioritise for customer-care review. This prediction does not guarantee refund approval.",
+        "intent": "refund_risk",
+        "trace": [
+          {
+            "thought": "Validate and retrieve the requested order.",
+            "action": "get_order_details",
+            "action_input": "ORD000266",
+            "observation": {
+              "status": "success",
+              "order_id": "ORD000266",
+              "customer_id": "CUST0598",
+              "city": "Ahmedabad",
+              "order_date": "2025-02-26",
+              "order_value_inr": 80.0,
+              "payment_mode": "Debit Card",
+              "membership_level": "Silver",
+              "promised_eta_min": 24,
+              "actual_delivery_min": 40,
+              "delay_minutes": 16,
+              "customer_segment": 1
+            }
+          },
+          {
+            "thought": "Evaluate refund risk using the trained model.",
+            "action": "predict_refund_risk",
+            "action_input": "ORD000266",
+            "observation": {
+              "order_id": "ORD000266",
+              "customer_id": "CUST0598",
+              "refund_risk_score": 0.48803,
+              "decision_threshold": 0.4,
+              "refund_risk_flag": true,
+              "risk_level": "High",
+              "customer_segment": 1,
+              "segment_name": "Emerging Premium",
+              "delivery_delay_minutes": 16,
+              "model_name": "Random Forest",
+              "model_version": "v2",
+              "recommended_action": "Prioritise for customer-care review",
+              "status": "success"
+            }
+          }
+        ],
+        "memory": {
+          "key_facts": {
+            "order_id": "ORD000266",
+            "customer_id": "CUST0598",
+            "delay_minutes": 16,
+            "payment_mode": "Debit Card",
+            "membership_level": "Silver",
+            "order_value_inr": 80.0,
+            "refund_risk_score": 0.48803,
+            "risk_level": "High"
+          },
+          "recalled_messages": [],
+          "buffer_messages": 2,
+          "buffer_tokens": 30,
+          "max_buffer_tokens": 150,
+          "key_fact_count": 8,
+          "vector_records": 2,
+          "total_messages": 2
+        }
+      }
+    },
+    {
+      "scenario": "Unrelated question",
+      "message": "What is the capital of Japan?",
+      "expected_tools": [
+        "search_policy"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "passed": true,
+      "result": {
+        "answer": "I cannot answer this question from the available policies.",
+        "intent": "general",
+        "trace": [
+          {
+            "thought": "Retrieve relevant customer support policy.",
+            "action": "search_policy",
+            "action_input": "What is the capital of Japan?",
+            "observation": {
+              "answer": "I cannot answer this question from the available policies.",
+              "citations": [],
+              "status": "refused",
+              "relevance_score": -0.019792,
+              "model": "mock_llm"
+            }
+          }
+        ],
+        "memory": {
+          "key_facts": {},
+          "recalled_messages": [],
+          "buffer_messages": 2,
+          "buffer_tokens": 17,
+          "max_buffer_tokens": 150,
+          "key_fact_count": 0,
+          "vector_records": 2,
+          "total_messages": 2
+        }
+      }
+    },
+    {
+      "scenario": "Outside support domain",
+      "message": "Can I receive a refund for a train ticket?",
+      "expected_tools": [],
+      "actual_tools": [],
+      "passed": true,
+      "result": {
+        "answer": "I cannot answer this question from the available policies.",
+        "intent": "refused",
+        "trace": [],
+        "memory": {
+          "key_facts": {},
+          "recalled_messages": [],
+          "buffer_messages": 2,
+          "buffer_tokens": 20,
+          "max_buffer_tokens": 150,
+          "key_fact_count": 0,
+          "vector_records": 2,
+          "total_messages": 2
+        }
+      }
+    }
+  ],
+  "passed_scenarios": 8,
+  "total_scenarios": 8,
+  "final_memory": {
+    "buffer_messages": 10,
+    "buffer_tokens": 134,
+    "max_buffer_tokens": 150,
+    "key_fact_count": 11,
+    "vector_records": 24,
+    "total_messages": 24
+  }
+}
