@@ -1,0 +1,130 @@
+{
+    "champion": "MLP",
+    "classes": [
+        "Cancellation",
+        "Food Quality",
+        "Late Delivery",
+        "Missing Item",
+        "Payment Issue",
+        "Wrong Item"
+    ],
+    "random_state": 42,
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "tfidf_best_c": 0.1,
+    "mlp_epochs": 100,
+    "mlp_best_epoch": 100,
+    "tfidf_results": {
+        "accuracy": 0.4601226993865031,
+        "macro_f1": 0.4165387375421014,
+        "classification_report": "               precision    recall  f1-score   support\n\n Cancellation       0.76      1.00      0.86        22\n Food Quality       0.00      0.00      0.00        33\nLate Delivery       0.33      0.54      0.41        26\n Missing Item       0.94      0.55      0.69        31\nPayment Issue       0.09      0.04      0.05        26\n   Wrong Item       0.34      0.84      0.48        25\n\n     accuracy                           0.46       163\n    macro avg       0.41      0.49      0.42       163\n weighted avg       0.40      0.46      0.40       163\n",
+        "confusion_matrix": [
+            [
+                22,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                3,
+                0,
+                18,
+                0,
+                0,
+                12
+            ],
+            [
+                0,
+                0,
+                14,
+                0,
+                10,
+                2
+            ],
+            [
+                1,
+                0,
+                0,
+                17,
+                0,
+                13
+            ],
+            [
+                0,
+                0,
+                11,
+                0,
+                1,
+                14
+            ],
+            [
+                3,
+                0,
+                0,
+                1,
+                0,
+                21
+            ]
+        ]
+    },
+    "mlp_results": {
+        "accuracy": 0.8404907975460123,
+        "macro_f1": 0.7631402795860128,
+        "classification_report": "               precision    recall  f1-score   support\n\n Cancellation       0.76      1.00      0.86        22\n Food Quality       0.86      0.97      0.91        33\nLate Delivery       0.87      1.00      0.93        26\n Missing Item       0.78      1.00      0.87        31\nPayment Issue       1.00      1.00      1.00        26\n   Wrong Item       0.00      0.00      0.00        25\n\n     accuracy                           0.84       163\n    macro avg       0.71      0.83      0.76       163\n weighted avg       0.72      0.84      0.78       163\n",
+        "confusion_matrix": [
+            [
+                22,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                32,
+                0,
+                0,
+                0,
+                1
+            ],
+            [
+                0,
+                0,
+                26,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                31,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                0,
+                26,
+                0
+            ],
+            [
+                7,
+                5,
+                4,
+                9,
+                0,
+                0
+            ]
+        ]
+    },
+    "validation_scores": {
+        "TF-IDF": 0.6052631578947368,
+        "MLP": 0.8863932749046849
+    }
+}
