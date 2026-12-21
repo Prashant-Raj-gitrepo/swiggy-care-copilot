@@ -1,0 +1,901 @@
+ticket_id,order_id,ticket_text,category
+TKT0001,ORD03135,The delivery partner is taking too long.,Late Delivery
+TKT0002,ORD00705,Please check the delay in my delivery.,Late Delivery
+TKT0003,ORD03258,My food has not arrived within the promised time.,Late Delivery
+TKT0004,ORD00037,Please check the delay in my delivery.,Late Delivery
+TKT0005,ORD03945,Please check the delay in my delivery.,Late Delivery
+TKT0006,ORD01685,My food has not arrived within the promised time.,Late Delivery
+TKT0007,ORD01643,Please check the delay in my delivery.,Late Delivery
+TKT0008,ORD03786,Please check the delay in my delivery.,Late Delivery
+TKT0009,ORD01849,Please check the delay in my delivery.,Late Delivery
+TKT0010,ORD02227,My food has not arrived within the promised time.,Late Delivery
+TKT0011,ORD02586,My food has not arrived within the promised time.,Late Delivery
+TKT0012,ORD02529,Please check the delay in my delivery.,Late Delivery
+TKT0013,ORD02702,The delivery partner is taking too long.,Late Delivery
+TKT0014,ORD03694,My food has not arrived within the promised time.,Late Delivery
+TKT0015,ORD01905,My food has not arrived within the promised time.,Late Delivery
+TKT0016,ORD03452,Please check the delay in my delivery.,Late Delivery
+TKT0017,ORD02717,The delivery partner is taking too long.,Late Delivery
+TKT0018,ORD00827,My order is late and has not arrived yet.,Late Delivery
+TKT0019,ORD02398,Please check the delay in my delivery.,Late Delivery
+TKT0020,ORD02046,My order is late and has not arrived yet.,Late Delivery
+TKT0021,ORD02944,My order is late and has not arrived yet.,Late Delivery
+TKT0022,ORD00801,My order is late and has not arrived yet.,Late Delivery
+TKT0023,ORD02479,The delivery partner is taking too long.,Late Delivery
+TKT0024,ORD01876,The delivery partner is taking too long.,Late Delivery
+TKT0025,ORD00874,My order is late and has not arrived yet.,Late Delivery
+TKT0026,ORD00882,Please check the delay in my delivery.,Late Delivery
+TKT0027,ORD03753,The delivery partner is taking too long.,Late Delivery
+TKT0028,ORD03991,My food has not arrived within the promised time.,Late Delivery
+TKT0029,ORD01704,My order is late and has not arrived yet.,Late Delivery
+TKT0030,ORD02972,My food has not arrived within the promised time.,Late Delivery
+TKT0031,ORD00167,My order is late and has not arrived yet.,Late Delivery
+TKT0032,ORD00735,My order is late and has not arrived yet.,Late Delivery
+TKT0033,ORD00567,The delivery partner is taking too long.,Late Delivery
+TKT0034,ORD02403,Please check the delay in my delivery.,Late Delivery
+TKT0035,ORD03261,The delivery partner is taking too long.,Late Delivery
+TKT0036,ORD02299,My order is late and has not arrived yet.,Late Delivery
+TKT0037,ORD02928,Please check the delay in my delivery.,Late Delivery
+TKT0038,ORD00794,My food has not arrived within the promised time.,Late Delivery
+TKT0039,ORD01139,The delivery partner is taking too long.,Late Delivery
+TKT0040,ORD01168,The delivery partner is taking too long.,Late Delivery
+TKT0041,ORD00702,Please check the delay in my delivery.,Late Delivery
+TKT0042,ORD02426,The delivery partner is taking too long.,Late Delivery
+TKT0043,ORD00279,Please check the delay in my delivery.,Late Delivery
+TKT0044,ORD00307,My food has not arrived within the promised time.,Late Delivery
+TKT0045,ORD02312,My order is late and has not arrived yet.,Late Delivery
+TKT0046,ORD01942,My order is late and has not arrived yet.,Late Delivery
+TKT0047,ORD03201,Please check the delay in my delivery.,Late Delivery
+TKT0048,ORD01495,The delivery partner is taking too long.,Late Delivery
+TKT0049,ORD01386,Please check the delay in my delivery.,Late Delivery
+TKT0050,ORD02426,Please check the delay in my delivery.,Late Delivery
+TKT0051,ORD00313,Please check the delay in my delivery.,Late Delivery
+TKT0052,ORD01159,My food has not arrived within the promised time.,Late Delivery
+TKT0053,ORD03432,My food has not arrived within the promised time.,Late Delivery
+TKT0054,ORD00453,The delivery partner is taking too long.,Late Delivery
+TKT0055,ORD02202,My order is late and has not arrived yet.,Late Delivery
+TKT0056,ORD02559,My order is late and has not arrived yet.,Late Delivery
+TKT0057,ORD01250,My food has not arrived within the promised time.,Late Delivery
+TKT0058,ORD01351,The delivery partner is taking too long.,Late Delivery
+TKT0059,ORD02447,My food has not arrived within the promised time.,Late Delivery
+TKT0060,ORD02022,My order is late and has not arrived yet.,Late Delivery
+TKT0061,ORD02332,The delivery partner is taking too long.,Late Delivery
+TKT0062,ORD03920,My order is late and has not arrived yet.,Late Delivery
+TKT0063,ORD00582,The delivery partner is taking too long.,Late Delivery
+TKT0064,ORD03489,My order is late and has not arrived yet.,Late Delivery
+TKT0065,ORD00353,The delivery partner is taking too long.,Late Delivery
+TKT0066,ORD03030,The delivery partner is taking too long.,Late Delivery
+TKT0067,ORD02459,The delivery partner is taking too long.,Late Delivery
+TKT0068,ORD03419,My food has not arrived within the promised time.,Late Delivery
+TKT0069,ORD02532,My food has not arrived within the promised time.,Late Delivery
+TKT0070,ORD02876,My order is late and has not arrived yet.,Late Delivery
+TKT0071,ORD02542,My food has not arrived within the promised time.,Late Delivery
+TKT0072,ORD03307,My food has not arrived within the promised time.,Late Delivery
+TKT0073,ORD00778,My order is late and has not arrived yet.,Late Delivery
+TKT0074,ORD00830,My food has not arrived within the promised time.,Late Delivery
+TKT0075,ORD02024,My order is late and has not arrived yet.,Late Delivery
+TKT0076,ORD03527,The delivery partner is taking too long.,Late Delivery
+TKT0077,ORD02554,My food has not arrived within the promised time.,Late Delivery
+TKT0078,ORD01395,The delivery partner is taking too long.,Late Delivery
+TKT0079,ORD01812,My food has not arrived within the promised time.,Late Delivery
+TKT0080,ORD02028,My order is late and has not arrived yet.,Late Delivery
+TKT0081,ORD00425,My food has not arrived within the promised time.,Late Delivery
+TKT0082,ORD03522,Please check the delay in my delivery.,Late Delivery
+TKT0083,ORD00621,The delivery partner is taking too long.,Late Delivery
+TKT0084,ORD00200,My food has not arrived within the promised time.,Late Delivery
+TKT0085,ORD00620,The delivery partner is taking too long.,Late Delivery
+TKT0086,ORD01651,My food has not arrived within the promised time.,Late Delivery
+TKT0087,ORD00420,The delivery partner is taking too long.,Late Delivery
+TKT0088,ORD02855,My order is late and has not arrived yet.,Late Delivery
+TKT0089,ORD01314,My food has not arrived within the promised time.,Late Delivery
+TKT0090,ORD03602,My order is late and has not arrived yet.,Late Delivery
+TKT0091,ORD00696,My food has not arrived within the promised time.,Late Delivery
+TKT0092,ORD03550,Please check the delay in my delivery.,Late Delivery
+TKT0093,ORD01167,My food has not arrived within the promised time.,Late Delivery
+TKT0094,ORD01577,My food has not arrived within the promised time.,Late Delivery
+TKT0095,ORD00585,My order is late and has not arrived yet.,Late Delivery
+TKT0096,ORD01761,The delivery partner is taking too long.,Late Delivery
+TKT0097,ORD01328,My order is late and has not arrived yet.,Late Delivery
+TKT0098,ORD00832,My order is late and has not arrived yet.,Late Delivery
+TKT0099,ORD02660,My food has not arrived within the promised time.,Late Delivery
+TKT0100,ORD03787,Please check the delay in my delivery.,Late Delivery
+TKT0101,ORD02383,The delivery partner is taking too long.,Late Delivery
+TKT0102,ORD02022,My order is late and has not arrived yet.,Late Delivery
+TKT0103,ORD01447,My order is late and has not arrived yet.,Late Delivery
+TKT0104,ORD01755,Please check the delay in my delivery.,Late Delivery
+TKT0105,ORD01175,Please check the delay in my delivery.,Late Delivery
+TKT0106,ORD02043,Please check the delay in my delivery.,Late Delivery
+TKT0107,ORD00038,The delivery partner is taking too long.,Late Delivery
+TKT0108,ORD00011,My food has not arrived within the promised time.,Late Delivery
+TKT0109,ORD03351,My order is late and has not arrived yet.,Late Delivery
+TKT0110,ORD03833,The delivery partner is taking too long.,Late Delivery
+TKT0111,ORD00164,My food has not arrived within the promised time.,Late Delivery
+TKT0112,ORD03929,My food has not arrived within the promised time.,Late Delivery
+TKT0113,ORD03692,My food has not arrived within the promised time.,Late Delivery
+TKT0114,ORD03726,The delivery partner is taking too long.,Late Delivery
+TKT0115,ORD00019,My food has not arrived within the promised time.,Late Delivery
+TKT0116,ORD02314,My order is late and has not arrived yet.,Late Delivery
+TKT0117,ORD01319,My food has not arrived within the promised time.,Late Delivery
+TKT0118,ORD03807,My order is late and has not arrived yet.,Late Delivery
+TKT0119,ORD01718,My order is late and has not arrived yet.,Late Delivery
+TKT0120,ORD02469,The delivery partner is taking too long.,Late Delivery
+TKT0121,ORD00767,My food has not arrived within the promised time.,Late Delivery
+TKT0122,ORD03305,My food has not arrived within the promised time.,Late Delivery
+TKT0123,ORD01836,The delivery partner is taking too long.,Late Delivery
+TKT0124,ORD02219,The delivery partner is taking too long.,Late Delivery
+TKT0125,ORD03546,My order is late and has not arrived yet.,Late Delivery
+TKT0126,ORD01525,Please check the delay in my delivery.,Late Delivery
+TKT0127,ORD03902,My order is late and has not arrived yet.,Late Delivery
+TKT0128,ORD02602,The delivery partner is taking too long.,Late Delivery
+TKT0129,ORD00387,My order is late and has not arrived yet.,Late Delivery
+TKT0130,ORD03984,My food has not arrived within the promised time.,Late Delivery
+TKT0131,ORD00162,Please check the delay in my delivery.,Late Delivery
+TKT0132,ORD03638,My food has not arrived within the promised time.,Late Delivery
+TKT0133,ORD03263,Please check the delay in my delivery.,Late Delivery
+TKT0134,ORD02366,Please check the delay in my delivery.,Late Delivery
+TKT0135,ORD01318,My food has not arrived within the promised time.,Late Delivery
+TKT0136,ORD02099,My food has not arrived within the promised time.,Late Delivery
+TKT0137,ORD00019,The delivery partner is taking too long.,Late Delivery
+TKT0138,ORD01414,Please check the delay in my delivery.,Late Delivery
+TKT0139,ORD01719,Please check the delay in my delivery.,Late Delivery
+TKT0140,ORD03492,The delivery partner is taking too long.,Late Delivery
+TKT0141,ORD03601,My food has not arrived within the promised time.,Late Delivery
+TKT0142,ORD01275,My food has not arrived within the promised time.,Late Delivery
+TKT0143,ORD01245,My food has not arrived within the promised time.,Late Delivery
+TKT0144,ORD01431,My order is late and has not arrived yet.,Late Delivery
+TKT0145,ORD03616,The delivery partner is taking too long.,Late Delivery
+TKT0146,ORD02517,My food has not arrived within the promised time.,Late Delivery
+TKT0147,ORD00812,The delivery partner is taking too long.,Late Delivery
+TKT0148,ORD00452,My order is late and has not arrived yet.,Late Delivery
+TKT0149,ORD00672,Please check the delay in my delivery.,Late Delivery
+TKT0150,ORD02087,Please check the delay in my delivery.,Late Delivery
+TKT0151,ORD03093,Please help me with the missing food item.,Missing Item
+TKT0152,ORD02296,I received the package but an item is missing.,Missing Item
+TKT0153,ORD01950,The restaurant forgot to include one item.,Missing Item
+TKT0154,ORD03396,One item is missing from my order.,Missing Item
+TKT0155,ORD00524,One item is missing from my order.,Missing Item
+TKT0156,ORD03245,The restaurant forgot to include one item.,Missing Item
+TKT0157,ORD03062,The restaurant forgot to include one item.,Missing Item
+TKT0158,ORD02770,One item is missing from my order.,Missing Item
+TKT0159,ORD03839,One item is missing from my order.,Missing Item
+TKT0160,ORD02492,I received the package but an item is missing.,Missing Item
+TKT0161,ORD01492,Please help me with the missing food item.,Missing Item
+TKT0162,ORD03500,I received the package but an item is missing.,Missing Item
+TKT0163,ORD03533,Please help me with the missing food item.,Missing Item
+TKT0164,ORD00201,I received the package but an item is missing.,Missing Item
+TKT0165,ORD00291,Please help me with the missing food item.,Missing Item
+TKT0166,ORD00816,One item is missing from my order.,Missing Item
+TKT0167,ORD02828,The restaurant forgot to include one item.,Missing Item
+TKT0168,ORD01775,The restaurant forgot to include one item.,Missing Item
+TKT0169,ORD02511,The restaurant forgot to include one item.,Missing Item
+TKT0170,ORD02270,I received the package but an item is missing.,Missing Item
+TKT0171,ORD02382,The restaurant forgot to include one item.,Missing Item
+TKT0172,ORD01555,The restaurant forgot to include one item.,Missing Item
+TKT0173,ORD02508,Please help me with the missing food item.,Missing Item
+TKT0174,ORD01140,One item is missing from my order.,Missing Item
+TKT0175,ORD01870,Please help me with the missing food item.,Missing Item
+TKT0176,ORD03233,One item is missing from my order.,Missing Item
+TKT0177,ORD02334,One item is missing from my order.,Missing Item
+TKT0178,ORD00308,The restaurant forgot to include one item.,Missing Item
+TKT0179,ORD03136,The restaurant forgot to include one item.,Missing Item
+TKT0180,ORD02671,I received the package but an item is missing.,Missing Item
+TKT0181,ORD00458,One item is missing from my order.,Missing Item
+TKT0182,ORD00721,The restaurant forgot to include one item.,Missing Item
+TKT0183,ORD01325,I received the package but an item is missing.,Missing Item
+TKT0184,ORD02949,I received the package but an item is missing.,Missing Item
+TKT0185,ORD01097,I received the package but an item is missing.,Missing Item
+TKT0186,ORD00788,I received the package but an item is missing.,Missing Item
+TKT0187,ORD03622,The restaurant forgot to include one item.,Missing Item
+TKT0188,ORD00345,One item is missing from my order.,Missing Item
+TKT0189,ORD03265,Please help me with the missing food item.,Missing Item
+TKT0190,ORD01637,The restaurant forgot to include one item.,Missing Item
+TKT0191,ORD00520,Please help me with the missing food item.,Missing Item
+TKT0192,ORD03236,The restaurant forgot to include one item.,Missing Item
+TKT0193,ORD01495,The restaurant forgot to include one item.,Missing Item
+TKT0194,ORD01460,The restaurant forgot to include one item.,Missing Item
+TKT0195,ORD02341,I received the package but an item is missing.,Missing Item
+TKT0196,ORD01942,I received the package but an item is missing.,Missing Item
+TKT0197,ORD02716,One item is missing from my order.,Missing Item
+TKT0198,ORD01448,One item is missing from my order.,Missing Item
+TKT0199,ORD02952,Please help me with the missing food item.,Missing Item
+TKT0200,ORD00028,The restaurant forgot to include one item.,Missing Item
+TKT0201,ORD01726,One item is missing from my order.,Missing Item
+TKT0202,ORD01549,Please help me with the missing food item.,Missing Item
+TKT0203,ORD00837,Please help me with the missing food item.,Missing Item
+TKT0204,ORD02960,One item is missing from my order.,Missing Item
+TKT0205,ORD01673,I received the package but an item is missing.,Missing Item
+TKT0206,ORD00758,I received the package but an item is missing.,Missing Item
+TKT0207,ORD00649,One item is missing from my order.,Missing Item
+TKT0208,ORD00321,The restaurant forgot to include one item.,Missing Item
+TKT0209,ORD02543,Please help me with the missing food item.,Missing Item
+TKT0210,ORD03689,One item is missing from my order.,Missing Item
+TKT0211,ORD01501,The restaurant forgot to include one item.,Missing Item
+TKT0212,ORD00195,One item is missing from my order.,Missing Item
+TKT0213,ORD00010,One item is missing from my order.,Missing Item
+TKT0214,ORD02215,I received the package but an item is missing.,Missing Item
+TKT0215,ORD02717,The restaurant forgot to include one item.,Missing Item
+TKT0216,ORD01355,The restaurant forgot to include one item.,Missing Item
+TKT0217,ORD02060,Please help me with the missing food item.,Missing Item
+TKT0218,ORD03945,One item is missing from my order.,Missing Item
+TKT0219,ORD00205,The restaurant forgot to include one item.,Missing Item
+TKT0220,ORD00019,Please help me with the missing food item.,Missing Item
+TKT0221,ORD02201,The restaurant forgot to include one item.,Missing Item
+TKT0222,ORD00976,One item is missing from my order.,Missing Item
+TKT0223,ORD01817,Please help me with the missing food item.,Missing Item
+TKT0224,ORD03721,Please help me with the missing food item.,Missing Item
+TKT0225,ORD03475,One item is missing from my order.,Missing Item
+TKT0226,ORD00217,I received the package but an item is missing.,Missing Item
+TKT0227,ORD00815,The restaurant forgot to include one item.,Missing Item
+TKT0228,ORD01912,One item is missing from my order.,Missing Item
+TKT0229,ORD02164,One item is missing from my order.,Missing Item
+TKT0230,ORD00382,One item is missing from my order.,Missing Item
+TKT0231,ORD00958,The restaurant forgot to include one item.,Missing Item
+TKT0232,ORD02209,I received the package but an item is missing.,Missing Item
+TKT0233,ORD02528,One item is missing from my order.,Missing Item
+TKT0234,ORD00197,I received the package but an item is missing.,Missing Item
+TKT0235,ORD01077,The restaurant forgot to include one item.,Missing Item
+TKT0236,ORD01216,One item is missing from my order.,Missing Item
+TKT0237,ORD02540,The restaurant forgot to include one item.,Missing Item
+TKT0238,ORD00523,I received the package but an item is missing.,Missing Item
+TKT0239,ORD03909,I received the package but an item is missing.,Missing Item
+TKT0240,ORD02842,Please help me with the missing food item.,Missing Item
+TKT0241,ORD02997,I received the package but an item is missing.,Missing Item
+TKT0242,ORD00824,Please help me with the missing food item.,Missing Item
+TKT0243,ORD00169,One item is missing from my order.,Missing Item
+TKT0244,ORD03196,I received the package but an item is missing.,Missing Item
+TKT0245,ORD03070,The restaurant forgot to include one item.,Missing Item
+TKT0246,ORD02236,I received the package but an item is missing.,Missing Item
+TKT0247,ORD03632,One item is missing from my order.,Missing Item
+TKT0248,ORD02477,One item is missing from my order.,Missing Item
+TKT0249,ORD00624,I received the package but an item is missing.,Missing Item
+TKT0250,ORD00733,Please help me with the missing food item.,Missing Item
+TKT0251,ORD00850,I received the package but an item is missing.,Missing Item
+TKT0252,ORD02825,I received the package but an item is missing.,Missing Item
+TKT0253,ORD00285,Please help me with the missing food item.,Missing Item
+TKT0254,ORD00537,The restaurant forgot to include one item.,Missing Item
+TKT0255,ORD03929,I received the package but an item is missing.,Missing Item
+TKT0256,ORD03591,One item is missing from my order.,Missing Item
+TKT0257,ORD00014,The restaurant forgot to include one item.,Missing Item
+TKT0258,ORD02207,I received the package but an item is missing.,Missing Item
+TKT0259,ORD01807,I received the package but an item is missing.,Missing Item
+TKT0260,ORD00215,One item is missing from my order.,Missing Item
+TKT0261,ORD02988,I received the package but an item is missing.,Missing Item
+TKT0262,ORD01291,The restaurant forgot to include one item.,Missing Item
+TKT0263,ORD00406,One item is missing from my order.,Missing Item
+TKT0264,ORD01301,Please help me with the missing food item.,Missing Item
+TKT0265,ORD00220,One item is missing from my order.,Missing Item
+TKT0266,ORD00335,I received the package but an item is missing.,Missing Item
+TKT0267,ORD00699,I received the package but an item is missing.,Missing Item
+TKT0268,ORD03931,I received the package but an item is missing.,Missing Item
+TKT0269,ORD01230,One item is missing from my order.,Missing Item
+TKT0270,ORD00893,I received the package but an item is missing.,Missing Item
+TKT0271,ORD03915,One item is missing from my order.,Missing Item
+TKT0272,ORD00970,Please help me with the missing food item.,Missing Item
+TKT0273,ORD03247,One item is missing from my order.,Missing Item
+TKT0274,ORD02390,The restaurant forgot to include one item.,Missing Item
+TKT0275,ORD02256,The restaurant forgot to include one item.,Missing Item
+TKT0276,ORD00455,One item is missing from my order.,Missing Item
+TKT0277,ORD03882,I received the package but an item is missing.,Missing Item
+TKT0278,ORD02622,The restaurant forgot to include one item.,Missing Item
+TKT0279,ORD02500,One item is missing from my order.,Missing Item
+TKT0280,ORD03946,I received the package but an item is missing.,Missing Item
+TKT0281,ORD03226,One item is missing from my order.,Missing Item
+TKT0282,ORD02236,I received the package but an item is missing.,Missing Item
+TKT0283,ORD00600,I received the package but an item is missing.,Missing Item
+TKT0284,ORD00909,One item is missing from my order.,Missing Item
+TKT0285,ORD02096,Please help me with the missing food item.,Missing Item
+TKT0286,ORD02179,I received the package but an item is missing.,Missing Item
+TKT0287,ORD01753,I received the package but an item is missing.,Missing Item
+TKT0288,ORD02375,I received the package but an item is missing.,Missing Item
+TKT0289,ORD02182,I received the package but an item is missing.,Missing Item
+TKT0290,ORD02880,The restaurant forgot to include one item.,Missing Item
+TKT0291,ORD03127,I received the package but an item is missing.,Missing Item
+TKT0292,ORD00293,One item is missing from my order.,Missing Item
+TKT0293,ORD00951,The restaurant forgot to include one item.,Missing Item
+TKT0294,ORD01549,Please help me with the missing food item.,Missing Item
+TKT0295,ORD01332,The restaurant forgot to include one item.,Missing Item
+TKT0296,ORD01198,I received the package but an item is missing.,Missing Item
+TKT0297,ORD01640,The restaurant forgot to include one item.,Missing Item
+TKT0298,ORD03787,Please help me with the missing food item.,Missing Item
+TKT0299,ORD00025,Please help me with the missing food item.,Missing Item
+TKT0300,ORD01510,The restaurant forgot to include one item.,Missing Item
+TKT0301,ORD00072,I received a different item than I ordered.,Wrong Item
+TKT0302,ORD03435,I received a different item than I ordered.,Wrong Item
+TKT0303,ORD03358,My order contains the wrong dish.,Wrong Item
+TKT0304,ORD01990,Please resolve this incorrect item issue.,Wrong Item
+TKT0305,ORD00368,The delivered food does not match my order.,Wrong Item
+TKT0306,ORD02195,I received a different item than I ordered.,Wrong Item
+TKT0307,ORD01945,The delivered food does not match my order.,Wrong Item
+TKT0308,ORD02184,Please resolve this incorrect item issue.,Wrong Item
+TKT0309,ORD01751,I received a different item than I ordered.,Wrong Item
+TKT0310,ORD03744,I received a different item than I ordered.,Wrong Item
+TKT0311,ORD00713,I received a different item than I ordered.,Wrong Item
+TKT0312,ORD01801,My order contains the wrong dish.,Wrong Item
+TKT0313,ORD02407,Please resolve this incorrect item issue.,Wrong Item
+TKT0314,ORD01171,Please resolve this incorrect item issue.,Wrong Item
+TKT0315,ORD00855,My order contains the wrong dish.,Wrong Item
+TKT0316,ORD02853,My order contains the wrong dish.,Wrong Item
+TKT0317,ORD01545,The delivered food does not match my order.,Wrong Item
+TKT0318,ORD01625,My order contains the wrong dish.,Wrong Item
+TKT0319,ORD00500,I received a different item than I ordered.,Wrong Item
+TKT0320,ORD01802,The delivered food does not match my order.,Wrong Item
+TKT0321,ORD00881,My order contains the wrong dish.,Wrong Item
+TKT0322,ORD00913,I received a different item than I ordered.,Wrong Item
+TKT0323,ORD00123,The delivered food does not match my order.,Wrong Item
+TKT0324,ORD00115,The delivered food does not match my order.,Wrong Item
+TKT0325,ORD00613,The delivered food does not match my order.,Wrong Item
+TKT0326,ORD03165,My order contains the wrong dish.,Wrong Item
+TKT0327,ORD03902,Please resolve this incorrect item issue.,Wrong Item
+TKT0328,ORD00902,The delivered food does not match my order.,Wrong Item
+TKT0329,ORD01246,The delivered food does not match my order.,Wrong Item
+TKT0330,ORD01316,The delivered food does not match my order.,Wrong Item
+TKT0331,ORD03893,The delivered food does not match my order.,Wrong Item
+TKT0332,ORD00869,My order contains the wrong dish.,Wrong Item
+TKT0333,ORD02409,The delivered food does not match my order.,Wrong Item
+TKT0334,ORD02395,I received a different item than I ordered.,Wrong Item
+TKT0335,ORD01184,I received a different item than I ordered.,Wrong Item
+TKT0336,ORD02711,I received a different item than I ordered.,Wrong Item
+TKT0337,ORD00302,The delivered food does not match my order.,Wrong Item
+TKT0338,ORD00244,My order contains the wrong dish.,Wrong Item
+TKT0339,ORD00315,My order contains the wrong dish.,Wrong Item
+TKT0340,ORD03223,The delivered food does not match my order.,Wrong Item
+TKT0341,ORD00514,My order contains the wrong dish.,Wrong Item
+TKT0342,ORD00454,I received a different item than I ordered.,Wrong Item
+TKT0343,ORD01563,I received a different item than I ordered.,Wrong Item
+TKT0344,ORD03685,The delivered food does not match my order.,Wrong Item
+TKT0345,ORD02550,The delivered food does not match my order.,Wrong Item
+TKT0346,ORD01463,I received a different item than I ordered.,Wrong Item
+TKT0347,ORD01464,The delivered food does not match my order.,Wrong Item
+TKT0348,ORD00790,Please resolve this incorrect item issue.,Wrong Item
+TKT0349,ORD02885,Please resolve this incorrect item issue.,Wrong Item
+TKT0350,ORD02842,Please resolve this incorrect item issue.,Wrong Item
+TKT0351,ORD03814,I received a different item than I ordered.,Wrong Item
+TKT0352,ORD03733,Please resolve this incorrect item issue.,Wrong Item
+TKT0353,ORD00896,I received a different item than I ordered.,Wrong Item
+TKT0354,ORD03644,Please resolve this incorrect item issue.,Wrong Item
+TKT0355,ORD00511,My order contains the wrong dish.,Wrong Item
+TKT0356,ORD02046,The delivered food does not match my order.,Wrong Item
+TKT0357,ORD02514,The delivered food does not match my order.,Wrong Item
+TKT0358,ORD03489,I received a different item than I ordered.,Wrong Item
+TKT0359,ORD02076,Please resolve this incorrect item issue.,Wrong Item
+TKT0360,ORD00325,The delivered food does not match my order.,Wrong Item
+TKT0361,ORD03937,My order contains the wrong dish.,Wrong Item
+TKT0362,ORD03115,The delivered food does not match my order.,Wrong Item
+TKT0363,ORD02210,The delivered food does not match my order.,Wrong Item
+TKT0364,ORD01000,The delivered food does not match my order.,Wrong Item
+TKT0365,ORD03846,The delivered food does not match my order.,Wrong Item
+TKT0366,ORD03448,I received a different item than I ordered.,Wrong Item
+TKT0367,ORD03280,I received a different item than I ordered.,Wrong Item
+TKT0368,ORD02917,I received a different item than I ordered.,Wrong Item
+TKT0369,ORD02240,My order contains the wrong dish.,Wrong Item
+TKT0370,ORD01300,I received a different item than I ordered.,Wrong Item
+TKT0371,ORD02020,The delivered food does not match my order.,Wrong Item
+TKT0372,ORD00131,The delivered food does not match my order.,Wrong Item
+TKT0373,ORD01080,I received a different item than I ordered.,Wrong Item
+TKT0374,ORD03349,I received a different item than I ordered.,Wrong Item
+TKT0375,ORD00622,Please resolve this incorrect item issue.,Wrong Item
+TKT0376,ORD02623,I received a different item than I ordered.,Wrong Item
+TKT0377,ORD03408,I received a different item than I ordered.,Wrong Item
+TKT0378,ORD01254,Please resolve this incorrect item issue.,Wrong Item
+TKT0379,ORD01589,Please resolve this incorrect item issue.,Wrong Item
+TKT0380,ORD02174,The delivered food does not match my order.,Wrong Item
+TKT0381,ORD01204,The delivered food does not match my order.,Wrong Item
+TKT0382,ORD00924,Please resolve this incorrect item issue.,Wrong Item
+TKT0383,ORD03858,My order contains the wrong dish.,Wrong Item
+TKT0384,ORD03651,The delivered food does not match my order.,Wrong Item
+TKT0385,ORD02663,My order contains the wrong dish.,Wrong Item
+TKT0386,ORD03478,I received a different item than I ordered.,Wrong Item
+TKT0387,ORD02953,The delivered food does not match my order.,Wrong Item
+TKT0388,ORD02520,I received a different item than I ordered.,Wrong Item
+TKT0389,ORD01906,My order contains the wrong dish.,Wrong Item
+TKT0390,ORD02074,I received a different item than I ordered.,Wrong Item
+TKT0391,ORD00984,The delivered food does not match my order.,Wrong Item
+TKT0392,ORD00624,Please resolve this incorrect item issue.,Wrong Item
+TKT0393,ORD01962,My order contains the wrong dish.,Wrong Item
+TKT0394,ORD01510,The delivered food does not match my order.,Wrong Item
+TKT0395,ORD01625,My order contains the wrong dish.,Wrong Item
+TKT0396,ORD01921,Please resolve this incorrect item issue.,Wrong Item
+TKT0397,ORD00369,My order contains the wrong dish.,Wrong Item
+TKT0398,ORD03704,The delivered food does not match my order.,Wrong Item
+TKT0399,ORD01013,My order contains the wrong dish.,Wrong Item
+TKT0400,ORD01818,Please resolve this incorrect item issue.,Wrong Item
+TKT0401,ORD02425,Please resolve this incorrect item issue.,Wrong Item
+TKT0402,ORD02111,The delivered food does not match my order.,Wrong Item
+TKT0403,ORD01542,I received a different item than I ordered.,Wrong Item
+TKT0404,ORD02376,I received a different item than I ordered.,Wrong Item
+TKT0405,ORD03682,I received a different item than I ordered.,Wrong Item
+TKT0406,ORD01737,My order contains the wrong dish.,Wrong Item
+TKT0407,ORD03090,The delivered food does not match my order.,Wrong Item
+TKT0408,ORD01382,Please resolve this incorrect item issue.,Wrong Item
+TKT0409,ORD01512,Please resolve this incorrect item issue.,Wrong Item
+TKT0410,ORD03584,My order contains the wrong dish.,Wrong Item
+TKT0411,ORD02305,Please resolve this incorrect item issue.,Wrong Item
+TKT0412,ORD03248,Please resolve this incorrect item issue.,Wrong Item
+TKT0413,ORD01706,Please resolve this incorrect item issue.,Wrong Item
+TKT0414,ORD00888,My order contains the wrong dish.,Wrong Item
+TKT0415,ORD00235,My order contains the wrong dish.,Wrong Item
+TKT0416,ORD00818,My order contains the wrong dish.,Wrong Item
+TKT0417,ORD01166,I received a different item than I ordered.,Wrong Item
+TKT0418,ORD02505,Please resolve this incorrect item issue.,Wrong Item
+TKT0419,ORD01200,My order contains the wrong dish.,Wrong Item
+TKT0420,ORD02318,The delivered food does not match my order.,Wrong Item
+TKT0421,ORD02450,My order contains the wrong dish.,Wrong Item
+TKT0422,ORD01491,My order contains the wrong dish.,Wrong Item
+TKT0423,ORD01023,I received a different item than I ordered.,Wrong Item
+TKT0424,ORD02417,My order contains the wrong dish.,Wrong Item
+TKT0425,ORD02071,The delivered food does not match my order.,Wrong Item
+TKT0426,ORD02278,I received a different item than I ordered.,Wrong Item
+TKT0427,ORD00604,The delivered food does not match my order.,Wrong Item
+TKT0428,ORD02332,Please resolve this incorrect item issue.,Wrong Item
+TKT0429,ORD01532,Please resolve this incorrect item issue.,Wrong Item
+TKT0430,ORD03389,The delivered food does not match my order.,Wrong Item
+TKT0431,ORD00791,My order contains the wrong dish.,Wrong Item
+TKT0432,ORD03335,My order contains the wrong dish.,Wrong Item
+TKT0433,ORD02949,My order contains the wrong dish.,Wrong Item
+TKT0434,ORD01234,My order contains the wrong dish.,Wrong Item
+TKT0435,ORD01365,I received a different item than I ordered.,Wrong Item
+TKT0436,ORD01518,The delivered food does not match my order.,Wrong Item
+TKT0437,ORD03694,My order contains the wrong dish.,Wrong Item
+TKT0438,ORD01432,My order contains the wrong dish.,Wrong Item
+TKT0439,ORD02826,Please resolve this incorrect item issue.,Wrong Item
+TKT0440,ORD00551,Please resolve this incorrect item issue.,Wrong Item
+TKT0441,ORD03180,My order contains the wrong dish.,Wrong Item
+TKT0442,ORD01822,The delivered food does not match my order.,Wrong Item
+TKT0443,ORD02232,The delivered food does not match my order.,Wrong Item
+TKT0444,ORD03985,The delivered food does not match my order.,Wrong Item
+TKT0445,ORD03110,The delivered food does not match my order.,Wrong Item
+TKT0446,ORD00911,I received a different item than I ordered.,Wrong Item
+TKT0447,ORD01360,My order contains the wrong dish.,Wrong Item
+TKT0448,ORD03056,The delivered food does not match my order.,Wrong Item
+TKT0449,ORD01923,Please resolve this incorrect item issue.,Wrong Item
+TKT0450,ORD00704,I received a different item than I ordered.,Wrong Item
+TKT0451,ORD00702,The food arrived cold and its quality was poor.,Food Quality
+TKT0452,ORD00595,The food was not fresh.,Food Quality
+TKT0453,ORD00264,The food was damaged when it arrived.,Food Quality
+TKT0454,ORD01668,The food was damaged when it arrived.,Food Quality
+TKT0455,ORD03661,The food arrived cold and its quality was poor.,Food Quality
+TKT0456,ORD03703,The food was damaged when it arrived.,Food Quality
+TKT0457,ORD02774,The food arrived cold and its quality was poor.,Food Quality
+TKT0458,ORD01675,I am unhappy with the quality of the food.,Food Quality
+TKT0459,ORD01409,The food was not fresh.,Food Quality
+TKT0460,ORD01164,The food was not fresh.,Food Quality
+TKT0461,ORD03412,I am unhappy with the quality of the food.,Food Quality
+TKT0462,ORD01608,The food arrived cold and its quality was poor.,Food Quality
+TKT0463,ORD01920,The food was damaged when it arrived.,Food Quality
+TKT0464,ORD02271,The food was not fresh.,Food Quality
+TKT0465,ORD03569,The food was not fresh.,Food Quality
+TKT0466,ORD00419,The food was not fresh.,Food Quality
+TKT0467,ORD01922,I am unhappy with the quality of the food.,Food Quality
+TKT0468,ORD02356,The food arrived cold and its quality was poor.,Food Quality
+TKT0469,ORD03041,The food was damaged when it arrived.,Food Quality
+TKT0470,ORD03589,The food arrived cold and its quality was poor.,Food Quality
+TKT0471,ORD01103,The food was not fresh.,Food Quality
+TKT0472,ORD00609,I am unhappy with the quality of the food.,Food Quality
+TKT0473,ORD02527,The food was not fresh.,Food Quality
+TKT0474,ORD01795,The food was damaged when it arrived.,Food Quality
+TKT0475,ORD01894,I am unhappy with the quality of the food.,Food Quality
+TKT0476,ORD02125,The food was damaged when it arrived.,Food Quality
+TKT0477,ORD02892,I am unhappy with the quality of the food.,Food Quality
+TKT0478,ORD02728,The food arrived cold and its quality was poor.,Food Quality
+TKT0479,ORD01307,The food was damaged when it arrived.,Food Quality
+TKT0480,ORD01259,The food was damaged when it arrived.,Food Quality
+TKT0481,ORD01205,The food was damaged when it arrived.,Food Quality
+TKT0482,ORD02921,I am unhappy with the quality of the food.,Food Quality
+TKT0483,ORD01937,The food was damaged when it arrived.,Food Quality
+TKT0484,ORD00204,The food was not fresh.,Food Quality
+TKT0485,ORD02644,The food arrived cold and its quality was poor.,Food Quality
+TKT0486,ORD03570,The food arrived cold and its quality was poor.,Food Quality
+TKT0487,ORD00164,The food arrived cold and its quality was poor.,Food Quality
+TKT0488,ORD00239,The food was not fresh.,Food Quality
+TKT0489,ORD00564,The food arrived cold and its quality was poor.,Food Quality
+TKT0490,ORD01045,The food was damaged when it arrived.,Food Quality
+TKT0491,ORD00560,The food was not fresh.,Food Quality
+TKT0492,ORD02016,The food arrived cold and its quality was poor.,Food Quality
+TKT0493,ORD00410,The food was not fresh.,Food Quality
+TKT0494,ORD02716,I am unhappy with the quality of the food.,Food Quality
+TKT0495,ORD02507,The food arrived cold and its quality was poor.,Food Quality
+TKT0496,ORD00808,I am unhappy with the quality of the food.,Food Quality
+TKT0497,ORD02387,The food was damaged when it arrived.,Food Quality
+TKT0498,ORD03540,I am unhappy with the quality of the food.,Food Quality
+TKT0499,ORD03558,The food arrived cold and its quality was poor.,Food Quality
+TKT0500,ORD01967,I am unhappy with the quality of the food.,Food Quality
+TKT0501,ORD03190,The food was damaged when it arrived.,Food Quality
+TKT0502,ORD00521,The food arrived cold and its quality was poor.,Food Quality
+TKT0503,ORD01758,I am unhappy with the quality of the food.,Food Quality
+TKT0504,ORD02508,The food was not fresh.,Food Quality
+TKT0505,ORD03734,The food was not fresh.,Food Quality
+TKT0506,ORD00713,The food arrived cold and its quality was poor.,Food Quality
+TKT0507,ORD03152,The food arrived cold and its quality was poor.,Food Quality
+TKT0508,ORD03991,The food arrived cold and its quality was poor.,Food Quality
+TKT0509,ORD02950,The food was damaged when it arrived.,Food Quality
+TKT0510,ORD00402,I am unhappy with the quality of the food.,Food Quality
+TKT0511,ORD02497,The food was not fresh.,Food Quality
+TKT0512,ORD01921,The food arrived cold and its quality was poor.,Food Quality
+TKT0513,ORD00275,The food arrived cold and its quality was poor.,Food Quality
+TKT0514,ORD01858,The food arrived cold and its quality was poor.,Food Quality
+TKT0515,ORD00291,The food arrived cold and its quality was poor.,Food Quality
+TKT0516,ORD02428,The food was not fresh.,Food Quality
+TKT0517,ORD03014,The food was not fresh.,Food Quality
+TKT0518,ORD01181,I am unhappy with the quality of the food.,Food Quality
+TKT0519,ORD00188,I am unhappy with the quality of the food.,Food Quality
+TKT0520,ORD03801,The food was damaged when it arrived.,Food Quality
+TKT0521,ORD01768,The food arrived cold and its quality was poor.,Food Quality
+TKT0522,ORD03576,The food was not fresh.,Food Quality
+TKT0523,ORD02844,I am unhappy with the quality of the food.,Food Quality
+TKT0524,ORD03635,The food was not fresh.,Food Quality
+TKT0525,ORD03394,The food was not fresh.,Food Quality
+TKT0526,ORD02141,I am unhappy with the quality of the food.,Food Quality
+TKT0527,ORD01136,The food arrived cold and its quality was poor.,Food Quality
+TKT0528,ORD03190,I am unhappy with the quality of the food.,Food Quality
+TKT0529,ORD01006,The food was not fresh.,Food Quality
+TKT0530,ORD02295,The food arrived cold and its quality was poor.,Food Quality
+TKT0531,ORD01944,I am unhappy with the quality of the food.,Food Quality
+TKT0532,ORD01899,The food was damaged when it arrived.,Food Quality
+TKT0533,ORD01328,I am unhappy with the quality of the food.,Food Quality
+TKT0534,ORD03894,The food arrived cold and its quality was poor.,Food Quality
+TKT0535,ORD01530,The food was not fresh.,Food Quality
+TKT0536,ORD03411,The food was damaged when it arrived.,Food Quality
+TKT0537,ORD00194,The food was damaged when it arrived.,Food Quality
+TKT0538,ORD01709,I am unhappy with the quality of the food.,Food Quality
+TKT0539,ORD02514,The food was not fresh.,Food Quality
+TKT0540,ORD00171,The food was not fresh.,Food Quality
+TKT0541,ORD02947,The food was damaged when it arrived.,Food Quality
+TKT0542,ORD03132,The food arrived cold and its quality was poor.,Food Quality
+TKT0543,ORD03707,The food was damaged when it arrived.,Food Quality
+TKT0544,ORD02685,The food arrived cold and its quality was poor.,Food Quality
+TKT0545,ORD00833,The food was not fresh.,Food Quality
+TKT0546,ORD01343,The food was not fresh.,Food Quality
+TKT0547,ORD01670,I am unhappy with the quality of the food.,Food Quality
+TKT0548,ORD01697,The food was not fresh.,Food Quality
+TKT0549,ORD00155,The food arrived cold and its quality was poor.,Food Quality
+TKT0550,ORD01204,The food was not fresh.,Food Quality
+TKT0551,ORD01827,The food arrived cold and its quality was poor.,Food Quality
+TKT0552,ORD01995,The food was not fresh.,Food Quality
+TKT0553,ORD02394,The food was not fresh.,Food Quality
+TKT0554,ORD03166,The food arrived cold and its quality was poor.,Food Quality
+TKT0555,ORD00791,The food was damaged when it arrived.,Food Quality
+TKT0556,ORD01548,I am unhappy with the quality of the food.,Food Quality
+TKT0557,ORD01602,The food was not fresh.,Food Quality
+TKT0558,ORD02927,I am unhappy with the quality of the food.,Food Quality
+TKT0559,ORD03664,The food was damaged when it arrived.,Food Quality
+TKT0560,ORD02264,The food arrived cold and its quality was poor.,Food Quality
+TKT0561,ORD00737,I am unhappy with the quality of the food.,Food Quality
+TKT0562,ORD03224,The food was not fresh.,Food Quality
+TKT0563,ORD01056,The food was not fresh.,Food Quality
+TKT0564,ORD01002,The food was damaged when it arrived.,Food Quality
+TKT0565,ORD02291,The food was not fresh.,Food Quality
+TKT0566,ORD03174,The food arrived cold and its quality was poor.,Food Quality
+TKT0567,ORD00588,The food was damaged when it arrived.,Food Quality
+TKT0568,ORD03252,The food arrived cold and its quality was poor.,Food Quality
+TKT0569,ORD03853,The food arrived cold and its quality was poor.,Food Quality
+TKT0570,ORD01543,The food was damaged when it arrived.,Food Quality
+TKT0571,ORD01474,I am unhappy with the quality of the food.,Food Quality
+TKT0572,ORD02910,I am unhappy with the quality of the food.,Food Quality
+TKT0573,ORD00862,The food arrived cold and its quality was poor.,Food Quality
+TKT0574,ORD03090,I am unhappy with the quality of the food.,Food Quality
+TKT0575,ORD01587,I am unhappy with the quality of the food.,Food Quality
+TKT0576,ORD02249,I am unhappy with the quality of the food.,Food Quality
+TKT0577,ORD00102,The food arrived cold and its quality was poor.,Food Quality
+TKT0578,ORD00520,The food was damaged when it arrived.,Food Quality
+TKT0579,ORD03843,The food was damaged when it arrived.,Food Quality
+TKT0580,ORD02385,The food was damaged when it arrived.,Food Quality
+TKT0581,ORD01787,The food was not fresh.,Food Quality
+TKT0582,ORD00020,The food was not fresh.,Food Quality
+TKT0583,ORD02458,The food was not fresh.,Food Quality
+TKT0584,ORD01976,The food was damaged when it arrived.,Food Quality
+TKT0585,ORD01973,I am unhappy with the quality of the food.,Food Quality
+TKT0586,ORD02098,I am unhappy with the quality of the food.,Food Quality
+TKT0587,ORD02809,The food was not fresh.,Food Quality
+TKT0588,ORD01073,I am unhappy with the quality of the food.,Food Quality
+TKT0589,ORD02620,I am unhappy with the quality of the food.,Food Quality
+TKT0590,ORD03834,The food was not fresh.,Food Quality
+TKT0591,ORD00560,The food was not fresh.,Food Quality
+TKT0592,ORD00066,The food was damaged when it arrived.,Food Quality
+TKT0593,ORD00762,The food was not fresh.,Food Quality
+TKT0594,ORD03993,The food arrived cold and its quality was poor.,Food Quality
+TKT0595,ORD02461,I am unhappy with the quality of the food.,Food Quality
+TKT0596,ORD01304,The food was not fresh.,Food Quality
+TKT0597,ORD01892,I am unhappy with the quality of the food.,Food Quality
+TKT0598,ORD02362,I am unhappy with the quality of the food.,Food Quality
+TKT0599,ORD00480,The food was damaged when it arrived.,Food Quality
+TKT0600,ORD02622,The food was damaged when it arrived.,Food Quality
+TKT0601,ORD01520,There is an issue with my transaction.,Payment Issue
+TKT0602,ORD01861,I was charged twice for the same order.,Payment Issue
+TKT0603,ORD01491,The refund for my payment has not arrived.,Payment Issue
+TKT0604,ORD00457,There is an issue with my transaction.,Payment Issue
+TKT0605,ORD00936,My payment was deducted but the order failed.,Payment Issue
+TKT0606,ORD03089,I was charged twice for the same order.,Payment Issue
+TKT0607,ORD03749,The refund for my payment has not arrived.,Payment Issue
+TKT0608,ORD02478,I was charged twice for the same order.,Payment Issue
+TKT0609,ORD03364,The refund for my payment has not arrived.,Payment Issue
+TKT0610,ORD01062,My payment was deducted but the order failed.,Payment Issue
+TKT0611,ORD01470,There is an issue with my transaction.,Payment Issue
+TKT0612,ORD01478,There is an issue with my transaction.,Payment Issue
+TKT0613,ORD01862,The refund for my payment has not arrived.,Payment Issue
+TKT0614,ORD02826,My payment was deducted but the order failed.,Payment Issue
+TKT0615,ORD01730,I was charged twice for the same order.,Payment Issue
+TKT0616,ORD03730,There is an issue with my transaction.,Payment Issue
+TKT0617,ORD00186,There is an issue with my transaction.,Payment Issue
+TKT0618,ORD01017,I was charged twice for the same order.,Payment Issue
+TKT0619,ORD00870,My payment was deducted but the order failed.,Payment Issue
+TKT0620,ORD02061,I was charged twice for the same order.,Payment Issue
+TKT0621,ORD01147,My payment was deducted but the order failed.,Payment Issue
+TKT0622,ORD03128,My payment was deducted but the order failed.,Payment Issue
+TKT0623,ORD02988,There is an issue with my transaction.,Payment Issue
+TKT0624,ORD02175,I was charged twice for the same order.,Payment Issue
+TKT0625,ORD03336,There is an issue with my transaction.,Payment Issue
+TKT0626,ORD03695,I was charged twice for the same order.,Payment Issue
+TKT0627,ORD00194,My payment was deducted but the order failed.,Payment Issue
+TKT0628,ORD00924,The refund for my payment has not arrived.,Payment Issue
+TKT0629,ORD03308,There is an issue with my transaction.,Payment Issue
+TKT0630,ORD02294,There is an issue with my transaction.,Payment Issue
+TKT0631,ORD00599,I was charged twice for the same order.,Payment Issue
+TKT0632,ORD02650,There is an issue with my transaction.,Payment Issue
+TKT0633,ORD00872,My payment was deducted but the order failed.,Payment Issue
+TKT0634,ORD02522,I was charged twice for the same order.,Payment Issue
+TKT0635,ORD03300,There is an issue with my transaction.,Payment Issue
+TKT0636,ORD02481,My payment was deducted but the order failed.,Payment Issue
+TKT0637,ORD00682,I was charged twice for the same order.,Payment Issue
+TKT0638,ORD02393,There is an issue with my transaction.,Payment Issue
+TKT0639,ORD03112,The refund for my payment has not arrived.,Payment Issue
+TKT0640,ORD00064,The refund for my payment has not arrived.,Payment Issue
+TKT0641,ORD01033,I was charged twice for the same order.,Payment Issue
+TKT0642,ORD00282,I was charged twice for the same order.,Payment Issue
+TKT0643,ORD00089,I was charged twice for the same order.,Payment Issue
+TKT0644,ORD03263,There is an issue with my transaction.,Payment Issue
+TKT0645,ORD00645,The refund for my payment has not arrived.,Payment Issue
+TKT0646,ORD03578,I was charged twice for the same order.,Payment Issue
+TKT0647,ORD00406,The refund for my payment has not arrived.,Payment Issue
+TKT0648,ORD01021,There is an issue with my transaction.,Payment Issue
+TKT0649,ORD03897,There is an issue with my transaction.,Payment Issue
+TKT0650,ORD02387,The refund for my payment has not arrived.,Payment Issue
+TKT0651,ORD02584,I was charged twice for the same order.,Payment Issue
+TKT0652,ORD00279,There is an issue with my transaction.,Payment Issue
+TKT0653,ORD02625,The refund for my payment has not arrived.,Payment Issue
+TKT0654,ORD00972,My payment was deducted but the order failed.,Payment Issue
+TKT0655,ORD01350,I was charged twice for the same order.,Payment Issue
+TKT0656,ORD00582,My payment was deducted but the order failed.,Payment Issue
+TKT0657,ORD01432,The refund for my payment has not arrived.,Payment Issue
+TKT0658,ORD02910,There is an issue with my transaction.,Payment Issue
+TKT0659,ORD02626,There is an issue with my transaction.,Payment Issue
+TKT0660,ORD03379,My payment was deducted but the order failed.,Payment Issue
+TKT0661,ORD02483,I was charged twice for the same order.,Payment Issue
+TKT0662,ORD00031,My payment was deducted but the order failed.,Payment Issue
+TKT0663,ORD03537,The refund for my payment has not arrived.,Payment Issue
+TKT0664,ORD03490,My payment was deducted but the order failed.,Payment Issue
+TKT0665,ORD03164,I was charged twice for the same order.,Payment Issue
+TKT0666,ORD02448,I was charged twice for the same order.,Payment Issue
+TKT0667,ORD00507,I was charged twice for the same order.,Payment Issue
+TKT0668,ORD03845,There is an issue with my transaction.,Payment Issue
+TKT0669,ORD00020,There is an issue with my transaction.,Payment Issue
+TKT0670,ORD03937,I was charged twice for the same order.,Payment Issue
+TKT0671,ORD00687,The refund for my payment has not arrived.,Payment Issue
+TKT0672,ORD01291,The refund for my payment has not arrived.,Payment Issue
+TKT0673,ORD03619,I was charged twice for the same order.,Payment Issue
+TKT0674,ORD01811,I was charged twice for the same order.,Payment Issue
+TKT0675,ORD02734,The refund for my payment has not arrived.,Payment Issue
+TKT0676,ORD02130,My payment was deducted but the order failed.,Payment Issue
+TKT0677,ORD02486,The refund for my payment has not arrived.,Payment Issue
+TKT0678,ORD01802,There is an issue with my transaction.,Payment Issue
+TKT0679,ORD02212,I was charged twice for the same order.,Payment Issue
+TKT0680,ORD00741,I was charged twice for the same order.,Payment Issue
+TKT0681,ORD02482,The refund for my payment has not arrived.,Payment Issue
+TKT0682,ORD01059,I was charged twice for the same order.,Payment Issue
+TKT0683,ORD03537,My payment was deducted but the order failed.,Payment Issue
+TKT0684,ORD01368,My payment was deducted but the order failed.,Payment Issue
+TKT0685,ORD02388,I was charged twice for the same order.,Payment Issue
+TKT0686,ORD03767,My payment was deducted but the order failed.,Payment Issue
+TKT0687,ORD00127,My payment was deducted but the order failed.,Payment Issue
+TKT0688,ORD03489,My payment was deducted but the order failed.,Payment Issue
+TKT0689,ORD03822,I was charged twice for the same order.,Payment Issue
+TKT0690,ORD02886,I was charged twice for the same order.,Payment Issue
+TKT0691,ORD00555,The refund for my payment has not arrived.,Payment Issue
+TKT0692,ORD03098,I was charged twice for the same order.,Payment Issue
+TKT0693,ORD03922,The refund for my payment has not arrived.,Payment Issue
+TKT0694,ORD03266,The refund for my payment has not arrived.,Payment Issue
+TKT0695,ORD01769,I was charged twice for the same order.,Payment Issue
+TKT0696,ORD02870,I was charged twice for the same order.,Payment Issue
+TKT0697,ORD02307,There is an issue with my transaction.,Payment Issue
+TKT0698,ORD02448,I was charged twice for the same order.,Payment Issue
+TKT0699,ORD01432,I was charged twice for the same order.,Payment Issue
+TKT0700,ORD02812,My payment was deducted but the order failed.,Payment Issue
+TKT0701,ORD00028,There is an issue with my transaction.,Payment Issue
+TKT0702,ORD00194,The refund for my payment has not arrived.,Payment Issue
+TKT0703,ORD03613,The refund for my payment has not arrived.,Payment Issue
+TKT0704,ORD00734,My payment was deducted but the order failed.,Payment Issue
+TKT0705,ORD03400,The refund for my payment has not arrived.,Payment Issue
+TKT0706,ORD00198,My payment was deducted but the order failed.,Payment Issue
+TKT0707,ORD03217,There is an issue with my transaction.,Payment Issue
+TKT0708,ORD02384,The refund for my payment has not arrived.,Payment Issue
+TKT0709,ORD00482,There is an issue with my transaction.,Payment Issue
+TKT0710,ORD01381,There is an issue with my transaction.,Payment Issue
+TKT0711,ORD00023,I was charged twice for the same order.,Payment Issue
+TKT0712,ORD02640,I was charged twice for the same order.,Payment Issue
+TKT0713,ORD02783,My payment was deducted but the order failed.,Payment Issue
+TKT0714,ORD03581,My payment was deducted but the order failed.,Payment Issue
+TKT0715,ORD02585,My payment was deducted but the order failed.,Payment Issue
+TKT0716,ORD01453,There is an issue with my transaction.,Payment Issue
+TKT0717,ORD02899,My payment was deducted but the order failed.,Payment Issue
+TKT0718,ORD02991,My payment was deducted but the order failed.,Payment Issue
+TKT0719,ORD00105,I was charged twice for the same order.,Payment Issue
+TKT0720,ORD01734,My payment was deducted but the order failed.,Payment Issue
+TKT0721,ORD03918,I was charged twice for the same order.,Payment Issue
+TKT0722,ORD00065,The refund for my payment has not arrived.,Payment Issue
+TKT0723,ORD03250,I was charged twice for the same order.,Payment Issue
+TKT0724,ORD02625,My payment was deducted but the order failed.,Payment Issue
+TKT0725,ORD02287,I was charged twice for the same order.,Payment Issue
+TKT0726,ORD03052,I was charged twice for the same order.,Payment Issue
+TKT0727,ORD00995,The refund for my payment has not arrived.,Payment Issue
+TKT0728,ORD03405,The refund for my payment has not arrived.,Payment Issue
+TKT0729,ORD02202,The refund for my payment has not arrived.,Payment Issue
+TKT0730,ORD02289,I was charged twice for the same order.,Payment Issue
+TKT0731,ORD00148,The refund for my payment has not arrived.,Payment Issue
+TKT0732,ORD02410,My payment was deducted but the order failed.,Payment Issue
+TKT0733,ORD03134,I was charged twice for the same order.,Payment Issue
+TKT0734,ORD01586,My payment was deducted but the order failed.,Payment Issue
+TKT0735,ORD00268,My payment was deducted but the order failed.,Payment Issue
+TKT0736,ORD03623,I was charged twice for the same order.,Payment Issue
+TKT0737,ORD01169,I was charged twice for the same order.,Payment Issue
+TKT0738,ORD01554,There is an issue with my transaction.,Payment Issue
+TKT0739,ORD01418,My payment was deducted but the order failed.,Payment Issue
+TKT0740,ORD01502,The refund for my payment has not arrived.,Payment Issue
+TKT0741,ORD03175,My payment was deducted but the order failed.,Payment Issue
+TKT0742,ORD01789,My payment was deducted but the order failed.,Payment Issue
+TKT0743,ORD02874,My payment was deducted but the order failed.,Payment Issue
+TKT0744,ORD03738,I was charged twice for the same order.,Payment Issue
+TKT0745,ORD01651,The refund for my payment has not arrived.,Payment Issue
+TKT0746,ORD02853,The refund for my payment has not arrived.,Payment Issue
+TKT0747,ORD00972,There is an issue with my transaction.,Payment Issue
+TKT0748,ORD02356,My payment was deducted but the order failed.,Payment Issue
+TKT0749,ORD02430,My payment was deducted but the order failed.,Payment Issue
+TKT0750,ORD03725,My payment was deducted but the order failed.,Payment Issue
+TKT0751,ORD03280,My order was cancelled unexpectedly.,Cancellation
+TKT0752,ORD03265,Please cancel the order I just placed.,Cancellation
+TKT0753,ORD02986,Please cancel the order I just placed.,Cancellation
+TKT0754,ORD03710,My order was cancelled unexpectedly.,Cancellation
+TKT0755,ORD02820,My order was cancelled unexpectedly.,Cancellation
+TKT0756,ORD02059,Please cancel the order I just placed.,Cancellation
+TKT0757,ORD03655,My order was cancelled unexpectedly.,Cancellation
+TKT0758,ORD02984,I want to cancel my order.,Cancellation
+TKT0759,ORD01198,My order was cancelled unexpectedly.,Cancellation
+TKT0760,ORD02514,I want to cancel my order.,Cancellation
+TKT0761,ORD02743,Please cancel the order I just placed.,Cancellation
+TKT0762,ORD00618,My order was cancelled unexpectedly.,Cancellation
+TKT0763,ORD02643,Please cancel the order I just placed.,Cancellation
+TKT0764,ORD01182,Please cancel the order I just placed.,Cancellation
+TKT0765,ORD02398,I need help with an order cancellation.,Cancellation
+TKT0766,ORD01192,I need help with an order cancellation.,Cancellation
+TKT0767,ORD03044,Please cancel the order I just placed.,Cancellation
+TKT0768,ORD02217,I want to cancel my order.,Cancellation
+TKT0769,ORD03224,Please cancel the order I just placed.,Cancellation
+TKT0770,ORD01397,I need help with an order cancellation.,Cancellation
+TKT0771,ORD00729,I want to cancel my order.,Cancellation
+TKT0772,ORD03127,Please cancel the order I just placed.,Cancellation
+TKT0773,ORD01744,Please cancel the order I just placed.,Cancellation
+TKT0774,ORD02868,I need help with an order cancellation.,Cancellation
+TKT0775,ORD00163,I want to cancel my order.,Cancellation
+TKT0776,ORD03056,My order was cancelled unexpectedly.,Cancellation
+TKT0777,ORD01827,I need help with an order cancellation.,Cancellation
+TKT0778,ORD02827,My order was cancelled unexpectedly.,Cancellation
+TKT0779,ORD00881,My order was cancelled unexpectedly.,Cancellation
+TKT0780,ORD00735,I want to cancel my order.,Cancellation
+TKT0781,ORD02584,Please cancel the order I just placed.,Cancellation
+TKT0782,ORD02970,I want to cancel my order.,Cancellation
+TKT0783,ORD02277,I want to cancel my order.,Cancellation
+TKT0784,ORD02263,Please cancel the order I just placed.,Cancellation
+TKT0785,ORD00472,Please cancel the order I just placed.,Cancellation
+TKT0786,ORD00079,I need help with an order cancellation.,Cancellation
+TKT0787,ORD03144,I want to cancel my order.,Cancellation
+TKT0788,ORD00838,Please cancel the order I just placed.,Cancellation
+TKT0789,ORD03625,I want to cancel my order.,Cancellation
+TKT0790,ORD00578,I want to cancel my order.,Cancellation
+TKT0791,ORD03641,I want to cancel my order.,Cancellation
+TKT0792,ORD01311,I want to cancel my order.,Cancellation
+TKT0793,ORD02818,I need help with an order cancellation.,Cancellation
+TKT0794,ORD02101,Please cancel the order I just placed.,Cancellation
+TKT0795,ORD03586,I want to cancel my order.,Cancellation
+TKT0796,ORD01956,My order was cancelled unexpectedly.,Cancellation
+TKT0797,ORD01025,I want to cancel my order.,Cancellation
+TKT0798,ORD03276,I want to cancel my order.,Cancellation
+TKT0799,ORD03886,I want to cancel my order.,Cancellation
+TKT0800,ORD00913,I want to cancel my order.,Cancellation
+TKT0801,ORD00981,Please cancel the order I just placed.,Cancellation
+TKT0802,ORD00895,My order was cancelled unexpectedly.,Cancellation
+TKT0803,ORD02000,I want to cancel my order.,Cancellation
+TKT0804,ORD02801,Please cancel the order I just placed.,Cancellation
+TKT0805,ORD00088,I want to cancel my order.,Cancellation
+TKT0806,ORD01793,Please cancel the order I just placed.,Cancellation
+TKT0807,ORD00126,Please cancel the order I just placed.,Cancellation
+TKT0808,ORD00190,Please cancel the order I just placed.,Cancellation
+TKT0809,ORD03721,Please cancel the order I just placed.,Cancellation
+TKT0810,ORD00643,My order was cancelled unexpectedly.,Cancellation
+TKT0811,ORD03450,I want to cancel my order.,Cancellation
+TKT0812,ORD01254,I want to cancel my order.,Cancellation
+TKT0813,ORD00812,I need help with an order cancellation.,Cancellation
+TKT0814,ORD03367,Please cancel the order I just placed.,Cancellation
+TKT0815,ORD00027,My order was cancelled unexpectedly.,Cancellation
+TKT0816,ORD00883,I need help with an order cancellation.,Cancellation
+TKT0817,ORD01273,I want to cancel my order.,Cancellation
+TKT0818,ORD02547,I need help with an order cancellation.,Cancellation
+TKT0819,ORD01954,I need help with an order cancellation.,Cancellation
+TKT0820,ORD01922,My order was cancelled unexpectedly.,Cancellation
+TKT0821,ORD02641,My order was cancelled unexpectedly.,Cancellation
+TKT0822,ORD01042,Please cancel the order I just placed.,Cancellation
+TKT0823,ORD00138,I want to cancel my order.,Cancellation
+TKT0824,ORD03906,My order was cancelled unexpectedly.,Cancellation
+TKT0825,ORD02914,Please cancel the order I just placed.,Cancellation
+TKT0826,ORD03593,Please cancel the order I just placed.,Cancellation
+TKT0827,ORD00736,Please cancel the order I just placed.,Cancellation
+TKT0828,ORD02126,I want to cancel my order.,Cancellation
+TKT0829,ORD00418,Please cancel the order I just placed.,Cancellation
+TKT0830,ORD03687,Please cancel the order I just placed.,Cancellation
+TKT0831,ORD03706,Please cancel the order I just placed.,Cancellation
+TKT0832,ORD02391,Please cancel the order I just placed.,Cancellation
+TKT0833,ORD02464,I want to cancel my order.,Cancellation
+TKT0834,ORD02849,My order was cancelled unexpectedly.,Cancellation
+TKT0835,ORD01851,I need help with an order cancellation.,Cancellation
+TKT0836,ORD00009,I want to cancel my order.,Cancellation
+TKT0837,ORD00067,My order was cancelled unexpectedly.,Cancellation
+TKT0838,ORD00333,I need help with an order cancellation.,Cancellation
+TKT0839,ORD03624,I need help with an order cancellation.,Cancellation
+TKT0840,ORD00987,Please cancel the order I just placed.,Cancellation
+TKT0841,ORD00770,Please cancel the order I just placed.,Cancellation
+TKT0842,ORD01449,I want to cancel my order.,Cancellation
+TKT0843,ORD01481,Please cancel the order I just placed.,Cancellation
+TKT0844,ORD00981,Please cancel the order I just placed.,Cancellation
+TKT0845,ORD03811,I need help with an order cancellation.,Cancellation
+TKT0846,ORD02368,I need help with an order cancellation.,Cancellation
+TKT0847,ORD03699,I need help with an order cancellation.,Cancellation
+TKT0848,ORD03883,My order was cancelled unexpectedly.,Cancellation
+TKT0849,ORD02408,I want to cancel my order.,Cancellation
+TKT0850,ORD01178,Please cancel the order I just placed.,Cancellation
+TKT0851,ORD00178,My order was cancelled unexpectedly.,Cancellation
+TKT0852,ORD01384,I need help with an order cancellation.,Cancellation
+TKT0853,ORD03501,Please cancel the order I just placed.,Cancellation
+TKT0854,ORD03978,I want to cancel my order.,Cancellation
+TKT0855,ORD00686,Please cancel the order I just placed.,Cancellation
+TKT0856,ORD00035,I need help with an order cancellation.,Cancellation
+TKT0857,ORD01828,My order was cancelled unexpectedly.,Cancellation
+TKT0858,ORD00840,Please cancel the order I just placed.,Cancellation
+TKT0859,ORD00515,Please cancel the order I just placed.,Cancellation
+TKT0860,ORD02238,Please cancel the order I just placed.,Cancellation
+TKT0861,ORD02076,Please cancel the order I just placed.,Cancellation
+TKT0862,ORD02199,Please cancel the order I just placed.,Cancellation
+TKT0863,ORD02075,My order was cancelled unexpectedly.,Cancellation
+TKT0864,ORD01214,I want to cancel my order.,Cancellation
+TKT0865,ORD02798,My order was cancelled unexpectedly.,Cancellation
+TKT0866,ORD02623,I need help with an order cancellation.,Cancellation
+TKT0867,ORD03973,Please cancel the order I just placed.,Cancellation
+TKT0868,ORD02614,Please cancel the order I just placed.,Cancellation
+TKT0869,ORD01214,Please cancel the order I just placed.,Cancellation
+TKT0870,ORD01627,My order was cancelled unexpectedly.,Cancellation
+TKT0871,ORD00151,I need help with an order cancellation.,Cancellation
+TKT0872,ORD01065,I want to cancel my order.,Cancellation
+TKT0873,ORD02033,My order was cancelled unexpectedly.,Cancellation
+TKT0874,ORD00097,Please cancel the order I just placed.,Cancellation
+TKT0875,ORD01884,Please cancel the order I just placed.,Cancellation
+TKT0876,ORD00016,I want to cancel my order.,Cancellation
+TKT0877,ORD03117,I need help with an order cancellation.,Cancellation
+TKT0878,ORD02250,Please cancel the order I just placed.,Cancellation
+TKT0879,ORD01634,My order was cancelled unexpectedly.,Cancellation
+TKT0880,ORD02868,Please cancel the order I just placed.,Cancellation
+TKT0881,ORD01516,My order was cancelled unexpectedly.,Cancellation
+TKT0882,ORD01096,I want to cancel my order.,Cancellation
+TKT0883,ORD02124,I need help with an order cancellation.,Cancellation
+TKT0884,ORD01504,I need help with an order cancellation.,Cancellation
+TKT0885,ORD00060,I want to cancel my order.,Cancellation
+TKT0886,ORD00985,My order was cancelled unexpectedly.,Cancellation
+TKT0887,ORD01241,My order was cancelled unexpectedly.,Cancellation
+TKT0888,ORD01482,I want to cancel my order.,Cancellation
+TKT0889,ORD01990,I want to cancel my order.,Cancellation
+TKT0890,ORD03120,I need help with an order cancellation.,Cancellation
+TKT0891,ORD02349,My order was cancelled unexpectedly.,Cancellation
+TKT0892,ORD00863,My order was cancelled unexpectedly.,Cancellation
+TKT0893,ORD00268,I want to cancel my order.,Cancellation
+TKT0894,ORD03097,My order was cancelled unexpectedly.,Cancellation
+TKT0895,ORD03886,I need help with an order cancellation.,Cancellation
+TKT0896,ORD01139,I want to cancel my order.,Cancellation
+TKT0897,ORD02652,I need help with an order cancellation.,Cancellation
+TKT0898,ORD03388,My order was cancelled unexpectedly.,Cancellation
+TKT0899,ORD03826,I need help with an order cancellation.,Cancellation
+TKT0900,ORD01012,My order was cancelled unexpectedly.,Cancellation

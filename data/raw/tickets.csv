@@ -1,0 +1,901 @@
+ticket_id,order_id,ticket_text,category
+TKT0001,ORD03135,Please help. My lunch arrived after my break ended. Can you help me?,Late Delivery
+TKT0002,ORD00705,I need assistance. I am still waiting for my food.,Late Delivery
+TKT0003,ORD03258,"Hello, The estimated arrival time keeps increasing. Please resolve this.",Late Delivery
+TKT0004,ORD00037,The promised delivery time has passed. Please look into this.,Late Delivery
+TKT0005,ORD03945,My meal arrived much later than expected.,Late Delivery
+TKT0006,ORD01685,I have a complaint. My food delivery is significantly delayed. What should I do?,Late Delivery
+TKT0007,ORD01643,"Hi, The rider has not reached my location. I need an update.",Late Delivery
+TKT0008,ORD03786,"Hello, The delivery partner is taking too long. Please resolve this.",Late Delivery
+TKT0009,ORD01849,My meal arrived much later than expected. I need an update.,Late Delivery
+TKT0010,ORD02227,"Hello, The tracking screen shows no movement. Please look into this.",Late Delivery
+TKT0011,ORD02586,"Hi, My lunch arrived after my break ended. Can you help me?",Late Delivery
+TKT0012,ORD02529,Please help. The delivery partner is taking too long. Can you help me?,Late Delivery
+TKT0013,ORD02702,I need assistance. I am still waiting for my food. Can you help me?,Late Delivery
+TKT0014,ORD03694,"Hello, The rider has not reached my location. Can you help me?",Late Delivery
+TKT0015,ORD01905,I have a complaint. The tracking screen shows no movement.,Late Delivery
+TKT0016,ORD03452,I have a complaint. I am still waiting for my food. Please look into this.,Late Delivery
+TKT0017,ORD02717,Please help. The estimated arrival time keeps increasing.,Late Delivery
+TKT0018,ORD00827,The delivery partner is taking too long. Please look into this.,Late Delivery
+TKT0019,ORD02398,I need assistance. I am still waiting for my food. I need an update.,Late Delivery
+TKT0020,ORD02046,I need assistance. My lunch arrived after my break ended.,Late Delivery
+TKT0021,ORD02944,"Hi, My lunch arrived after my break ended. Please resolve this.",Late Delivery
+TKT0022,ORD00801,I have a complaint. The promised delivery time has passed. What should I do?,Late Delivery
+TKT0023,ORD02479,Please help. The rider has not reached my location. What should I do?,Late Delivery
+TKT0024,ORD01876,My order has not arrived yet.,Late Delivery
+TKT0025,ORD00874,"Hello, The tracking screen shows no movement.",Late Delivery
+TKT0026,ORD00882,"Hello, The rider has not reached my location. Please resolve this.",Late Delivery
+TKT0027,ORD03753,"Hi, My lunch arrived after my break ended. What should I do?",Late Delivery
+TKT0028,ORD03991,"Hello, My food delivery is significantly delayed. Can you help me?",Late Delivery
+TKT0029,ORD01704,"Hello, I have been waiting for over an hour. Can you help me?",Late Delivery
+TKT0030,ORD02972,"Hello, The estimated arrival time keeps increasing. What should I do?",Late Delivery
+TKT0031,ORD00167,"Hi, The promised delivery time has passed. What should I do?",Late Delivery
+TKT0032,ORD00735,Please help. My food delivery is significantly delayed.,Late Delivery
+TKT0033,ORD00567,I have a complaint. My lunch arrived after my break ended. Please resolve this.,Late Delivery
+TKT0034,ORD02403,"Hello, I have been waiting for over an hour. I need an update.",Late Delivery
+TKT0035,ORD03261,"Hello, The delivery partner is taking too long. What should I do?",Late Delivery
+TKT0036,ORD02299,I have a complaint. The estimated arrival time keeps increasing. Please look into this.,Late Delivery
+TKT0037,ORD02928,"Hello, The rider has not reached my location.",Late Delivery
+TKT0038,ORD00794,"Hello, The estimated arrival time keeps increasing.",Late Delivery
+TKT0039,ORD01139,"Hi, The tracking screen shows no movement. Please look into this.",Late Delivery
+TKT0040,ORD01168,"Hi, The estimated arrival time keeps increasing. What should I do?",Late Delivery
+TKT0041,ORD00702,The tracking screen shows no movement. I need an update.,Late Delivery
+TKT0042,ORD02426,I have a complaint. My lunch arrived after my break ended. Please look into this.,Late Delivery
+TKT0043,ORD00279,I need assistance. The rider has not reached my location. Please look into this.,Late Delivery
+TKT0044,ORD00307,"Hello, The restaurant dispatched my meal a long time ago. Please resolve this.",Late Delivery
+TKT0045,ORD02312,"Hi, I am still waiting for my food. Please look into this.",Late Delivery
+TKT0046,ORD01942,The rider has not reached my location. Please look into this.,Late Delivery
+TKT0047,ORD03201,I have a complaint. My lunch arrived after my break ended. I need an update.,Late Delivery
+TKT0048,ORD01495,I have been waiting for over an hour.,Late Delivery
+TKT0049,ORD01386,"Hello, My food delivery is significantly delayed. What should I do?",Late Delivery
+TKT0050,ORD02426,Please help. The estimated arrival time keeps increasing. Can you help me?,Late Delivery
+TKT0051,ORD00313,I need assistance. The delivery partner is taking too long. Please look into this.,Late Delivery
+TKT0052,ORD01159,Please help. I have been waiting for over an hour. Please resolve this.,Late Delivery
+TKT0053,ORD03432,I have a complaint. I have been waiting for over an hour. I need an update.,Late Delivery
+TKT0054,ORD00453,"Hi, The delivery partner is taking too long. What should I do?",Late Delivery
+TKT0055,ORD02202,I have a complaint. I am still waiting for my food. Can you help me?,Late Delivery
+TKT0056,ORD02559,I have a complaint. My lunch arrived after my break ended. What should I do?,Late Delivery
+TKT0057,ORD01250,I am still waiting for my food.,Late Delivery
+TKT0058,ORD01351,"Hi, The rider has not reached my location. Please resolve this.",Late Delivery
+TKT0059,ORD02447,I have a complaint. The rider has not reached my location. Please resolve this.,Late Delivery
+TKT0060,ORD02022,"Hello, My order has not arrived yet. Please resolve this.",Late Delivery
+TKT0061,ORD02332,I have a complaint. My meal arrived much later than expected. Can you help me?,Late Delivery
+TKT0062,ORD03920,My order has not arrived yet. Please resolve this.,Late Delivery
+TKT0063,ORD00582,My lunch arrived after my break ended. Please resolve this.,Late Delivery
+TKT0064,ORD03489,I have a complaint. The restaurant dispatched my meal a long time ago. I need an update.,Late Delivery
+TKT0065,ORD00353,"Hello, My food delivery is significantly delayed. Please look into this.",Late Delivery
+TKT0066,ORD03030,"Hi, My food delivery is significantly delayed. Please look into this.",Late Delivery
+TKT0067,ORD02459,"Hello, I am still waiting for my food. Please look into this.",Late Delivery
+TKT0068,ORD03419,I have a complaint. The delivery partner is taking too long.,Late Delivery
+TKT0069,ORD02532,I need assistance. My lunch arrived after my break ended. Can you help me?,Late Delivery
+TKT0070,ORD02876,My food delivery is significantly delayed. Please resolve this.,Late Delivery
+TKT0071,ORD02542,"Hi, The restaurant dispatched my meal a long time ago. Please look into this.",Late Delivery
+TKT0072,ORD03307,Please help. The tracking screen shows no movement.,Late Delivery
+TKT0073,ORD00778,"Hello, My food delivery is significantly delayed. I need an update.",Late Delivery
+TKT0074,ORD00830,I need assistance. I have been waiting for over an hour. Please resolve this.,Late Delivery
+TKT0075,ORD02024,I have a complaint. The delivery partner is taking too long. Can you help me?,Late Delivery
+TKT0076,ORD03527,I need assistance. My order has not arrived yet. I need an update.,Late Delivery
+TKT0077,ORD02554,I have been waiting for over an hour. I need an update.,Late Delivery
+TKT0078,ORD01395,"Hello, My lunch arrived after my break ended. Please look into this.",Late Delivery
+TKT0079,ORD01812,"Hello, My lunch arrived after my break ended. Can you help me?",Late Delivery
+TKT0080,ORD02028,I have a complaint. The tracking screen shows no movement. I need an update.,Late Delivery
+TKT0081,ORD00425,I am still waiting for my food. I need an update.,Late Delivery
+TKT0082,ORD03522,Please help. The rider has not reached my location. Please resolve this.,Late Delivery
+TKT0083,ORD00621,Please help. The delivery partner is taking too long. I need an update.,Late Delivery
+TKT0084,ORD00200,I need assistance. My lunch arrived after my break ended. Please resolve this.,Late Delivery
+TKT0085,ORD00620,Please help. The restaurant dispatched my meal a long time ago. Can you help me?,Late Delivery
+TKT0086,ORD01651,I have been waiting for over an hour. What should I do?,Late Delivery
+TKT0087,ORD00420,Please help. The restaurant dispatched my meal a long time ago. What should I do?,Late Delivery
+TKT0088,ORD02855,Please help. I am still waiting for my food. What should I do?,Late Delivery
+TKT0089,ORD01314,"Hi, I am still waiting for my food. I need an update.",Late Delivery
+TKT0090,ORD03602,"Hello, The tracking screen shows no movement. Can you help me?",Late Delivery
+TKT0091,ORD00696,Please help. My meal arrived much later than expected. Can you help me?,Late Delivery
+TKT0092,ORD03550,"Hello, My order has not arrived yet. Can you help me?",Late Delivery
+TKT0093,ORD01167,I need assistance. I have been waiting for over an hour. Can you help me?,Late Delivery
+TKT0094,ORD01577,"Hello, The promised delivery time has passed. Can you help me?",Late Delivery
+TKT0095,ORD00585,My order has not arrived yet. I need an update.,Late Delivery
+TKT0096,ORD01761,"Hi, The delivery partner is taking too long. Can you help me?",Late Delivery
+TKT0097,ORD01328,I have a complaint. I am still waiting for my food. I need an update.,Late Delivery
+TKT0098,ORD00832,I have a complaint. The promised delivery time has passed. Please look into this.,Late Delivery
+TKT0099,ORD02660,"Hi, My meal arrived much later than expected. I need an update.",Late Delivery
+TKT0100,ORD03787,I have a complaint. The promised delivery time has passed. I need an update.,Late Delivery
+TKT0101,ORD02383,I need assistance. The estimated arrival time keeps increasing. Can you help me?,Late Delivery
+TKT0102,ORD02022,The delivery partner is taking too long.,Late Delivery
+TKT0103,ORD01447,"Hi, My food delivery is significantly delayed.",Late Delivery
+TKT0104,ORD01755,My lunch arrived after my break ended. What should I do?,Late Delivery
+TKT0105,ORD01175,I need assistance. The delivery partner is taking too long. What should I do?,Late Delivery
+TKT0106,ORD02043,"Hi, The estimated arrival time keeps increasing. I need an update.",Late Delivery
+TKT0107,ORD00038,My food delivery is significantly delayed. Can you help me?,Late Delivery
+TKT0108,ORD00011,"Hello, I am still waiting for my food. What should I do?",Late Delivery
+TKT0109,ORD03351,"Hello, The delivery partner is taking too long.",Late Delivery
+TKT0110,ORD03833,Please help. My lunch arrived after my break ended. What should I do?,Late Delivery
+TKT0111,ORD00164,"Hi, My meal arrived much later than expected. Please resolve this.",Late Delivery
+TKT0112,ORD03929,Please help. My order has not arrived yet. Can you help me?,Late Delivery
+TKT0113,ORD03692,"Hello, My lunch arrived after my break ended. I need an update.",Late Delivery
+TKT0114,ORD03726,My food delivery is significantly delayed.,Late Delivery
+TKT0115,ORD00019,"Hello, My order has not arrived yet. What should I do?",Late Delivery
+TKT0116,ORD02314,I have a complaint. I am still waiting for my food. Please resolve this.,Late Delivery
+TKT0117,ORD01319,I need assistance. The estimated arrival time keeps increasing. Please look into this.,Late Delivery
+TKT0118,ORD03807,Please help. My food delivery is significantly delayed. What should I do?,Late Delivery
+TKT0119,ORD01718,"Hi, The restaurant dispatched my meal a long time ago. Can you help me?",Late Delivery
+TKT0120,ORD02469,I have a complaint. The restaurant dispatched my meal a long time ago. Can you help me?,Late Delivery
+TKT0121,ORD00767,"Hi, My order has not arrived yet. What should I do?",Late Delivery
+TKT0122,ORD03305,"Hi, My meal arrived much later than expected.",Late Delivery
+TKT0123,ORD01836,Please help. The estimated arrival time keeps increasing. Please look into this.,Late Delivery
+TKT0124,ORD02219,I have a complaint. The rider has not reached my location. I need an update.,Late Delivery
+TKT0125,ORD03546,I need assistance. The restaurant dispatched my meal a long time ago. What should I do?,Late Delivery
+TKT0126,ORD01525,The promised delivery time has passed. I need an update.,Late Delivery
+TKT0127,ORD03902,Please help. The promised delivery time has passed.,Late Delivery
+TKT0128,ORD02602,"Hi, The restaurant dispatched my meal a long time ago. I need an update.",Late Delivery
+TKT0129,ORD00387,I have a complaint. My food delivery is significantly delayed. I need an update.,Late Delivery
+TKT0130,ORD03984,I need assistance. I have been waiting for over an hour. I need an update.,Late Delivery
+TKT0131,ORD00162,The restaurant dispatched my meal a long time ago. Please look into this.,Late Delivery
+TKT0132,ORD03638,Please help. The tracking screen shows no movement. Please look into this.,Late Delivery
+TKT0133,ORD03263,I have a complaint. The promised delivery time has passed. Please resolve this.,Late Delivery
+TKT0134,ORD02366,The promised delivery time has passed.,Late Delivery
+TKT0135,ORD01318,My meal arrived much later than expected. Can you help me?,Late Delivery
+TKT0136,ORD02099,"Hi, My lunch arrived after my break ended. I need an update.",Late Delivery
+TKT0137,ORD00019,I need assistance. The estimated arrival time keeps increasing. What should I do?,Late Delivery
+TKT0138,ORD01414,I need assistance. The restaurant dispatched my meal a long time ago. I need an update.,Late Delivery
+TKT0139,ORD01719,"Hi, I have been waiting for over an hour. Can you help me?",Late Delivery
+TKT0140,ORD03492,Please help. The delivery partner is taking too long. Please resolve this.,Late Delivery
+TKT0141,ORD03601,I need assistance. The rider has not reached my location. Please resolve this.,Late Delivery
+TKT0142,ORD01275,"Hello, The promised delivery time has passed. What should I do?",Late Delivery
+TKT0143,ORD01245,"Hi, I have been waiting for over an hour.",Late Delivery
+TKT0144,ORD01431,The restaurant dispatched my meal a long time ago.,Late Delivery
+TKT0145,ORD03616,"Hi, The tracking screen shows no movement. What should I do?",Late Delivery
+TKT0146,ORD02517,I need assistance. The tracking screen shows no movement.,Late Delivery
+TKT0147,ORD00812,I have a complaint. I have been waiting for over an hour.,Late Delivery
+TKT0148,ORD00452,"Hi, My meal arrived much later than expected. Can you help me?",Late Delivery
+TKT0149,ORD00672,Please help. My lunch arrived after my break ended. Please look into this.,Late Delivery
+TKT0150,ORD02087,Please help. I am still waiting for my food. I need an update.,Late Delivery
+TKT0151,ORD03093,I need assistance. I received the main course without the extras. Please resolve this.,Missing Item
+TKT0152,ORD02296,I need assistance. The package contains fewer items than expected. I need an update.,Missing Item
+TKT0153,ORD01950,I have a complaint. The restaurant forgot to include the dessert. Can you help me?,Missing Item
+TKT0154,ORD03396,Please help. My side dish was not in the bag. Please look into this.,Missing Item
+TKT0155,ORD00524,I need assistance. Several products from my basket were left out.,Missing Item
+TKT0156,ORD03245,Please help. Several products from my basket were left out. Please resolve this.,Missing Item
+TKT0157,ORD03062,I need assistance. Several products from my basket were left out. What should I do?,Missing Item
+TKT0158,ORD02770,"Hello, Several products from my basket were left out.",Missing Item
+TKT0159,ORD03839,"Hi, The delivery contained an incomplete order. I need an update.",Missing Item
+TKT0160,ORD02492,Please help. My side dish was not in the bag. I need an update.,Missing Item
+TKT0161,ORD01492,I have a complaint. Some items listed on the bill are absent. Can you help me?,Missing Item
+TKT0162,ORD03500,"Hello, The restaurant forgot to include the dessert. Can you help me?",Missing Item
+TKT0163,ORD03533,"Hi, My side dish was not in the bag. I need an update.",Missing Item
+TKT0164,ORD00201,I have a complaint. There was no sauce included with my meal. I need an update.,Missing Item
+TKT0165,ORD00291,"Hi, One of the dishes I ordered is missing. Please resolve this.",Missing Item
+TKT0166,ORD00816,I have a complaint. I received the main course without the extras. Can you help me?,Missing Item
+TKT0167,ORD02828,I need assistance. I did not receive my beverage. Can you help me?,Missing Item
+TKT0168,ORD01775,Please help. The package contains fewer items than expected. Please resolve this.,Missing Item
+TKT0169,ORD02511,"Hi, The delivery contained an incomplete order. Please look into this.",Missing Item
+TKT0170,ORD02270,"Hello, I did not receive my beverage. Please look into this.",Missing Item
+TKT0171,ORD02382,Part of my meal was not delivered. Please resolve this.,Missing Item
+TKT0172,ORD01555,My side dish was not in the bag. What should I do?,Missing Item
+TKT0173,ORD02508,"Hello, Part of my meal was not delivered. I need an update.",Missing Item
+TKT0174,ORD01140,Part of my meal was not delivered. Please look into this.,Missing Item
+TKT0175,ORD01870,Please help. Several products from my basket were left out.,Missing Item
+TKT0176,ORD03233,"Hello, The restaurant forgot to include the dessert.",Missing Item
+TKT0177,ORD02334,"Hi, One of the dishes I ordered is missing. I need an update.",Missing Item
+TKT0178,ORD00308,"Hi, Several products from my basket were left out. Please look into this.",Missing Item
+TKT0179,ORD03136,Please help. I did not receive my beverage.,Missing Item
+TKT0180,ORD02671,I need assistance. I paid for two meals but received only one. What should I do?,Missing Item
+TKT0181,ORD00458,"Hi, There was no sauce included with my meal. What should I do?",Missing Item
+TKT0182,ORD00721,I have a complaint. The restaurant forgot to include the dessert. Please look into this.,Missing Item
+TKT0183,ORD01325,"Hello, The package contains fewer items than expected.",Missing Item
+TKT0184,ORD02949,"Hi, I paid for two meals but received only one. I need an update.",Missing Item
+TKT0185,ORD01097,"Hi, Some items listed on the bill are absent. What should I do?",Missing Item
+TKT0186,ORD00788,Please help. The delivery contained an incomplete order. Can you help me?,Missing Item
+TKT0187,ORD03622,"Hello, The restaurant forgot to include the dessert. I need an update.",Missing Item
+TKT0188,ORD00345,I received the main course without the extras. I need an update.,Missing Item
+TKT0189,ORD03265,"Hello, I received the main course without the extras. Can you help me?",Missing Item
+TKT0190,ORD01637,I have a complaint. The delivery contained an incomplete order. Can you help me?,Missing Item
+TKT0191,ORD00520,I have a complaint. I did not receive my beverage. What should I do?,Missing Item
+TKT0192,ORD03236,Please help. There was no sauce included with my meal.,Missing Item
+TKT0193,ORD01495,Please help. My side dish was not in the bag. Can you help me?,Missing Item
+TKT0194,ORD01460,Please help. The delivery contained an incomplete order. Please resolve this.,Missing Item
+TKT0195,ORD02341,I have a complaint. Several products from my basket were left out. Please look into this.,Missing Item
+TKT0196,ORD01942,"Hello, I received the main course without the extras. What should I do?",Missing Item
+TKT0197,ORD02716,I received the main course without the extras.,Missing Item
+TKT0198,ORD01448,Several products from my basket were left out. Can you help me?,Missing Item
+TKT0199,ORD02952,I did not receive my beverage. I need an update.,Missing Item
+TKT0200,ORD00028,"Hi, Part of my meal was not delivered. What should I do?",Missing Item
+TKT0201,ORD01726,"Hi, The delivery contained an incomplete order. Can you help me?",Missing Item
+TKT0202,ORD01549,I need assistance. Several products from my basket were left out. Can you help me?,Missing Item
+TKT0203,ORD00837,Please help. The delivery contained an incomplete order. I need an update.,Missing Item
+TKT0204,ORD02960,I have a complaint. There was no sauce included with my meal. Can you help me?,Missing Item
+TKT0205,ORD01673,I have a complaint. The delivery contained an incomplete order. Please resolve this.,Missing Item
+TKT0206,ORD00758,"Hello, Several products from my basket were left out. Can you help me?",Missing Item
+TKT0207,ORD00649,Several products from my basket were left out. I need an update.,Missing Item
+TKT0208,ORD00321,I have a complaint. I received the main course without the extras.,Missing Item
+TKT0209,ORD02543,The restaurant forgot to include the dessert.,Missing Item
+TKT0210,ORD03689,"Hello, There was no sauce included with my meal. Can you help me?",Missing Item
+TKT0211,ORD01501,Please help. Part of my meal was not delivered.,Missing Item
+TKT0212,ORD00195,Please help. I paid for two meals but received only one.,Missing Item
+TKT0213,ORD00010,"Hi, Some items listed on the bill are absent. Please look into this.",Missing Item
+TKT0214,ORD02215,"Hi, I did not receive my beverage. I need an update.",Missing Item
+TKT0215,ORD02717,Some items listed on the bill are absent. I need an update.,Missing Item
+TKT0216,ORD01355,"Hello, I did not receive my beverage.",Missing Item
+TKT0217,ORD02060,I need assistance. I did not receive my beverage. Please resolve this.,Missing Item
+TKT0218,ORD03945,"Hi, I paid for two meals but received only one. Please resolve this.",Missing Item
+TKT0219,ORD00205,"Hi, Several products from my basket were left out. Can you help me?",Missing Item
+TKT0220,ORD00019,"Hi, Several products from my basket were left out.",Missing Item
+TKT0221,ORD02201,I have a complaint. There was no sauce included with my meal.,Missing Item
+TKT0222,ORD00976,My side dish was not in the bag. Can you help me?,Missing Item
+TKT0223,ORD01817,I need assistance. One of the dishes I ordered is missing.,Missing Item
+TKT0224,ORD03721,I need assistance. I paid for two meals but received only one.,Missing Item
+TKT0225,ORD03475,I need assistance. One of the dishes I ordered is missing. Please resolve this.,Missing Item
+TKT0226,ORD00217,Some items listed on the bill are absent. Can you help me?,Missing Item
+TKT0227,ORD00815,Please help. Some items listed on the bill are absent. Please resolve this.,Missing Item
+TKT0228,ORD01912,"Hello, Several products from my basket were left out. Please look into this.",Missing Item
+TKT0229,ORD02164,Please help. Some items listed on the bill are absent. Can you help me?,Missing Item
+TKT0230,ORD00382,I received the main course without the extras. Please look into this.,Missing Item
+TKT0231,ORD00958,"Hi, The package contains fewer items than expected. Please look into this.",Missing Item
+TKT0232,ORD02209,I need assistance. Some items listed on the bill are absent. I need an update.,Missing Item
+TKT0233,ORD02528,I need assistance. I did not receive my beverage. What should I do?,Missing Item
+TKT0234,ORD00197,"Hello, Some items listed on the bill are absent. I need an update.",Missing Item
+TKT0235,ORD01077,Please help. One of the dishes I ordered is missing. Please resolve this.,Missing Item
+TKT0236,ORD01216,Please help. Some items listed on the bill are absent. Please look into this.,Missing Item
+TKT0237,ORD02540,I have a complaint. The restaurant forgot to include the dessert. I need an update.,Missing Item
+TKT0238,ORD00523,"Hello, The restaurant forgot to include the dessert. Please resolve this.",Missing Item
+TKT0239,ORD03909,"Hi, Several products from my basket were left out. What should I do?",Missing Item
+TKT0240,ORD02842,"Hello, My side dish was not in the bag. What should I do?",Missing Item
+TKT0241,ORD02997,"Hello, The restaurant forgot to include the dessert. Please look into this.",Missing Item
+TKT0242,ORD00824,"Hi, The restaurant forgot to include the dessert. Can you help me?",Missing Item
+TKT0243,ORD00169,"Hi, I did not receive my beverage.",Missing Item
+TKT0244,ORD03196,I need assistance. The package contains fewer items than expected. Please look into this.,Missing Item
+TKT0245,ORD03070,I have a complaint. I received the main course without the extras. Please look into this.,Missing Item
+TKT0246,ORD02236,I need assistance. I paid for two meals but received only one. Please look into this.,Missing Item
+TKT0247,ORD03632,I have a complaint. I paid for two meals but received only one. Please look into this.,Missing Item
+TKT0248,ORD02477,Please help. The package contains fewer items than expected. What should I do?,Missing Item
+TKT0249,ORD00624,I have a complaint. The restaurant forgot to include the dessert.,Missing Item
+TKT0250,ORD00733,"Hi, My side dish was not in the bag. Please resolve this.",Missing Item
+TKT0251,ORD00850,I need assistance. Some items listed on the bill are absent. Can you help me?,Missing Item
+TKT0252,ORD02825,Please help. I paid for two meals but received only one. Please resolve this.,Missing Item
+TKT0253,ORD00285,"Hello, There was no sauce included with my meal. Please look into this.",Missing Item
+TKT0254,ORD00537,"Hello, The delivery contained an incomplete order. Please resolve this.",Missing Item
+TKT0255,ORD03929,"Hi, I received the main course without the extras. Please resolve this.",Missing Item
+TKT0256,ORD03591,Please help. I received the main course without the extras. Please resolve this.,Missing Item
+TKT0257,ORD00014,I need assistance. I paid for two meals but received only one. Can you help me?,Missing Item
+TKT0258,ORD02207,I paid for two meals but received only one. Please look into this.,Missing Item
+TKT0259,ORD01807,I need assistance. Some items listed on the bill are absent. Please look into this.,Missing Item
+TKT0260,ORD00215,"Hi, There was no sauce included with my meal. Please look into this.",Missing Item
+TKT0261,ORD02988,Please help. The package contains fewer items than expected.,Missing Item
+TKT0262,ORD01291,Please help. I received the main course without the extras. What should I do?,Missing Item
+TKT0263,ORD00406,Please help. Several products from my basket were left out. Please look into this.,Missing Item
+TKT0264,ORD01301,I have a complaint. Some items listed on the bill are absent. What should I do?,Missing Item
+TKT0265,ORD00220,"Hello, The delivery contained an incomplete order. What should I do?",Missing Item
+TKT0266,ORD00335,I need assistance. The restaurant forgot to include the dessert. Please resolve this.,Missing Item
+TKT0267,ORD00699,I need assistance. My side dish was not in the bag. Please resolve this.,Missing Item
+TKT0268,ORD03931,I have a complaint. I paid for two meals but received only one. I need an update.,Missing Item
+TKT0269,ORD01230,Some items listed on the bill are absent. What should I do?,Missing Item
+TKT0270,ORD00893,I need assistance. Some items listed on the bill are absent.,Missing Item
+TKT0271,ORD03915,One of the dishes I ordered is missing. Please resolve this.,Missing Item
+TKT0272,ORD00970,I need assistance. My side dish was not in the bag. Please look into this.,Missing Item
+TKT0273,ORD03247,I have a complaint. There was no sauce included with my meal. Please look into this.,Missing Item
+TKT0274,ORD02390,I need assistance. The delivery contained an incomplete order. What should I do?,Missing Item
+TKT0275,ORD02256,I need assistance. There was no sauce included with my meal.,Missing Item
+TKT0276,ORD00455,Please help. One of the dishes I ordered is missing. What should I do?,Missing Item
+TKT0277,ORD03882,There was no sauce included with my meal. I need an update.,Missing Item
+TKT0278,ORD02622,The package contains fewer items than expected. Can you help me?,Missing Item
+TKT0279,ORD02500,"Hi, Some items listed on the bill are absent.",Missing Item
+TKT0280,ORD03946,I need assistance. The package contains fewer items than expected. What should I do?,Missing Item
+TKT0281,ORD03226,"Hi, I did not receive my beverage. What should I do?",Missing Item
+TKT0282,ORD02236,I have a complaint. My side dish was not in the bag. Please resolve this.,Missing Item
+TKT0283,ORD00600,"Hi, There was no sauce included with my meal. Can you help me?",Missing Item
+TKT0284,ORD00909,Some items listed on the bill are absent.,Missing Item
+TKT0285,ORD02096,"Hello, I paid for two meals but received only one. Please resolve this.",Missing Item
+TKT0286,ORD02179,"Hi, I received the main course without the extras.",Missing Item
+TKT0287,ORD01753,The restaurant forgot to include the dessert. Please resolve this.,Missing Item
+TKT0288,ORD02375,"Hello, My side dish was not in the bag.",Missing Item
+TKT0289,ORD02182,I have a complaint. Several products from my basket were left out. Please resolve this.,Missing Item
+TKT0290,ORD02880,"Hello, I paid for two meals but received only one. I need an update.",Missing Item
+TKT0291,ORD03127,"Hello, The restaurant forgot to include the dessert. What should I do?",Missing Item
+TKT0292,ORD00293,I need assistance. There was no sauce included with my meal. Please resolve this.,Missing Item
+TKT0293,ORD00951,I need assistance. Several products from my basket were left out. Please look into this.,Missing Item
+TKT0294,ORD01549,"Hello, I received the main course without the extras. Please look into this.",Missing Item
+TKT0295,ORD01332,My side dish was not in the bag. Please look into this.,Missing Item
+TKT0296,ORD01198,"Hi, I paid for two meals but received only one.",Missing Item
+TKT0297,ORD01640,I need assistance. There was no sauce included with my meal. What should I do?,Missing Item
+TKT0298,ORD03787,Please help. I did not receive my beverage. Can you help me?,Missing Item
+TKT0299,ORD00025,I have a complaint. Several products from my basket were left out. I need an update.,Missing Item
+TKT0300,ORD01510,Please help. I did not receive my beverage. What should I do?,Missing Item
+TKT0301,ORD00072,"Hello, The flavour delivered is not the one I selected. What should I do?",Wrong Item
+TKT0302,ORD03435,Please help. My beverage is different from the selected one. Please resolve this.,Wrong Item
+TKT0303,ORD03358,Please help. The delivered products are not what I purchased. Please look into this.,Wrong Item
+TKT0304,ORD01990,I received a different dish from what I ordered. Can you help me?,Wrong Item
+TKT0305,ORD00368,"Hi, The restaurant mixed up my selection. Please resolve this.",Wrong Item
+TKT0306,ORD02195,I have a complaint. My meal does not match the order description. Please look into this.,Wrong Item
+TKT0307,ORD01945,The food in the package belongs to another order.,Wrong Item
+TKT0308,ORD02184,Please help. I received a different pizza topping. Can you help me?,Wrong Item
+TKT0309,ORD01751,"Hi, The food in the package belongs to another order. Please resolve this.",Wrong Item
+TKT0310,ORD03744,"Hello, I received a different pizza topping. Can you help me?",Wrong Item
+TKT0311,ORD00713,"Hi, The delivered products are not what I purchased.",Wrong Item
+TKT0312,ORD01801,I have a complaint. I received a different pizza topping. Please look into this.,Wrong Item
+TKT0313,ORD02407,I need assistance. The flavour delivered is not the one I selected. Can you help me?,Wrong Item
+TKT0314,ORD01171,I have a complaint. The food in the package belongs to another order. Can you help me?,Wrong Item
+TKT0315,ORD00855,Please help. I asked for a large portion but received a small one.,Wrong Item
+TKT0316,ORD02853,"Hi, I received a different pizza topping. What should I do?",Wrong Item
+TKT0317,ORD01545,I have a complaint. The restaurant sent the wrong meal.,Wrong Item
+TKT0318,ORD01625,I need assistance. The restaurant mixed up my selection.,Wrong Item
+TKT0319,ORD00500,Please help. The food in the package belongs to another order. What should I do?,Wrong Item
+TKT0320,ORD01802,I asked for a large portion but received a small one. I need an update.,Wrong Item
+TKT0321,ORD00881,Please help. The food in the package belongs to another order.,Wrong Item
+TKT0322,ORD00913,"Hi, I received a different pizza topping. Can you help me?",Wrong Item
+TKT0323,ORD00123,I need assistance. The restaurant sent the wrong meal. I need an update.,Wrong Item
+TKT0324,ORD00115,I need assistance. I requested rice but received noodles. Please resolve this.,Wrong Item
+TKT0325,ORD00613,I need assistance. The food in the package belongs to another order. Please look into this.,Wrong Item
+TKT0326,ORD03165,I need assistance. I received a different dish from what I ordered.,Wrong Item
+TKT0327,ORD03902,"Hello, My meal does not match the order description. What should I do?",Wrong Item
+TKT0328,ORD00902,"Hi, The flavour delivered is not the one I selected. I need an update.",Wrong Item
+TKT0329,ORD01246,"Hi, The flavour delivered is not the one I selected. What should I do?",Wrong Item
+TKT0330,ORD01316,"Hello, The delivered products are not what I purchased.",Wrong Item
+TKT0331,ORD03893,Please help. My beverage is different from the selected one. Please look into this.,Wrong Item
+TKT0332,ORD00869,The restaurant mixed up my selection. Please resolve this.,Wrong Item
+TKT0333,ORD02409,"Hello, The delivered products are not what I purchased. Please look into this.",Wrong Item
+TKT0334,ORD02395,"Hello, My beverage is different from the selected one.",Wrong Item
+TKT0335,ORD01184,I have a complaint. The restaurant mixed up my selection. Can you help me?,Wrong Item
+TKT0336,ORD02711,I need assistance. I received a different pizza topping. Can you help me?,Wrong Item
+TKT0337,ORD00302,I have a complaint. The restaurant sent the wrong meal. Please look into this.,Wrong Item
+TKT0338,ORD00244,"Hi, I received a different dish from what I ordered.",Wrong Item
+TKT0339,ORD00315,I have a complaint. I received a different dish from what I ordered. I need an update.,Wrong Item
+TKT0340,ORD03223,I need assistance. I asked for a large portion but received a small one. Please look into this.,Wrong Item
+TKT0341,ORD00514,The flavour delivered is not the one I selected. What should I do?,Wrong Item
+TKT0342,ORD00454,The delivered products are not what I purchased. Please resolve this.,Wrong Item
+TKT0343,ORD01563,"Hi, The restaurant sent the wrong meal. I need an update.",Wrong Item
+TKT0344,ORD03685,"Hello, The restaurant mixed up my selection. I need an update.",Wrong Item
+TKT0345,ORD02550,I have a complaint. I requested rice but received noodles. I need an update.,Wrong Item
+TKT0346,ORD01463,I need assistance. I asked for a large portion but received a small one. Can you help me?,Wrong Item
+TKT0347,ORD01464,I have a complaint. My beverage is different from the selected one. Please look into this.,Wrong Item
+TKT0348,ORD00790,Please help. I asked for a large portion but received a small one. Can you help me?,Wrong Item
+TKT0349,ORD02885,"Hello, I asked for a large portion but received a small one. Can you help me?",Wrong Item
+TKT0350,ORD02842,I have a complaint. I asked for a large portion but received a small one. Please look into this.,Wrong Item
+TKT0351,ORD03814,The food in the package belongs to another order. What should I do?,Wrong Item
+TKT0352,ORD03733,I have a complaint. My meal does not match the order description. Please resolve this.,Wrong Item
+TKT0353,ORD00896,I have a complaint. My beverage is different from the selected one. Can you help me?,Wrong Item
+TKT0354,ORD03644,Please help. I ordered vegetarian food but received chicken. Please resolve this.,Wrong Item
+TKT0355,ORD00511,I have a complaint. I ordered vegetarian food but received chicken. I need an update.,Wrong Item
+TKT0356,ORD02046,"Hi, My meal does not match the order description.",Wrong Item
+TKT0357,ORD02514,"Hello, I received a different dish from what I ordered. What should I do?",Wrong Item
+TKT0358,ORD03489,Please help. I received a different pizza topping. What should I do?,Wrong Item
+TKT0359,ORD02076,"Hi, I requested rice but received noodles. What should I do?",Wrong Item
+TKT0360,ORD00325,"Hi, The restaurant mixed up my selection. Can you help me?",Wrong Item
+TKT0361,ORD03937,The flavour delivered is not the one I selected. Please look into this.,Wrong Item
+TKT0362,ORD03115,"Hi, I ordered vegetarian food but received chicken. Can you help me?",Wrong Item
+TKT0363,ORD02210,I received a different pizza topping. I need an update.,Wrong Item
+TKT0364,ORD01000,I have a complaint. The flavour delivered is not the one I selected. Please look into this.,Wrong Item
+TKT0365,ORD03846,I have a complaint. I requested rice but received noodles. Please resolve this.,Wrong Item
+TKT0366,ORD03448,My meal does not match the order description. What should I do?,Wrong Item
+TKT0367,ORD03280,The restaurant mixed up my selection. Please look into this.,Wrong Item
+TKT0368,ORD02917,I need assistance. My meal does not match the order description. What should I do?,Wrong Item
+TKT0369,ORD02240,"Hello, I received a different pizza topping. Please look into this.",Wrong Item
+TKT0370,ORD01300,I asked for a large portion but received a small one. Please resolve this.,Wrong Item
+TKT0371,ORD02020,I have a complaint. The restaurant sent the wrong meal. Please resolve this.,Wrong Item
+TKT0372,ORD00131,I have a complaint. The delivered products are not what I purchased. I need an update.,Wrong Item
+TKT0373,ORD01080,"Hi, The restaurant mixed up my selection. Please look into this.",Wrong Item
+TKT0374,ORD03349,"Hello, The flavour delivered is not the one I selected. I need an update.",Wrong Item
+TKT0375,ORD00622,The flavour delivered is not the one I selected. Please resolve this.,Wrong Item
+TKT0376,ORD02623,I requested rice but received noodles. Please look into this.,Wrong Item
+TKT0377,ORD03408,"Hi, I received a different pizza topping. Please resolve this.",Wrong Item
+TKT0378,ORD01254,"Hi, My beverage is different from the selected one.",Wrong Item
+TKT0379,ORD01589,Please help. I asked for a large portion but received a small one. What should I do?,Wrong Item
+TKT0380,ORD02174,The delivered products are not what I purchased. I need an update.,Wrong Item
+TKT0381,ORD01204,My beverage is different from the selected one. Please look into this.,Wrong Item
+TKT0382,ORD00924,The food in the package belongs to another order. Please resolve this.,Wrong Item
+TKT0383,ORD03858,"Hello, The delivered products are not what I purchased. I need an update.",Wrong Item
+TKT0384,ORD03651,"Hi, The delivered products are not what I purchased. I need an update.",Wrong Item
+TKT0385,ORD02663,"Hi, The restaurant sent the wrong meal. Please look into this.",Wrong Item
+TKT0386,ORD03478,I need assistance. The delivered products are not what I purchased. What should I do?,Wrong Item
+TKT0387,ORD02953,I need assistance. I requested rice but received noodles. What should I do?,Wrong Item
+TKT0388,ORD02520,I have a complaint. The restaurant sent the wrong meal. What should I do?,Wrong Item
+TKT0389,ORD01906,"Hello, My beverage is different from the selected one. I need an update.",Wrong Item
+TKT0390,ORD02074,The restaurant sent the wrong meal. What should I do?,Wrong Item
+TKT0391,ORD00984,The flavour delivered is not the one I selected. I need an update.,Wrong Item
+TKT0392,ORD00624,Please help. I received a different pizza topping. I need an update.,Wrong Item
+TKT0393,ORD01962,My meal does not match the order description. Please resolve this.,Wrong Item
+TKT0394,ORD01510,"Hello, The food in the package belongs to another order. Please look into this.",Wrong Item
+TKT0395,ORD01625,Please help. The restaurant sent the wrong meal.,Wrong Item
+TKT0396,ORD01921,Please help. The flavour delivered is not the one I selected. I need an update.,Wrong Item
+TKT0397,ORD00369,"Hi, My beverage is different from the selected one. Please resolve this.",Wrong Item
+TKT0398,ORD03704,The delivered products are not what I purchased. Can you help me?,Wrong Item
+TKT0399,ORD01013,"Hi, The food in the package belongs to another order. Can you help me?",Wrong Item
+TKT0400,ORD01818,"Hello, The delivered products are not what I purchased. What should I do?",Wrong Item
+TKT0401,ORD02425,I have a complaint. My meal does not match the order description. What should I do?,Wrong Item
+TKT0402,ORD02111,"Hello, The restaurant sent the wrong meal. I need an update.",Wrong Item
+TKT0403,ORD01542,Please help. My meal does not match the order description. Please resolve this.,Wrong Item
+TKT0404,ORD02376,I need assistance. I asked for a large portion but received a small one.,Wrong Item
+TKT0405,ORD03682,I asked for a large portion but received a small one. What should I do?,Wrong Item
+TKT0406,ORD01737,Please help. The food in the package belongs to another order. I need an update.,Wrong Item
+TKT0407,ORD03090,"Hi, I requested rice but received noodles.",Wrong Item
+TKT0408,ORD01382,"Hello, I requested rice but received noodles. Can you help me?",Wrong Item
+TKT0409,ORD01512,Please help. The flavour delivered is not the one I selected. Please look into this.,Wrong Item
+TKT0410,ORD03584,I have a complaint. I received a different dish from what I ordered. Please look into this.,Wrong Item
+TKT0411,ORD02305,"Hi, I received a different dish from what I ordered. What should I do?",Wrong Item
+TKT0412,ORD03248,I received a different pizza topping. Please look into this.,Wrong Item
+TKT0413,ORD01706,"Hello, The restaurant mixed up my selection. Please look into this.",Wrong Item
+TKT0414,ORD00888,My beverage is different from the selected one. Can you help me?,Wrong Item
+TKT0415,ORD00235,I need assistance. I ordered vegetarian food but received chicken. Can you help me?,Wrong Item
+TKT0416,ORD00818,"Hello, I requested rice but received noodles. Please resolve this.",Wrong Item
+TKT0417,ORD01166,My meal does not match the order description. I need an update.,Wrong Item
+TKT0418,ORD02505,Please help. The restaurant mixed up my selection. Please look into this.,Wrong Item
+TKT0419,ORD01200,I requested rice but received noodles. Can you help me?,Wrong Item
+TKT0420,ORD02318,I received a different dish from what I ordered. Please look into this.,Wrong Item
+TKT0421,ORD02450,"Hello, The restaurant sent the wrong meal. Can you help me?",Wrong Item
+TKT0422,ORD01491,"Hello, My beverage is different from the selected one. What should I do?",Wrong Item
+TKT0423,ORD01023,Please help. The flavour delivered is not the one I selected. What should I do?,Wrong Item
+TKT0424,ORD02417,"Hi, I requested rice but received noodles. Please resolve this.",Wrong Item
+TKT0425,ORD02071,"Hello, My beverage is different from the selected one. Please look into this.",Wrong Item
+TKT0426,ORD02278,I have a complaint. I received a different pizza topping. What should I do?,Wrong Item
+TKT0427,ORD00604,Please help. The delivered products are not what I purchased. Can you help me?,Wrong Item
+TKT0428,ORD02332,Please help. The flavour delivered is not the one I selected. Can you help me?,Wrong Item
+TKT0429,ORD01532,"Hello, My meal does not match the order description.",Wrong Item
+TKT0430,ORD03389,I have a complaint. My beverage is different from the selected one. What should I do?,Wrong Item
+TKT0431,ORD00791,Please help. My beverage is different from the selected one. What should I do?,Wrong Item
+TKT0432,ORD03335,I have a complaint. The restaurant mixed up my selection. What should I do?,Wrong Item
+TKT0433,ORD02949,"Hi, My beverage is different from the selected one. Please look into this.",Wrong Item
+TKT0434,ORD01234,I have a complaint. I ordered vegetarian food but received chicken. Please look into this.,Wrong Item
+TKT0435,ORD01365,I need assistance. I requested rice but received noodles.,Wrong Item
+TKT0436,ORD01518,The delivered products are not what I purchased. What should I do?,Wrong Item
+TKT0437,ORD03694,"Hello, The delivered products are not what I purchased. Please resolve this.",Wrong Item
+TKT0438,ORD01432,"Hi, My meal does not match the order description. Please resolve this.",Wrong Item
+TKT0439,ORD02826,"Hi, I ordered vegetarian food but received chicken. I need an update.",Wrong Item
+TKT0440,ORD00551,I need assistance. The flavour delivered is not the one I selected. I need an update.,Wrong Item
+TKT0441,ORD03180,I have a complaint. I requested rice but received noodles. Can you help me?,Wrong Item
+TKT0442,ORD01822,"Hello, The food in the package belongs to another order. Please resolve this.",Wrong Item
+TKT0443,ORD02232,"Hi, The flavour delivered is not the one I selected. Please resolve this.",Wrong Item
+TKT0444,ORD03985,"Hi, My beverage is different from the selected one. I need an update.",Wrong Item
+TKT0445,ORD03110,My meal does not match the order description.,Wrong Item
+TKT0446,ORD00911,I need assistance. I asked for a large portion but received a small one. What should I do?,Wrong Item
+TKT0447,ORD01360,I need assistance. The restaurant sent the wrong meal. What should I do?,Wrong Item
+TKT0448,ORD03056,I have a complaint. I requested rice but received noodles. What should I do?,Wrong Item
+TKT0449,ORD01923,I have a complaint. The restaurant sent the wrong meal. Can you help me?,Wrong Item
+TKT0450,ORD00704,I have a complaint. I received a different dish from what I ordered. Can you help me?,Wrong Item
+TKT0451,ORD00702,"Hello, The bread is burnt and difficult to eat. What should I do?",Food Quality
+TKT0452,ORD00595,"Hi, The packaging leaked and ruined the food.",Food Quality
+TKT0453,ORD00264,My meal has an unpleasant smell. Please look into this.,Food Quality
+TKT0454,ORD01668,I have a complaint. The food arrived cold and stale. Can you help me?,Food Quality
+TKT0455,ORD03661,Please help. The vegetables appear spoiled. Please look into this.,Food Quality
+TKT0456,ORD03703,"Hi, The ingredients appear to be of poor quality.",Food Quality
+TKT0457,ORD02774,The meal does not seem fresh. Can you help me?,Food Quality
+TKT0458,ORD01675,I have a complaint. I found a foreign object in my meal.,Food Quality
+TKT0459,ORD01409,I need assistance. The meal does not seem fresh. Can you help me?,Food Quality
+TKT0460,ORD01164,"Hi, The food arrived cold and stale. What should I do?",Food Quality
+TKT0461,ORD03412,The food is not safe to consume.,Food Quality
+TKT0462,ORD01608,I need assistance. The bread is burnt and difficult to eat. Can you help me?,Food Quality
+TKT0463,ORD01920,"Hello, I found a foreign object in my meal. Can you help me?",Food Quality
+TKT0464,ORD02271,"Hello, The bread is burnt and difficult to eat. Can you help me?",Food Quality
+TKT0465,ORD03569,I need assistance. The chicken is undercooked. Can you help me?,Food Quality
+TKT0466,ORD00419,I need assistance. The food arrived cold and stale. Please resolve this.,Food Quality
+TKT0467,ORD01922,I need assistance. The packaging leaked and ruined the food. Please look into this.,Food Quality
+TKT0468,ORD02356,"Hello, The ingredients appear to be of poor quality. What should I do?",Food Quality
+TKT0469,ORD03041,I need assistance. I found a foreign object in my meal. I need an update.,Food Quality
+TKT0470,ORD03589,Please help. The meal does not seem fresh. Can you help me?,Food Quality
+TKT0471,ORD01103,"Hello, I found a foreign object in my meal. I need an update.",Food Quality
+TKT0472,ORD00609,Please help. The vegetables appear spoiled. Can you help me?,Food Quality
+TKT0473,ORD02527,Please help. The food is not safe to consume.,Food Quality
+TKT0474,ORD01795,"Hello, The ingredients appear to be of poor quality. Please resolve this.",Food Quality
+TKT0475,ORD01894,"Hi, The food tastes unusually bad. Please look into this.",Food Quality
+TKT0476,ORD02125,I have a complaint. The vegetables appear spoiled. Can you help me?,Food Quality
+TKT0477,ORD02892,I need assistance. The ingredients appear to be of poor quality.,Food Quality
+TKT0478,ORD02728,My meal has an unpleasant smell. What should I do?,Food Quality
+TKT0479,ORD01307,I have a complaint. The meal does not seem fresh. What should I do?,Food Quality
+TKT0480,ORD01259,"Hi, The vegetables appear spoiled. Please look into this.",Food Quality
+TKT0481,ORD01205,I have a complaint. I found a foreign object in my meal. What should I do?,Food Quality
+TKT0482,ORD02921,Please help. The ingredients appear to be of poor quality. What should I do?,Food Quality
+TKT0483,ORD01937,"Hi, The food arrived cold and stale.",Food Quality
+TKT0484,ORD00204,"Hi, The chicken is undercooked.",Food Quality
+TKT0485,ORD02644,The chicken is undercooked.,Food Quality
+TKT0486,ORD03570,The meal does not seem fresh. Please resolve this.,Food Quality
+TKT0487,ORD00164,"Hello, The ingredients appear to be of poor quality. Can you help me?",Food Quality
+TKT0488,ORD00239,"Hi, My meal has an unpleasant smell. Please resolve this.",Food Quality
+TKT0489,ORD00564,Please help. The food is not safe to consume. Please look into this.,Food Quality
+TKT0490,ORD01045,I need assistance. The food tastes unusually bad. Can you help me?,Food Quality
+TKT0491,ORD00560,"Hi, The chicken is undercooked. Please look into this.",Food Quality
+TKT0492,ORD02016,"Hi, The packaging leaked and ruined the food. What should I do?",Food Quality
+TKT0493,ORD00410,The food arrived cold and stale. Please resolve this.,Food Quality
+TKT0494,ORD02716,I need assistance. The chicken is undercooked. What should I do?,Food Quality
+TKT0495,ORD02507,"Hello, The meal does not seem fresh. What should I do?",Food Quality
+TKT0496,ORD00808,"Hello, I found a foreign object in my meal.",Food Quality
+TKT0497,ORD02387,"Hello, The chicken is undercooked. I need an update.",Food Quality
+TKT0498,ORD03540,I have a complaint. The meal does not seem fresh. Can you help me?,Food Quality
+TKT0499,ORD03558,"Hello, The ingredients appear to be of poor quality.",Food Quality
+TKT0500,ORD01967,I need assistance. The food tastes unusually bad. What should I do?,Food Quality
+TKT0501,ORD03190,I have a complaint. The bread is burnt and difficult to eat. Can you help me?,Food Quality
+TKT0502,ORD00521,Please help. I found a foreign object in my meal.,Food Quality
+TKT0503,ORD01758,The packaging leaked and ruined the food. What should I do?,Food Quality
+TKT0504,ORD02508,Please help. The chicken is undercooked.,Food Quality
+TKT0505,ORD03734,The food arrived cold and stale.,Food Quality
+TKT0506,ORD00713,I need assistance. The food arrived cold and stale.,Food Quality
+TKT0507,ORD03152,I have a complaint. The food tastes unusually bad. I need an update.,Food Quality
+TKT0508,ORD03991,"Hello, The dish is excessively oily. Can you help me?",Food Quality
+TKT0509,ORD02950,I need assistance. The dish is excessively oily. Please look into this.,Food Quality
+TKT0510,ORD00402,The vegetables appear spoiled. Please resolve this.,Food Quality
+TKT0511,ORD02497,"Hi, The vegetables appear spoiled. What should I do?",Food Quality
+TKT0512,ORD01921,Please help. The bread is burnt and difficult to eat. I need an update.,Food Quality
+TKT0513,ORD00275,Please help. The food tastes unusually bad. I need an update.,Food Quality
+TKT0514,ORD01858,"Hi, The meal does not seem fresh. Can you help me?",Food Quality
+TKT0515,ORD00291,"Hi, The bread is burnt and difficult to eat. Please look into this.",Food Quality
+TKT0516,ORD02428,Please help. The vegetables appear spoiled.,Food Quality
+TKT0517,ORD03014,Please help. The ingredients appear to be of poor quality. Please resolve this.,Food Quality
+TKT0518,ORD01181,"Hi, The vegetables appear spoiled. Can you help me?",Food Quality
+TKT0519,ORD00188,I need assistance. The meal does not seem fresh. Please resolve this.,Food Quality
+TKT0520,ORD03801,I need assistance. The vegetables appear spoiled. I need an update.,Food Quality
+TKT0521,ORD01768,"Hi, The ingredients appear to be of poor quality. Please resolve this.",Food Quality
+TKT0522,ORD03576,I need assistance. The food is not safe to consume. What should I do?,Food Quality
+TKT0523,ORD02844,I need assistance. The packaging leaked and ruined the food.,Food Quality
+TKT0524,ORD03635,I have a complaint. The food is not safe to consume. I need an update.,Food Quality
+TKT0525,ORD03394,"Hi, My meal has an unpleasant smell. Please look into this.",Food Quality
+TKT0526,ORD02141,I have a complaint. The ingredients appear to be of poor quality. Please look into this.,Food Quality
+TKT0527,ORD01136,The chicken is undercooked. Please look into this.,Food Quality
+TKT0528,ORD03190,Please help. The food tastes unusually bad. Please resolve this.,Food Quality
+TKT0529,ORD01006,I need assistance. The vegetables appear spoiled.,Food Quality
+TKT0530,ORD02295,Please help. The food tastes unusually bad. Please look into this.,Food Quality
+TKT0531,ORD01944,"Hi, The food tastes unusually bad. What should I do?",Food Quality
+TKT0532,ORD01899,I need assistance. The food is not safe to consume.,Food Quality
+TKT0533,ORD01328,Please help. The chicken is undercooked. What should I do?,Food Quality
+TKT0534,ORD03894,Please help. The ingredients appear to be of poor quality. Can you help me?,Food Quality
+TKT0535,ORD01530,"Hello, The ingredients appear to be of poor quality. I need an update.",Food Quality
+TKT0536,ORD03411,"Hi, The meal does not seem fresh. Please resolve this.",Food Quality
+TKT0537,ORD00194,The food is not safe to consume. What should I do?,Food Quality
+TKT0538,ORD01709,"Hi, The meal does not seem fresh.",Food Quality
+TKT0539,ORD02514,The ingredients appear to be of poor quality. Can you help me?,Food Quality
+TKT0540,ORD00171,"Hi, The dish is excessively oily. What should I do?",Food Quality
+TKT0541,ORD02947,I have a complaint. The chicken is undercooked.,Food Quality
+TKT0542,ORD03132,I have a complaint. The packaging leaked and ruined the food. Can you help me?,Food Quality
+TKT0543,ORD03707,"Hello, The food arrived cold and stale. I need an update.",Food Quality
+TKT0544,ORD02685,The vegetables appear spoiled. Can you help me?,Food Quality
+TKT0545,ORD00833,I have a complaint. The ingredients appear to be of poor quality. I need an update.,Food Quality
+TKT0546,ORD01343,Please help. The food tastes unusually bad. Can you help me?,Food Quality
+TKT0547,ORD01670,Please help. The bread is burnt and difficult to eat. Can you help me?,Food Quality
+TKT0548,ORD01697,I need assistance. The meal does not seem fresh. I need an update.,Food Quality
+TKT0549,ORD00155,The dish is excessively oily. Can you help me?,Food Quality
+TKT0550,ORD01204,The ingredients appear to be of poor quality. Please look into this.,Food Quality
+TKT0551,ORD01827,I need assistance. The dish is excessively oily. What should I do?,Food Quality
+TKT0552,ORD01995,I have a complaint. The bread is burnt and difficult to eat. Please resolve this.,Food Quality
+TKT0553,ORD02394,"Hello, I found a foreign object in my meal. Please resolve this.",Food Quality
+TKT0554,ORD03166,Please help. The chicken is undercooked. Please look into this.,Food Quality
+TKT0555,ORD00791,I have a complaint. The chicken is undercooked. Please resolve this.,Food Quality
+TKT0556,ORD01548,"Hello, The food arrived cold and stale.",Food Quality
+TKT0557,ORD01602,I need assistance. The food tastes unusually bad.,Food Quality
+TKT0558,ORD02927,I have a complaint. The food arrived cold and stale. Please resolve this.,Food Quality
+TKT0559,ORD03664,"Hello, The chicken is undercooked. Please resolve this.",Food Quality
+TKT0560,ORD02264,Please help. The ingredients appear to be of poor quality. Please look into this.,Food Quality
+TKT0561,ORD00737,The food arrived cold and stale. What should I do?,Food Quality
+TKT0562,ORD03224,The food tastes unusually bad.,Food Quality
+TKT0563,ORD01056,Please help. The food is not safe to consume. Please resolve this.,Food Quality
+TKT0564,ORD01002,The food tastes unusually bad. Please look into this.,Food Quality
+TKT0565,ORD02291,I have a complaint. The dish is excessively oily. Can you help me?,Food Quality
+TKT0566,ORD03174,My meal has an unpleasant smell. Please resolve this.,Food Quality
+TKT0567,ORD00588,The vegetables appear spoiled. Please look into this.,Food Quality
+TKT0568,ORD03252,Please help. The vegetables appear spoiled. Please resolve this.,Food Quality
+TKT0569,ORD03853,"Hi, The food arrived cold and stale. Please resolve this.",Food Quality
+TKT0570,ORD01543,I need assistance. My meal has an unpleasant smell. Please resolve this.,Food Quality
+TKT0571,ORD01474,Please help. The chicken is undercooked. Please resolve this.,Food Quality
+TKT0572,ORD02910,I need assistance. The dish is excessively oily. Please resolve this.,Food Quality
+TKT0573,ORD00862,"Hi, The packaging leaked and ruined the food. I need an update.",Food Quality
+TKT0574,ORD03090,I have a complaint. The vegetables appear spoiled. Please resolve this.,Food Quality
+TKT0575,ORD01587,"Hello, The ingredients appear to be of poor quality. Please look into this.",Food Quality
+TKT0576,ORD02249,Please help. The food arrived cold and stale. I need an update.,Food Quality
+TKT0577,ORD00102,I have a complaint. The ingredients appear to be of poor quality. Can you help me?,Food Quality
+TKT0578,ORD00520,"Hi, I found a foreign object in my meal. Please look into this.",Food Quality
+TKT0579,ORD03843,"Hello, The food tastes unusually bad. Please resolve this.",Food Quality
+TKT0580,ORD02385,I need assistance. My meal has an unpleasant smell. Can you help me?,Food Quality
+TKT0581,ORD01787,Please help. The bread is burnt and difficult to eat. Please resolve this.,Food Quality
+TKT0582,ORD00020,I have a complaint. The bread is burnt and difficult to eat.,Food Quality
+TKT0583,ORD02458,"Hello, The meal does not seem fresh. Please resolve this.",Food Quality
+TKT0584,ORD01976,The bread is burnt and difficult to eat. Can you help me?,Food Quality
+TKT0585,ORD01973,I have a complaint. The chicken is undercooked. I need an update.,Food Quality
+TKT0586,ORD02098,The dish is excessively oily. What should I do?,Food Quality
+TKT0587,ORD02809,I need assistance. My meal has an unpleasant smell. Please look into this.,Food Quality
+TKT0588,ORD01073,I need assistance. I found a foreign object in my meal. Can you help me?,Food Quality
+TKT0589,ORD02620,I have a complaint. The food arrived cold and stale. What should I do?,Food Quality
+TKT0590,ORD03834,The food tastes unusually bad. What should I do?,Food Quality
+TKT0591,ORD00560,The meal does not seem fresh. What should I do?,Food Quality
+TKT0592,ORD00066,I need assistance. The chicken is undercooked. I need an update.,Food Quality
+TKT0593,ORD00762,Please help. The dish is excessively oily. What should I do?,Food Quality
+TKT0594,ORD03993,"Hi, My meal has an unpleasant smell. Can you help me?",Food Quality
+TKT0595,ORD02461,Please help. I found a foreign object in my meal. Can you help me?,Food Quality
+TKT0596,ORD01304,Please help. The food arrived cold and stale. What should I do?,Food Quality
+TKT0597,ORD01892,The packaging leaked and ruined the food. Please resolve this.,Food Quality
+TKT0598,ORD02362,I need assistance. My meal has an unpleasant smell. I need an update.,Food Quality
+TKT0599,ORD00480,I need assistance. The food arrived cold and stale. Can you help me?,Food Quality
+TKT0600,ORD02622,"Hello, The food arrived cold and stale. Please resolve this.",Food Quality
+TKT0601,ORD01520,Money was deducted but the payment failed. Please resolve this.,Payment Issue
+TKT0602,ORD01861,"Hello, I have not received the payment reversal. Please look into this.",Payment Issue
+TKT0603,ORD01491,"Hi, I was charged twice for the same order. Can you help me?",Payment Issue
+TKT0604,ORD00457,The coupon discount was not applied. What should I do?,Payment Issue
+TKT0605,ORD00936,"Hi, My card transaction was unsuccessful. What should I do?",Payment Issue
+TKT0606,ORD03089,I need assistance. I was charged twice for the same order. What should I do?,Payment Issue
+TKT0607,ORD03749,Please help. The checkout transaction could not be completed.,Payment Issue
+TKT0608,ORD02478,The application is asking me to pay again. Please resolve this.,Payment Issue
+TKT0609,ORD03364,"Hello, Money was deducted but the payment failed. What should I do?",Payment Issue
+TKT0610,ORD01062,I have a complaint. The payment screen shows an error. Can you help me?,Payment Issue
+TKT0611,ORD01470,"Hello, The amount charged differs from the bill. Please look into this.",Payment Issue
+TKT0612,ORD01478,I need assistance. My card transaction was unsuccessful. Please resolve this.,Payment Issue
+TKT0613,ORD01862,I have a complaint. I was charged twice for the same order. Can you help me?,Payment Issue
+TKT0614,ORD02826,Money was deducted but the payment failed.,Payment Issue
+TKT0615,ORD01730,My card transaction was unsuccessful. Please look into this.,Payment Issue
+TKT0616,ORD03730,"Hi, My bank account was debited incorrectly. Can you help me?",Payment Issue
+TKT0617,ORD00186,"Hi, The checkout transaction could not be completed. Please resolve this.",Payment Issue
+TKT0618,ORD01017,Please help. My card transaction was unsuccessful. Can you help me?,Payment Issue
+TKT0619,ORD00870,Please help. My UPI transaction is still pending. I need an update.,Payment Issue
+TKT0620,ORD02061,Please help. I was charged twice for the same order. I need an update.,Payment Issue
+TKT0621,ORD01147,The amount charged differs from the bill. Please look into this.,Payment Issue
+TKT0622,ORD03128,"Hello, The coupon discount was not applied. Please resolve this.",Payment Issue
+TKT0623,ORD02988,Please help. Money was deducted but the payment failed. Can you help me?,Payment Issue
+TKT0624,ORD02175,I need assistance. The checkout transaction could not be completed. I need an update.,Payment Issue
+TKT0625,ORD03336,I have not received the payment reversal. Please resolve this.,Payment Issue
+TKT0626,ORD03695,I have a complaint. The amount charged differs from the bill. What should I do?,Payment Issue
+TKT0627,ORD00194,I have a complaint. My wallet balance was deducted unexpectedly. I need an update.,Payment Issue
+TKT0628,ORD00924,"Hi, The payment screen shows an error. Can you help me?",Payment Issue
+TKT0629,ORD03308,I need assistance. The checkout transaction could not be completed. Please look into this.,Payment Issue
+TKT0630,ORD02294,"Hi, I have not received the payment reversal. What should I do?",Payment Issue
+TKT0631,ORD00599,My bank account was debited incorrectly. Please look into this.,Payment Issue
+TKT0632,ORD02650,The amount charged differs from the bill. I need an update.,Payment Issue
+TKT0633,ORD00872,I have a complaint. The amount charged differs from the bill. I need an update.,Payment Issue
+TKT0634,ORD02522,I need assistance. The checkout transaction could not be completed. What should I do?,Payment Issue
+TKT0635,ORD03300,I need assistance. I have not received the payment reversal. What should I do?,Payment Issue
+TKT0636,ORD02481,I was charged twice for the same order. Please resolve this.,Payment Issue
+TKT0637,ORD00682,Please help. The application is asking me to pay again. Please look into this.,Payment Issue
+TKT0638,ORD02393,"Hi, Money was deducted but the payment failed. Please resolve this.",Payment Issue
+TKT0639,ORD03112,Please help. The application is asking me to pay again. I need an update.,Payment Issue
+TKT0640,ORD00064,"Hi, My wallet balance was deducted unexpectedly. Can you help me?",Payment Issue
+TKT0641,ORD01033,"Hi, My wallet balance was deducted unexpectedly. What should I do?",Payment Issue
+TKT0642,ORD00282,Please help. My card transaction was unsuccessful. What should I do?,Payment Issue
+TKT0643,ORD00089,"Hi, I was charged twice for the same order. What should I do?",Payment Issue
+TKT0644,ORD03263,I have a complaint. I have not received the payment reversal. Please look into this.,Payment Issue
+TKT0645,ORD00645,I have a complaint. I was charged twice for the same order. Please look into this.,Payment Issue
+TKT0646,ORD03578,"Hello, The payment screen shows an error. Please look into this.",Payment Issue
+TKT0647,ORD00406,Please help. The payment screen shows an error. Please look into this.,Payment Issue
+TKT0648,ORD01021,"Hello, My wallet balance was deducted unexpectedly. Please look into this.",Payment Issue
+TKT0649,ORD03897,"Hello, The coupon discount was not applied.",Payment Issue
+TKT0650,ORD02387,Please help. I have not received the payment reversal. I need an update.,Payment Issue
+TKT0651,ORD02584,My card transaction was unsuccessful. Can you help me?,Payment Issue
+TKT0652,ORD00279,My wallet balance was deducted unexpectedly. What should I do?,Payment Issue
+TKT0653,ORD02625,My UPI transaction is still pending. Can you help me?,Payment Issue
+TKT0654,ORD00972,I have not received the payment reversal. What should I do?,Payment Issue
+TKT0655,ORD01350,I was charged twice for the same order. Can you help me?,Payment Issue
+TKT0656,ORD00582,"Hi, The coupon discount was not applied. Can you help me?",Payment Issue
+TKT0657,ORD01432,I need assistance. My bank account was debited incorrectly. Can you help me?,Payment Issue
+TKT0658,ORD02910,"Hi, My bank account was debited incorrectly. Please resolve this.",Payment Issue
+TKT0659,ORD02626,I have a complaint. The payment screen shows an error. What should I do?,Payment Issue
+TKT0660,ORD03379,Please help. The amount charged differs from the bill. I need an update.,Payment Issue
+TKT0661,ORD02483,Please help. My wallet balance was deducted unexpectedly. Can you help me?,Payment Issue
+TKT0662,ORD00031,My wallet balance was deducted unexpectedly. Please look into this.,Payment Issue
+TKT0663,ORD03537,I have a complaint. My UPI transaction is still pending. Please resolve this.,Payment Issue
+TKT0664,ORD03490,The payment screen shows an error. Can you help me?,Payment Issue
+TKT0665,ORD03164,I need assistance. The application is asking me to pay again. Please resolve this.,Payment Issue
+TKT0666,ORD02448,Please help. The coupon discount was not applied. Please look into this.,Payment Issue
+TKT0667,ORD00507,I need assistance. Money was deducted but the payment failed. What should I do?,Payment Issue
+TKT0668,ORD03845,I have a complaint. The application is asking me to pay again. What should I do?,Payment Issue
+TKT0669,ORD00020,I need assistance. The application is asking me to pay again.,Payment Issue
+TKT0670,ORD03937,I have a complaint. I was charged twice for the same order. Please resolve this.,Payment Issue
+TKT0671,ORD00687,I have a complaint. My card transaction was unsuccessful. Can you help me?,Payment Issue
+TKT0672,ORD01291,The coupon discount was not applied. Please resolve this.,Payment Issue
+TKT0673,ORD03619,I have a complaint. My card transaction was unsuccessful.,Payment Issue
+TKT0674,ORD01811,I need assistance. My card transaction was unsuccessful. Please look into this.,Payment Issue
+TKT0675,ORD02734,My card transaction was unsuccessful. Please resolve this.,Payment Issue
+TKT0676,ORD02130,"Hello, I have not received the payment reversal. Please resolve this.",Payment Issue
+TKT0677,ORD02486,Please help. The checkout transaction could not be completed. I need an update.,Payment Issue
+TKT0678,ORD01802,I need assistance. My bank account was debited incorrectly.,Payment Issue
+TKT0679,ORD02212,I need assistance. My wallet balance was deducted unexpectedly. I need an update.,Payment Issue
+TKT0680,ORD00741,Please help. My bank account was debited incorrectly. I need an update.,Payment Issue
+TKT0681,ORD02482,"Hello, The application is asking me to pay again.",Payment Issue
+TKT0682,ORD01059,"Hi, The checkout transaction could not be completed. What should I do?",Payment Issue
+TKT0683,ORD03537,I need assistance. I was charged twice for the same order.,Payment Issue
+TKT0684,ORD01368,I have a complaint. The amount charged differs from the bill.,Payment Issue
+TKT0685,ORD02388,"Hello, The application is asking me to pay again. Please look into this.",Payment Issue
+TKT0686,ORD03767,I have a complaint. The checkout transaction could not be completed. Please resolve this.,Payment Issue
+TKT0687,ORD00127,My UPI transaction is still pending. What should I do?,Payment Issue
+TKT0688,ORD03489,"Hello, My UPI transaction is still pending. I need an update.",Payment Issue
+TKT0689,ORD03822,"Hello, Money was deducted but the payment failed. Please resolve this.",Payment Issue
+TKT0690,ORD02886,My UPI transaction is still pending. I need an update.,Payment Issue
+TKT0691,ORD00555,I need assistance. The payment screen shows an error. What should I do?,Payment Issue
+TKT0692,ORD03098,I need assistance. The amount charged differs from the bill. What should I do?,Payment Issue
+TKT0693,ORD03922,I have not received the payment reversal. Can you help me?,Payment Issue
+TKT0694,ORD03266,I need assistance. I have not received the payment reversal. Please resolve this.,Payment Issue
+TKT0695,ORD01769,"Hello, Money was deducted but the payment failed.",Payment Issue
+TKT0696,ORD02870,Please help. The payment screen shows an error. What should I do?,Payment Issue
+TKT0697,ORD02307,"Hi, The payment screen shows an error. I need an update.",Payment Issue
+TKT0698,ORD02448,My UPI transaction is still pending. Please look into this.,Payment Issue
+TKT0699,ORD01432,I have a complaint. The coupon discount was not applied. Please resolve this.,Payment Issue
+TKT0700,ORD02812,"Hello, Money was deducted but the payment failed. I need an update.",Payment Issue
+TKT0701,ORD00028,I need assistance. Money was deducted but the payment failed. Please resolve this.,Payment Issue
+TKT0702,ORD00194,The application is asking me to pay again. What should I do?,Payment Issue
+TKT0703,ORD03613,Please help. Money was deducted but the payment failed.,Payment Issue
+TKT0704,ORD00734,The payment screen shows an error. What should I do?,Payment Issue
+TKT0705,ORD03400,"Hi, Money was deducted but the payment failed. I need an update.",Payment Issue
+TKT0706,ORD00198,The coupon discount was not applied. Please look into this.,Payment Issue
+TKT0707,ORD03217,I need assistance. My card transaction was unsuccessful.,Payment Issue
+TKT0708,ORD02384,"Hello, The checkout transaction could not be completed.",Payment Issue
+TKT0709,ORD00482,Please help. My bank account was debited incorrectly. Please look into this.,Payment Issue
+TKT0710,ORD01381,I need assistance. The amount charged differs from the bill. Please look into this.,Payment Issue
+TKT0711,ORD00023,I have a complaint. The amount charged differs from the bill. Please resolve this.,Payment Issue
+TKT0712,ORD02640,The checkout transaction could not be completed.,Payment Issue
+TKT0713,ORD02783,I need assistance. The payment screen shows an error. Please resolve this.,Payment Issue
+TKT0714,ORD03581,I need assistance. The checkout transaction could not be completed.,Payment Issue
+TKT0715,ORD02585,"Hello, The application is asking me to pay again. What should I do?",Payment Issue
+TKT0716,ORD01453,My UPI transaction is still pending. Please resolve this.,Payment Issue
+TKT0717,ORD02899,I have a complaint. My UPI transaction is still pending. Can you help me?,Payment Issue
+TKT0718,ORD02991,"Hi, The application is asking me to pay again. I need an update.",Payment Issue
+TKT0719,ORD00105,I was charged twice for the same order. I need an update.,Payment Issue
+TKT0720,ORD01734,I have a complaint. I was charged twice for the same order.,Payment Issue
+TKT0721,ORD03918,"Hi, I was charged twice for the same order. Please resolve this.",Payment Issue
+TKT0722,ORD00065,"Hello, My card transaction was unsuccessful.",Payment Issue
+TKT0723,ORD03250,I have a complaint. My wallet balance was deducted unexpectedly. Please resolve this.,Payment Issue
+TKT0724,ORD02625,I have a complaint. My wallet balance was deducted unexpectedly. Please look into this.,Payment Issue
+TKT0725,ORD02287,The checkout transaction could not be completed. Please look into this.,Payment Issue
+TKT0726,ORD03052,"Hi, Money was deducted but the payment failed. What should I do?",Payment Issue
+TKT0727,ORD00995,"Hi, The amount charged differs from the bill. Please resolve this.",Payment Issue
+TKT0728,ORD03405,I need assistance. The application is asking me to pay again. What should I do?,Payment Issue
+TKT0729,ORD02202,"Hi, The checkout transaction could not be completed.",Payment Issue
+TKT0730,ORD02289,I need assistance. Money was deducted but the payment failed. Can you help me?,Payment Issue
+TKT0731,ORD00148,My wallet balance was deducted unexpectedly. I need an update.,Payment Issue
+TKT0732,ORD02410,"Hello, My card transaction was unsuccessful. What should I do?",Payment Issue
+TKT0733,ORD03134,I have a complaint. The checkout transaction could not be completed. Can you help me?,Payment Issue
+TKT0734,ORD01586,"Hi, The application is asking me to pay again. Please resolve this.",Payment Issue
+TKT0735,ORD00268,"Hello, My bank account was debited incorrectly. Please look into this.",Payment Issue
+TKT0736,ORD03623,Please help. The application is asking me to pay again.,Payment Issue
+TKT0737,ORD01169,I have a complaint. The coupon discount was not applied. I need an update.,Payment Issue
+TKT0738,ORD01554,"Hi, I have not received the payment reversal. Please look into this.",Payment Issue
+TKT0739,ORD01418,"Hi, The amount charged differs from the bill.",Payment Issue
+TKT0740,ORD01502,Money was deducted but the payment failed. Can you help me?,Payment Issue
+TKT0741,ORD03175,Please help. My bank account was debited incorrectly.,Payment Issue
+TKT0742,ORD01789,"Hi, The application is asking me to pay again.",Payment Issue
+TKT0743,ORD02874,I have a complaint. I have not received the payment reversal.,Payment Issue
+TKT0744,ORD03738,I have a complaint. I have not received the payment reversal. I need an update.,Payment Issue
+TKT0745,ORD01651,"Hello, The coupon discount was not applied. What should I do?",Payment Issue
+TKT0746,ORD02853,Please help. My UPI transaction is still pending. Can you help me?,Payment Issue
+TKT0747,ORD00972,I need assistance. The coupon discount was not applied. Can you help me?,Payment Issue
+TKT0748,ORD02356,I have not received the payment reversal. I need an update.,Payment Issue
+TKT0749,ORD02430,I need assistance. My card transaction was unsuccessful. What should I do?,Payment Issue
+TKT0750,ORD03725,Please help. The coupon discount was not applied. I need an update.,Payment Issue
+TKT0751,ORD03280,"Hello, I changed my mind after placing the order. Please resolve this.",Cancellation
+TKT0752,ORD03265,I need assistance. The order was cancelled without my permission. What should I do?,Cancellation
+TKT0753,ORD02986,Please help. I need to revoke the order before preparation.,Cancellation
+TKT0754,ORD03710,"Hi, I changed my mind after placing the order.",Cancellation
+TKT0755,ORD02820,"Hello, I want to cancel my order. Can you help me?",Cancellation
+TKT0756,ORD02059,Please help. The order was cancelled without my permission. Can you help me?,Cancellation
+TKT0757,ORD03655,I need assistance. The restaurant cancelled my order unexpectedly. Please resolve this.,Cancellation
+TKT0758,ORD02984,I have a complaint. The restaurant cancelled my order unexpectedly. Please resolve this.,Cancellation
+TKT0759,ORD01198,I need assistance. I need to revoke the order before preparation. Please look into this.,Cancellation
+TKT0760,ORD02514,I need assistance. My plans have changed and I no longer need the food. Please resolve this.,Cancellation
+TKT0761,ORD02743,"Hi, I cannot find the cancellation option. Please look into this.",Cancellation
+TKT0762,ORD00618,"Hello, My plans have changed and I no longer need the food. What should I do?",Cancellation
+TKT0763,ORD02643,I have a complaint. I changed my mind after placing the order. What should I do?,Cancellation
+TKT0764,ORD01182,"Hello, I need to revoke the order before preparation. I need an update.",Cancellation
+TKT0765,ORD02398,I have a complaint. The restaurant cancelled my order unexpectedly. What should I do?,Cancellation
+TKT0766,ORD01192,"Hi, The order was cancelled without my permission. Please look into this.",Cancellation
+TKT0767,ORD03044,Please help. Please stop the restaurant from preparing my meal. Please resolve this.,Cancellation
+TKT0768,ORD02217,I have a complaint. Please stop the restaurant from preparing my meal. What should I do?,Cancellation
+TKT0769,ORD03224,I have a complaint. Please stop the restaurant from preparing my meal. I need an update.,Cancellation
+TKT0770,ORD01397,I have a complaint. The order was cancelled without my permission. Please look into this.,Cancellation
+TKT0771,ORD00729,Please help. My plans have changed and I no longer need the food. What should I do?,Cancellation
+TKT0772,ORD03127,"Hi, I ordered to the wrong address and need to cancel. Please resolve this.",Cancellation
+TKT0773,ORD01744,Please help. I need to revoke the order before preparation. Please look into this.,Cancellation
+TKT0774,ORD02868,"Hi, I need to revoke the order before preparation. I need an update.",Cancellation
+TKT0775,ORD00163,Please help. I ordered to the wrong address and need to cancel. Can you help me?,Cancellation
+TKT0776,ORD03056,"Hi, I need to revoke the order before preparation. What should I do?",Cancellation
+TKT0777,ORD01827,I accidentally confirmed the purchase. Please resolve this.,Cancellation
+TKT0778,ORD02827,"Hi, The restaurant cancelled my order unexpectedly. What should I do?",Cancellation
+TKT0779,ORD00881,Please help. I want to cancel my order.,Cancellation
+TKT0780,ORD00735,I have a complaint. Please stop the restaurant from preparing my meal.,Cancellation
+TKT0781,ORD02584,Please help. I want to cancel my order. I need an update.,Cancellation
+TKT0782,ORD02970,I have a complaint. I cannot find the cancellation option. Please look into this.,Cancellation
+TKT0783,ORD02277,I have a complaint. I changed my mind after placing the order. I need an update.,Cancellation
+TKT0784,ORD02263,I have a complaint. I ordered to the wrong address and need to cancel. I need an update.,Cancellation
+TKT0785,ORD00472,I cannot find the cancellation option. What should I do?,Cancellation
+TKT0786,ORD00079,I need assistance. I accidentally confirmed the purchase. I need an update.,Cancellation
+TKT0787,ORD03144,I need assistance. I changed my mind after placing the order. Please resolve this.,Cancellation
+TKT0788,ORD00838,I have a complaint. I accidentally confirmed the purchase.,Cancellation
+TKT0789,ORD03625,I have a complaint. I cannot find the cancellation option. What should I do?,Cancellation
+TKT0790,ORD00578,"Hi, The order was cancelled without my permission. I need an update.",Cancellation
+TKT0791,ORD03641,"Hello, I need to revoke the order before preparation. What should I do?",Cancellation
+TKT0792,ORD01311,I have a complaint. The restaurant cancelled my order unexpectedly. Can you help me?,Cancellation
+TKT0793,ORD02818,"Hello, I cannot find the cancellation option.",Cancellation
+TKT0794,ORD02101,Please stop the restaurant from preparing my meal.,Cancellation
+TKT0795,ORD03586,My plans have changed and I no longer need the food. Please resolve this.,Cancellation
+TKT0796,ORD01956,"Hello, My plans have changed and I no longer need the food.",Cancellation
+TKT0797,ORD01025,I placed this order by mistake.,Cancellation
+TKT0798,ORD03276,"Hi, I want to cancel my order. What should I do?",Cancellation
+TKT0799,ORD03886,"Hi, My plans have changed and I no longer need the food. Please look into this.",Cancellation
+TKT0800,ORD00913,Please help. I placed this order by mistake.,Cancellation
+TKT0801,ORD00981,"Hi, The restaurant cancelled my order unexpectedly. Can you help me?",Cancellation
+TKT0802,ORD00895,I changed my mind after placing the order.,Cancellation
+TKT0803,ORD02000,Please help. I cannot find the cancellation option. Please resolve this.,Cancellation
+TKT0804,ORD02801,"Hello, I placed this order by mistake. Can you help me?",Cancellation
+TKT0805,ORD00088,My plans have changed and I no longer need the food.,Cancellation
+TKT0806,ORD01793,"Hello, The restaurant cancelled my order unexpectedly.",Cancellation
+TKT0807,ORD00126,"Hi, Please withdraw my current order request. Please look into this.",Cancellation
+TKT0808,ORD00190,I have a complaint. My plans have changed and I no longer need the food. Please resolve this.,Cancellation
+TKT0809,ORD03721,I need assistance. Please withdraw my current order request. What should I do?,Cancellation
+TKT0810,ORD00643,I need assistance. I need to revoke the order before preparation. Please resolve this.,Cancellation
+TKT0811,ORD03450,I have a complaint. I placed this order by mistake. Please look into this.,Cancellation
+TKT0812,ORD01254,I have a complaint. Please withdraw my current order request. Please look into this.,Cancellation
+TKT0813,ORD00812,"Hello, I placed this order by mistake. Please resolve this.",Cancellation
+TKT0814,ORD03367,Please help. I cannot find the cancellation option. Can you help me?,Cancellation
+TKT0815,ORD00027,Please help. I need to revoke the order before preparation. What should I do?,Cancellation
+TKT0816,ORD00883,I need assistance. I want to cancel my order. What should I do?,Cancellation
+TKT0817,ORD01273,Please help. I ordered to the wrong address and need to cancel. Please look into this.,Cancellation
+TKT0818,ORD02547,I have a complaint. I accidentally confirmed the purchase. Can you help me?,Cancellation
+TKT0819,ORD01954,I need assistance. I ordered to the wrong address and need to cancel. Please resolve this.,Cancellation
+TKT0820,ORD01922,"Hi, I cannot find the cancellation option. I need an update.",Cancellation
+TKT0821,ORD02641,I need assistance. The restaurant cancelled my order unexpectedly. What should I do?,Cancellation
+TKT0822,ORD01042,"Hello, I placed this order by mistake. I need an update.",Cancellation
+TKT0823,ORD00138,Please help. Please withdraw my current order request. I need an update.,Cancellation
+TKT0824,ORD03906,I accidentally confirmed the purchase.,Cancellation
+TKT0825,ORD02914,Please help. Please withdraw my current order request. Can you help me?,Cancellation
+TKT0826,ORD03593,"Hi, My plans have changed and I no longer need the food.",Cancellation
+TKT0827,ORD00736,"Hello, I want to cancel my order.",Cancellation
+TKT0828,ORD02126,I ordered to the wrong address and need to cancel. Please look into this.,Cancellation
+TKT0829,ORD00418,"Hello, I ordered to the wrong address and need to cancel.",Cancellation
+TKT0830,ORD03687,Please help. The order was cancelled without my permission. What should I do?,Cancellation
+TKT0831,ORD03706,"Hi, I placed this order by mistake. Can you help me?",Cancellation
+TKT0832,ORD02391,"Hello, I changed my mind after placing the order. I need an update.",Cancellation
+TKT0833,ORD02464,I need assistance. I changed my mind after placing the order. What should I do?,Cancellation
+TKT0834,ORD02849,Please help. Please withdraw my current order request. Please look into this.,Cancellation
+TKT0835,ORD01851,I have a complaint. I accidentally confirmed the purchase. I need an update.,Cancellation
+TKT0836,ORD00009,Please help. The order was cancelled without my permission. I need an update.,Cancellation
+TKT0837,ORD00067,"Hello, Please stop the restaurant from preparing my meal. What should I do?",Cancellation
+TKT0838,ORD00333,"Hello, I want to cancel my order. Please look into this.",Cancellation
+TKT0839,ORD03624,I have a complaint. The restaurant cancelled my order unexpectedly. Please look into this.,Cancellation
+TKT0840,ORD00987,"Hi, The order was cancelled without my permission. Can you help me?",Cancellation
+TKT0841,ORD00770,"Hello, I cannot find the cancellation option. Can you help me?",Cancellation
+TKT0842,ORD01449,"Hi, Please stop the restaurant from preparing my meal.",Cancellation
+TKT0843,ORD01481,"Hello, Please withdraw my current order request. Please resolve this.",Cancellation
+TKT0844,ORD00981,I need assistance. My plans have changed and I no longer need the food. Can you help me?,Cancellation
+TKT0845,ORD03811,I have a complaint. Please withdraw my current order request. Can you help me?,Cancellation
+TKT0846,ORD02368,I need assistance. The restaurant cancelled my order unexpectedly. Please look into this.,Cancellation
+TKT0847,ORD03699,I need assistance. My plans have changed and I no longer need the food. What should I do?,Cancellation
+TKT0848,ORD03883,"Hi, I cannot find the cancellation option. Can you help me?",Cancellation
+TKT0849,ORD02408,I need assistance. The restaurant cancelled my order unexpectedly. Can you help me?,Cancellation
+TKT0850,ORD01178,"Hi, I placed this order by mistake. I need an update.",Cancellation
+TKT0851,ORD00178,I need assistance. I changed my mind after placing the order. Please look into this.,Cancellation
+TKT0852,ORD01384,I have a complaint. I changed my mind after placing the order. Please look into this.,Cancellation
+TKT0853,ORD03501,Please help. I changed my mind after placing the order. Please resolve this.,Cancellation
+TKT0854,ORD03978,I need assistance. I need to revoke the order before preparation. I need an update.,Cancellation
+TKT0855,ORD00686,I need assistance. The restaurant cancelled my order unexpectedly. I need an update.,Cancellation
+TKT0856,ORD00035,"Hi, The restaurant cancelled my order unexpectedly. Please look into this.",Cancellation
+TKT0857,ORD01828,I have a complaint. I changed my mind after placing the order. Can you help me?,Cancellation
+TKT0858,ORD00840,I have a complaint. I want to cancel my order. Please resolve this.,Cancellation
+TKT0859,ORD00515,"Hi, I need to revoke the order before preparation.",Cancellation
+TKT0860,ORD02238,"Hello, My plans have changed and I no longer need the food. Can you help me?",Cancellation
+TKT0861,ORD02076,I have a complaint. The restaurant cancelled my order unexpectedly.,Cancellation
+TKT0862,ORD02199,I have a complaint. The order was cancelled without my permission. I need an update.,Cancellation
+TKT0863,ORD02075,"Hi, I need to revoke the order before preparation. Can you help me?",Cancellation
+TKT0864,ORD01214,I have a complaint. Please withdraw my current order request.,Cancellation
+TKT0865,ORD02798,"Hi, I want to cancel my order. Can you help me?",Cancellation
+TKT0866,ORD02623,Please help. I ordered to the wrong address and need to cancel. I need an update.,Cancellation
+TKT0867,ORD03973,I have a complaint. Please withdraw my current order request. I need an update.,Cancellation
+TKT0868,ORD02614,"Hello, I cannot find the cancellation option. I need an update.",Cancellation
+TKT0869,ORD01214,"Hi, My plans have changed and I no longer need the food. Can you help me?",Cancellation
+TKT0870,ORD01627,"Hi, I placed this order by mistake.",Cancellation
+TKT0871,ORD00151,The restaurant cancelled my order unexpectedly. What should I do?,Cancellation
+TKT0872,ORD01065,I need assistance. I cannot find the cancellation option. Please resolve this.,Cancellation
+TKT0873,ORD02033,I have a complaint. I want to cancel my order. What should I do?,Cancellation
+TKT0874,ORD00097,I need assistance. Please withdraw my current order request. Can you help me?,Cancellation
+TKT0875,ORD01884,I want to cancel my order. Can you help me?,Cancellation
+TKT0876,ORD00016,I have a complaint. Please stop the restaurant from preparing my meal. Please look into this.,Cancellation
+TKT0877,ORD03117,I have a complaint. I cannot find the cancellation option.,Cancellation
+TKT0878,ORD02250,"Hi, I changed my mind after placing the order. Please look into this.",Cancellation
+TKT0879,ORD01634,Please help. The order was cancelled without my permission. Please look into this.,Cancellation
+TKT0880,ORD02868,I need assistance. I placed this order by mistake. Can you help me?,Cancellation
+TKT0881,ORD01516,Please help. I ordered to the wrong address and need to cancel. Please resolve this.,Cancellation
+TKT0882,ORD01096,"Hi, The order was cancelled without my permission.",Cancellation
+TKT0883,ORD02124,"Hi, I want to cancel my order. Please look into this.",Cancellation
+TKT0884,ORD01504,I ordered to the wrong address and need to cancel.,Cancellation
+TKT0885,ORD00060,I placed this order by mistake. I need an update.,Cancellation
+TKT0886,ORD00985,Please help. I accidentally confirmed the purchase. What should I do?,Cancellation
+TKT0887,ORD01241,"Hello, I placed this order by mistake. What should I do?",Cancellation
+TKT0888,ORD01482,I need assistance. I changed my mind after placing the order. Can you help me?,Cancellation
+TKT0889,ORD01990,I need assistance. I need to revoke the order before preparation. Can you help me?,Cancellation
+TKT0890,ORD03120,I have a complaint. I want to cancel my order.,Cancellation
+TKT0891,ORD02349,I cannot find the cancellation option.,Cancellation
+TKT0892,ORD00863,I need assistance. I want to cancel my order. Can you help me?,Cancellation
+TKT0893,ORD00268,Please help. The restaurant cancelled my order unexpectedly. Please look into this.,Cancellation
+TKT0894,ORD03097,I need assistance. I need to revoke the order before preparation.,Cancellation
+TKT0895,ORD03886,Please help. Please stop the restaurant from preparing my meal.,Cancellation
+TKT0896,ORD01139,I need to revoke the order before preparation.,Cancellation
+TKT0897,ORD02652,"Hello, I need to revoke the order before preparation. Please look into this.",Cancellation
+TKT0898,ORD03388,"Hi, I changed my mind after placing the order. Can you help me?",Cancellation
+TKT0899,ORD03826,I have a complaint. I want to cancel my order. Can you help me?,Cancellation
+TKT0900,ORD01012,"Hello, The order was cancelled without my permission. What should I do?",Cancellation
