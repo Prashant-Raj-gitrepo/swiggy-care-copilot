@@ -1,0 +1,557 @@
+{
+  "summary": {
+    "Section semantic": {
+      "hit_at_1": 1.0,
+      "hit_at_3": 1.0
+    },
+    "Fixed-size semantic": {
+      "hit_at_1": 0.75,
+      "hit_at_3": 1.0
+    },
+    "Keyword baseline": {
+      "hit_at_1": 0.9166666666666666,
+      "hit_at_3": 1.0
+    }
+  },
+  "details": [
+    {
+      "method": "Section semantic",
+      "question": "My order is past the promised ETA.",
+      "expected": "P01",
+      "retrieved": [
+        "P01",
+        "P02",
+        "P05"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Section semantic",
+      "question": "One of my ordered items is missing.",
+      "expected": "P02",
+      "retrieved": [
+        "P02",
+        "P03",
+        "P01"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Section semantic",
+      "question": "The restaurant sent the wrong dish.",
+      "expected": "P03",
+      "retrieved": [
+        "P03",
+        "P04",
+        "P10"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Section semantic",
+      "question": "The food quality was poor. What evidence is needed?",
+      "expected": "P04",
+      "retrieved": [
+        "P04",
+        "P03",
+        "P02"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Section semantic",
+      "question": "Money was deducted but my order failed.",
+      "expected": "P05",
+      "retrieved": [
+        "P05",
+        "P03",
+        "P02"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Section semantic",
+      "question": "Can I cancel after preparation has started?",
+      "expected": "P06",
+      "retrieved": [
+        "P06",
+        "P07",
+        "P05"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Section semantic",
+      "question": "How will my approved refund be returned?",
+      "expected": "P07",
+      "retrieved": [
+        "P07",
+        "P12",
+        "P02"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Section semantic",
+      "question": "Can an agent promise compensation immediately?",
+      "expected": "P08",
+      "retrieved": [
+        "P08",
+        "P01",
+        "P05"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Section semantic",
+      "question": "What determines my membership benefits?",
+      "expected": "P09",
+      "retrieved": [
+        "P09",
+        "P08",
+        "P01"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Section semantic",
+      "question": "How are delivery partner complaints investigated?",
+      "expected": "P10",
+      "retrieved": [
+        "P10",
+        "P04",
+        "P11"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Section semantic",
+      "question": "Who handles unresolved customer disputes?",
+      "expected": "P11",
+      "retrieved": [
+        "P11",
+        "P10",
+        "P03"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Section semantic",
+      "question": "How are suspicious repeated refund requests handled?",
+      "expected": "P12",
+      "retrieved": [
+        "P12",
+        "P07",
+        "P02"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Fixed-size semantic",
+      "question": "My order is past the promised ETA.",
+      "expected": "P01",
+      "retrieved": [
+        "F002",
+        "F005",
+        "F001"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Fixed-size semantic",
+      "question": "One of my ordered items is missing.",
+      "expected": "P02",
+      "retrieved": [
+        "F002",
+        "F003",
+        "F004"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Fixed-size semantic",
+      "question": "The restaurant sent the wrong dish.",
+      "expected": "P03",
+      "retrieved": [
+        "F003",
+        "F004",
+        "F002"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Fixed-size semantic",
+      "question": "The food quality was poor. What evidence is needed?",
+      "expected": "P04",
+      "retrieved": [
+        "F003",
+        "F004",
+        "F002"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Fixed-size semantic",
+      "question": "Money was deducted but my order failed.",
+      "expected": "P05",
+      "retrieved": [
+        "F004",
+        "F005",
+        "F002"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Fixed-size semantic",
+      "question": "Can I cancel after preparation has started?",
+      "expected": "P06",
+      "retrieved": [
+        "F005",
+        "F006",
+        "F003"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Fixed-size semantic",
+      "question": "How will my approved refund be returned?",
+      "expected": "P07",
+      "retrieved": [
+        "F006",
+        "F005",
+        "F003"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Fixed-size semantic",
+      "question": "Can an agent promise compensation immediately?",
+      "expected": "P08",
+      "retrieved": [
+        "F002",
+        "F007",
+        "F006"
+      ],
+      "hit1": false,
+      "hit3": true
+    },
+    {
+      "method": "Fixed-size semantic",
+      "question": "What determines my membership benefits?",
+      "expected": "P09",
+      "retrieved": [
+        "F007",
+        "F008",
+        "F001"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Fixed-size semantic",
+      "question": "How are delivery partner complaints investigated?",
+      "expected": "P10",
+      "retrieved": [
+        "F004",
+        "F008",
+        "F010"
+      ],
+      "hit1": false,
+      "hit3": true
+    },
+    {
+      "method": "Fixed-size semantic",
+      "question": "Who handles unresolved customer disputes?",
+      "expected": "P11",
+      "retrieved": [
+        "F004",
+        "F009",
+        "F003"
+      ],
+      "hit1": false,
+      "hit3": true
+    },
+    {
+      "method": "Fixed-size semantic",
+      "question": "How are suspicious repeated refund requests handled?",
+      "expected": "P12",
+      "retrieved": [
+        "F009",
+        "F010",
+        "F005"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Keyword baseline",
+      "question": "My order is past the promised ETA.",
+      "expected": "P01",
+      "retrieved": [
+        "P01",
+        "P05",
+        "P02"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Keyword baseline",
+      "question": "One of my ordered items is missing.",
+      "expected": "P02",
+      "retrieved": [
+        "P02",
+        "P03",
+        "P05"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Keyword baseline",
+      "question": "The restaurant sent the wrong dish.",
+      "expected": "P03",
+      "retrieved": [
+        "P03",
+        "P01",
+        "P02"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Keyword baseline",
+      "question": "The food quality was poor. What evidence is needed?",
+      "expected": "P04",
+      "retrieved": [
+        "P04",
+        "P05",
+        "P01"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Keyword baseline",
+      "question": "Money was deducted but my order failed.",
+      "expected": "P05",
+      "retrieved": [
+        "P05",
+        "P01",
+        "P02"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Keyword baseline",
+      "question": "Can I cancel after preparation has started?",
+      "expected": "P06",
+      "retrieved": [
+        "P06",
+        "P01",
+        "P02"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Keyword baseline",
+      "question": "How will my approved refund be returned?",
+      "expected": "P07",
+      "retrieved": [
+        "P07",
+        "P03",
+        "P05"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Keyword baseline",
+      "question": "Can an agent promise compensation immediately?",
+      "expected": "P08",
+      "retrieved": [
+        "P01",
+        "P08",
+        "P04"
+      ],
+      "hit1": false,
+      "hit3": true
+    },
+    {
+      "method": "Keyword baseline",
+      "question": "What determines my membership benefits?",
+      "expected": "P09",
+      "retrieved": [
+        "P09",
+        "P01",
+        "P02"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Keyword baseline",
+      "question": "How are delivery partner complaints investigated?",
+      "expected": "P10",
+      "retrieved": [
+        "P10",
+        "P01",
+        "P03"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Keyword baseline",
+      "question": "Who handles unresolved customer disputes?",
+      "expected": "P11",
+      "retrieved": [
+        "P11",
+        "P08",
+        "P09"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "Keyword baseline",
+      "question": "How are suspicious repeated refund requests handled?",
+      "expected": "P12",
+      "retrieved": [
+        "P12",
+        "P07",
+        "P02"
+      ],
+      "hit1": true,
+      "hit3": true
+    }
+  ],
+  "relevance_scores": [
+    {
+      "question": "My order is past the promised ETA.",
+      "expected": "P01",
+      "retrieved": "P01",
+      "score": 0.5235343868791559,
+      "in_scope": true
+    },
+    {
+      "question": "One of my ordered items is missing.",
+      "expected": "P02",
+      "retrieved": "P02",
+      "score": 0.623045746510548,
+      "in_scope": true
+    },
+    {
+      "question": "The restaurant sent the wrong dish.",
+      "expected": "P03",
+      "retrieved": "P03",
+      "score": 0.6643945227432457,
+      "in_scope": true
+    },
+    {
+      "question": "The food quality was poor. What evidence is needed?",
+      "expected": "P04",
+      "retrieved": "P04",
+      "score": 0.5509461297603707,
+      "in_scope": true
+    },
+    {
+      "question": "Money was deducted but my order failed.",
+      "expected": "P05",
+      "retrieved": "P05",
+      "score": 0.6349546399624684,
+      "in_scope": true
+    },
+    {
+      "question": "Can I cancel after preparation has started?",
+      "expected": "P06",
+      "retrieved": "P06",
+      "score": 0.6271673450124051,
+      "in_scope": true
+    },
+    {
+      "question": "How will my approved refund be returned?",
+      "expected": "P07",
+      "retrieved": "P07",
+      "score": 0.6710465562316472,
+      "in_scope": true
+    },
+    {
+      "question": "Can an agent promise compensation immediately?",
+      "expected": "P08",
+      "retrieved": "P08",
+      "score": 0.6537477890248641,
+      "in_scope": true
+    },
+    {
+      "question": "What determines my membership benefits?",
+      "expected": "P09",
+      "retrieved": "P09",
+      "score": 0.7111706621081584,
+      "in_scope": true
+    },
+    {
+      "question": "How are delivery partner complaints investigated?",
+      "expected": "P10",
+      "retrieved": "P10",
+      "score": 0.7644003169710317,
+      "in_scope": true
+    },
+    {
+      "question": "Who handles unresolved customer disputes?",
+      "expected": "P11",
+      "retrieved": "P11",
+      "score": 0.4979928270399031,
+      "in_scope": true
+    },
+    {
+      "question": "How are suspicious repeated refund requests handled?",
+      "expected": "P12",
+      "retrieved": "P12",
+      "score": 0.7442840607446287,
+      "in_scope": true
+    },
+    {
+      "question": "Who invented the telephone?",
+      "expected": null,
+      "retrieved": "P03",
+      "score": 0.031161137733365585,
+      "in_scope": false
+    },
+    {
+      "question": "How do I solve a quadratic equation?",
+      "expected": null,
+      "retrieved": "P03",
+      "score": 0.04293625149120484,
+      "in_scope": false
+    },
+    {
+      "question": "What is the capital of Japan?",
+      "expected": null,
+      "retrieved": "P06",
+      "score": -0.01979190300853969,
+      "in_scope": false
+    }
+  ]
+}

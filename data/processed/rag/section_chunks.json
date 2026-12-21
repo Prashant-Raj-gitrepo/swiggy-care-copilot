@@ -1,0 +1,98 @@
+[
+  {
+    "id": "P01",
+    "title": "Late Delivery",
+    "text": "Late Delivery\nCustomers may request support when an order exceeds its promised ETA. Agents should verify the delivery status before offering compensation.",
+    "policy_ids": [
+      "P01"
+    ]
+  },
+  {
+    "id": "P02",
+    "title": "Missing Items",
+    "text": "Missing Items\nCustomers reporting missing items should provide the order details. Eligible missing items may receive a partial refund.",
+    "policy_ids": [
+      "P02"
+    ]
+  },
+  {
+    "id": "P03",
+    "title": "Wrong Items",
+    "text": "Wrong Items\nWrong-item complaints must be checked against the restaurant order. Eligible cases may receive a replacement or refund.",
+    "policy_ids": [
+      "P03"
+    ]
+  },
+  {
+    "id": "P04",
+    "title": "Food Quality",
+    "text": "Food Quality\nFood quality complaints should be documented with a description. A support agent may request photographs for verification.",
+    "policy_ids": [
+      "P04"
+    ]
+  },
+  {
+    "id": "P05",
+    "title": "Payment Failure",
+    "text": "Payment Failure\nIf payment is deducted but the order fails, the transaction must be verified before a refund is initiated.",
+    "policy_ids": [
+      "P05"
+    ]
+  },
+  {
+    "id": "P06",
+    "title": "Order Cancellation",
+    "text": "Order Cancellation\nCancellation eligibility depends on order preparation and dispatch status. Charges may apply after preparation begins.",
+    "policy_ids": [
+      "P06"
+    ]
+  },
+  {
+    "id": "P07",
+    "title": "Refund Processing",
+    "text": "Refund Processing\nApproved refunds are returned through the original payment method where possible. Processing time depends on the payment provider.",
+    "policy_ids": [
+      "P07"
+    ]
+  },
+  {
+    "id": "P08",
+    "title": "Customer Compensation",
+    "text": "Customer Compensation\nCompensation must follow the applicable issue policy and eligibility checks. Agents must not promise unapproved amounts.",
+    "policy_ids": [
+      "P08"
+    ]
+  },
+  {
+    "id": "P09",
+    "title": "Membership Benefits",
+    "text": "Membership Benefits\nMembership benefits depend on the customer's active membership level and the applicable offer terms.",
+    "policy_ids": [
+      "P09"
+    ]
+  },
+  {
+    "id": "P10",
+    "title": "Delivery Issues",
+    "text": "Delivery Issues\nDelivery-related complaints should be checked against delivery partner status and order tracking information.",
+    "policy_ids": [
+      "P10"
+    ]
+  },
+  {
+    "id": "P11",
+    "title": "Escalation",
+    "text": "Escalation\nCases involving repeated failures, unresolved disputes or suspected fraud should be escalated to the appropriate support team.",
+    "policy_ids": [
+      "P11"
+    ]
+  },
+  {
+    "id": "P12",
+    "title": "Fraud Prevention",
+    "text": "Fraud Prevention\nRepeated or inconsistent refund requests may require additional verification. Suspicious cases must be escalated for review.",
+    "policy_ids": [
+      "P12"
+    ]
+  }
+]

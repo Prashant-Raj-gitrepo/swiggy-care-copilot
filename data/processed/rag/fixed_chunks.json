@@ -1,0 +1,83 @@
+[
+  {
+    "id": "F001",
+    "text": "# Swiggy Care Copilot - Customer Support Policies\n\nSynthetic policy document created for academic project use.\n\n## P01 - Late Delivery\n\nCustomers may request support when an order exceeds its promised",
+    "policy_ids": [
+      "P01"
+    ]
+  },
+  {
+    "id": "F002",
+    "text": " ETA. Agents should verify the delivery status before offering compensation.\n\n## P02 - Missing Items\n\nCustomers reporting missing items should provide the order details. Eligible missing items may rec",
+    "policy_ids": [
+      "P01",
+      "P02"
+    ]
+  },
+  {
+    "id": "F003",
+    "text": "eive a partial refund.\n\n## P03 - Wrong Items\n\nWrong-item complaints must be checked against the restaurant order. Eligible cases may receive a replacement or refund.\n\n## P04 - Food Quality\n\nFood quali",
+    "policy_ids": [
+      "P02",
+      "P03",
+      "P04"
+    ]
+  },
+  {
+    "id": "F004",
+    "text": "ty complaints should be documented with a description. A support agent may request photographs for verification.\n\n## P05 - Payment Failure\n\nIf payment is deducted but the order fails, the transaction ",
+    "policy_ids": [
+      "P04",
+      "P05"
+    ]
+  },
+  {
+    "id": "F005",
+    "text": "must be verified before a refund is initiated.\n\n## P06 - Order Cancellation\n\nCancellation eligibility depends on order preparation and dispatch status. Charges may apply after preparation begins.\n\n## ",
+    "policy_ids": [
+      "P05",
+      "P06",
+      "P07"
+    ]
+  },
+  {
+    "id": "F006",
+    "text": "P07 - Refund Processing\n\nApproved refunds are returned through the original payment method where possible. Processing time depends on the payment provider.\n\n## P08 - Customer Compensation\n\nCompensatio",
+    "policy_ids": [
+      "P07",
+      "P08"
+    ]
+  },
+  {
+    "id": "F007",
+    "text": "n must follow the applicable issue policy and eligibility checks. Agents must not promise unapproved amounts.\n\n## P09 - Membership Benefits\n\nMembership benefits depend on the customer's active members",
+    "policy_ids": [
+      "P08",
+      "P09"
+    ]
+  },
+  {
+    "id": "F008",
+    "text": "hip level and the applicable offer terms.\n\n## P10 - Delivery Issues\n\nDelivery-related complaints should be checked against delivery partner status and order tracking information.\n\n## P11 - Escalation\n",
+    "policy_ids": [
+      "P09",
+      "P10",
+      "P11"
+    ]
+  },
+  {
+    "id": "F009",
+    "text": "\nCases involving repeated failures, unresolved disputes or suspected fraud should be escalated to the appropriate support team.\n\n## P12 - Fraud Prevention\n\nRepeated or inconsistent refund requests may",
+    "policy_ids": [
+      "P11",
+      "P12"
+    ]
+  },
+  {
+    "id": "F010",
+    "text": " require additional verification. Suspicious cases must be escalated for review.\n",
+    "policy_ids": [
+      "P12"
+    ]
+  }
+]
