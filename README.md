@@ -437,7 +437,11 @@ Execution timings may vary across machines.
 
 The model registry and metadata record model identity, evaluation metrics, feature schemas and decision thresholds.
 
-Model promotion should depend on validation performance, business cost, fairness checks and regression testing.
+Model promotion should depend on validation performance, business cost, fairness checks and regression testing. 
+
+### Preliminary experiments
+
+The files `src/train_initial.py`, `src/tune_threshold.py`, `models/refund_model.joblib`, `models/refund_metadata.json` and `docs/threshold_report.md` represent preliminary refund-model experiments. Their metrics and thresholds are not the final production-candidate results. The final application uses `models/model_v2.pkl` and `models/model_metadata.json`, with a decision threshold of 0.40. The final evaluation is documented in `docs/refund_final_evaluation.md`.
 
 **Reference:** `models/model_registry.md`
 
@@ -472,3 +476,191 @@ Model promotion should depend on validation performance, business cost, fairness
 **Academic AI/ML Capstone Project**
 
 Developed as an end-to-end demonstration of machine learning, NLP, RAG, agent orchestration and API deployment.
+
+## 13. Model Card
+
+### Model identity
+
+| Attribute | Description |
+|---|---|
+| Model name | Swiggy Care Refund Risk Predictor |
+| Version | v2 |
+| Algorithm | Random Forest Classifier |
+| Framework | Scikit-learn |
+| Model artifact | `models/model_v2.pkl` |
+| Metadata | `models/model_metadata.json` |
+| Training records | 3,200 |
+| Testing records | 800 |
+| Input features | 25 |
+| Output | Refund-request risk score and decision flag |
+| Decision threshold | 0.40 |
+| Random seed | 42 |
+
+### Intended use
+
+The model is designed to identify orders that may require proactive customer-support review based on delivery conditions, order characteristics and customer-related features.
+
+### Out-of-scope use
+
+The model must not be used to automatically reject refunds, penalize customers, determine fraudulent behaviour or make autonomous financial decisions.
+
+### Training and evaluation
+
+The model was trained on synthetic food-delivery records using a stratified 80:20 training-test split and five-fold cross-validation.
+
+The Random Forest champion was selected using mean cross-validation ROC-AUC.
+
+| Evaluation metric | Result |
+|---|---:|
+| Mean CV ROC-AUC | 0.6807 |
+| CV ROC-AUC standard deviation | 0.0460 |
+| Test ROC-AUC | 0.6267 |
+| Average precision | 0.1932 |
+| Precision | 0.1337 |
+| Recall | 0.6353 |
+| F1-score | 0.2209 |
+| Test business cost | INR 8,970 |
+
+### Threshold selection
+
+The decision threshold was selected by minimizing simulated business cost using out-of-fold training predictions.
+
+| Threshold | Estimated OOF cost (INR) |
+|---|---:|
+| 0.20 | 42,840 |
+| 0.30 | 38,400 |
+| 0.40 | 30,750 |
+| 0.50 | 31,590 |
+
+The selected threshold of 0.40 prioritizes identifying potentially problematic orders while accounting for false-positive review costs.
+
+### Explainability
+
+The most influential features according to Random Forest impurity-based importance were:
+
+| Feature | Importance |
+|---|---:|
+| Delivery delay | 0.1906 |
+| Actual delivery time | 0.1227 |
+| Restaurant rating | 0.0900 |
+| Late-delivery indicator | 0.0721 |
+| Order value | 0.0503 |
+
+Permutation importance was also evaluated. Feature importance indicates predictive association and should not be interpreted as proof of causation.
+
+### Fairness evaluation
+
+| Metric | Metro | Tier-2 |
+|---|---:|---:|
+| Test records | 296 | 504 |
+| Actual positive records | 29 | 56 |
+| Flag rate | 49.66% | 50.99% |
+| Recall | 72.41% | 58.93% |
+| Precision | 14.29% | 12.84% |
+
+The absolute recall gap is approximately 13.49 percentage points.
+
+Although flag rates are similar, the difference in recall indicates that the model identifies refund-positive orders more effectively in the Metro group. Further investigation is required before deployment.
+
+### Ethical considerations and limitations
+
+- The model was trained on synthetic data.
+- Low precision may create unnecessary customer-support reviews.
+- Risk scores have not been independently calibrated.
+- Group-level fairness results do not establish individual fairness.
+- The relatively small positive sample sizes limit confidence in subgroup comparisons.
+- Predictions require human oversight.
+
+Detailed evidence is available in `docs/refund_final_evaluation.md`.
+
+## 14. Monitoring and Retraining Strategy
+
+The following monitoring framework is proposed for a future production deployment. Continuous monitoring is not currently implemented in this academic prototype.
+
+### Monitoring metrics and triggers
+
+| Monitoring area | Metric | Proposed investigation trigger |
+|---|---|---|
+| Data quality | Missing-value rate | Increase of more than 5 percentage points from baseline |
+| Schema validation | Missing or invalid required features | Any unexpected schema failure |
+| Data drift | Population Stability Index | PSI greater than 0.20 |
+| Refund model | ROC-AUC | Decline of more than 0.05 from validated baseline |
+| Refund model | Recall | Decline of more than 10 percentage points |
+| Business impact | Cost per 1,000 evaluated orders | Increase greater than 20% |
+| Fairness | Recall gap between customer groups | Gap greater than 10 percentage points |
+| Ticket classification | Macro-F1 | Decline greater than 0.05 |
+| RAG retrieval | Hit@3 | Below 90% on an updated evaluation set |
+| API reliability | HTTP 5xx error rate | Greater than 1% |
+| API performance | P95 response latency | Greater than 500 ms for prediction requests |
+
+These thresholds are proposed operational starting points, not validated production service-level agreements.
+
+The current synthetic fairness evaluation already exceeds the proposed recall-gap trigger and would require investigation.
+
+### Monitoring frequency
+
+- Real-time: API errors and request latency.
+- Daily: input validation, missing values and prediction distributions.
+- Weekly: data drift, ticket-classification quality and retrieval performance.
+- Monthly: refund-model performance, fairness and business cost when verified outcome labels are available.
+
+### Retraining workflow
+
+1. Collect authorized and representative recent data.
+2. Validate schema, missing values, duplicates and outliers.
+3. Investigate data drift and changes in customer behaviour.
+4. Train candidate models using reproducible data splits.
+5. Compare candidates against the existing champion.
+6. Re-evaluate classification thresholds using business cost.
+7. Perform fairness, robustness and regression testing.
+8. Obtain human approval before promoting a new model.
+9. Update model metadata and version registry.
+10. Retain the previous champion for rollback.
+
+Retraining should be triggered by sustained performance degradation or material data drift, rather than performed automatically after every monitoring alert.
+
+### Rollback strategy
+
+A newly promoted model should receive a unique version identifier. The previous model artifact, feature schema, preprocessing pipeline and decision threshold should be retained.
+
+If the new model introduces unacceptable performance degradation, fairness issues or API failures, restore the previously approved model version and its associated metadata.
+
+## 15. Responsible AI Checklist
+
+| No. | Responsible AI requirement | Status | Evidence and explanation |
+|---|---|---|---|
+| 1 | Data representativeness | Not met | Synthetic data cannot establish real-world representativeness. See Sections 4 and 11. |
+| 2 | Missing data and outliers handled | Not met | Missing values are handled through preprocessing and outliers are identified, but comprehensive outlier-treatment effectiveness has not been established. See `docs/data_audit_report.md` and `src/train.py`. |
+| 3 | Bias evaluated across all relevant groups | Not met | Metro and Tier-2 groups were evaluated, but comprehensive subgroup fairness was not established. See Section 13. |
+| 4 | Stability under cross-validation | Met | Five-fold cross-validation and variability reporting were performed. The champion CV ROC-AUC is 0.6807 with standard deviation 0.0460. See `docs/refund_final_evaluation.md`. |
+| 5 | Explainability | Met | Impurity-based and permutation feature importance were evaluated. See Section 13 and `docs/refund_final_evaluation.md`. |
+| 6 | Privacy | Met | The academic prototype uses synthetic customer records and local model inference without external LLM API calls. Production privacy controls would require separate validation. |
+| 7 | Human oversight for high-risk decisions | Met | High-risk predictions recommend customer-care review rather than automatic refund approval or rejection. See `src/predict.py` and Section 13. |
+| 8 | Continuous monitoring | Not met | A monitoring and retraining strategy is documented in Section 14, but live production monitoring is not implemented. |
+
+### Responsible AI assessment
+
+Four requirements are marked Met within the scope of the academic prototype, and four are marked Not met.
+
+This assessment distinguishes implemented safeguards from proposed future controls. The project is not considered production-ready.
+
+## 16. Final Evaluation Summary
+
+The project demonstrates the integration of structured machine learning, customer segmentation, NLP, semantic retrieval, grounded policy answering, conversation memory, tool orchestration and API deployment.
+
+Key verified results include:
+
+- 4,000 unique orders processed.
+- Random Forest refund-risk model with test ROC-AUC of 0.6267.
+- MiniLM neural ticket classifier with test macro-F1 of 0.7631.
+- Section-based retrieval Hit@1 and Hit@3 of 100% on the predefined evaluation set.
+- 15 of 15 predefined policy-answer tests passed.
+- Eight of eight fresh-session agent routing tests passed.
+- Twenty of twenty automated API tests passed.
+- Twenty-two actual API request-response examples documented.
+- One hundred of one hundred single-versus-batch inference consistency checks passed.
+- Local batch inference throughput of approximately 23,148 orders per second.
+
+The main achievement is the successful integration of all six project components into a functioning local customer-support application.
+
+The primary limitations are synthetic data, modest refund-model performance, the unmet TF-IDF target, restricted fairness evaluation and the absence of production monitoring and security infrastructure.
